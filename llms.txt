@@ -1017,7 +1017,7 @@ November 2026
 
 #### Results
 
-- 180+ GitHub stars, 200k+ people reached, featured on PCMag
+- 360+ GitHub stars, 250k+ people reached, featured on PCMag
 - Outside contributors send pull requests, and a volunteer test fleet runs it on real Macs
 
 #### Story
@@ -1114,7 +1114,7 @@ Issue #8750 came with a working prototype that carries sunspot number errors thr
 
 - Merged #2867: Broken append and var_names paths in SU2.io
 - Merged #2897: Hicks-Henne camber deformation under MPI
-- Open #2940: The heat source fix SkyCatcher's reactor needed
+- Merged #2940: The heat source fix SkyCatcher's reactor needed
 - Open #3021: Retiring the ellipsoidal heat source for a Python custom source
 
 #### Story
