@@ -1596,6 +1596,35 @@
    ]
   },
   {
+   "id": "rome",
+   "title": "Rome in a Day",
+   "section": "Random things",
+   "page": "https://pragyaangaur.dev/work/rome/",
+   "markdown": "https://pragyaangaur.dev/work/rome/index.md",
+   "url": "https://pragyaangaur.dev/Rome/",
+   "description": "A live model of modern Rome that runs in your browser. Fly from the Vatican to Termini, throw a coin in the Trevi Fountain, and watch the city light up when the sun sets in Rome.",
+   "when": "2026-11",
+   "results": [
+    "About 17,600 buildings in 5 by 5 km, all from OpenStreetMap"
+   ],
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://pragyaangaur.dev/Rome/"
+    },
+    {
+     "label": "Source",
+     "url": "https://github.com/pragyaangaur/Rome"
+    }
+   ],
+   "story": "Every street, building, park and bend of the Tiber sits where it is in the real city, because the model is built from OpenStreetMap. The light follows the real clock in Rome and the weather is live, so if you open it in the evening you see Rome at night.",
+   "related": [
+    "nita-mc",
+    "bedrock",
+    "kerf"
+   ]
+  },
+  {
    "id": "iitd",
    "title": "Cryo-EM and the porosome, in miniature",
    "section": "Random things",

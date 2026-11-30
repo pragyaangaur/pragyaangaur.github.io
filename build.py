@@ -454,6 +454,12 @@ SPREADS = [
                           "beVisioneers: The Mercedes-Benz Fellowship",
                           "The Dexterity Global Group, graduate and fellow"],
                  tilt=1.0, drop=40, width=92, align="right"),
+            card("rome", "Rome in a Day", SITE + "Rome/", "rome", "mid",
+                 "A live model of modern Rome that runs in your browser. Fly from the Vatican to Termini, throw a coin in the Trevi Fountain, and watch the city light up when the sun sets in Rome.",
+                 bullets=["About ==17,600 buildings== in 5 by 5 km, all from OpenStreetMap"],
+                 notes=[("Open it after dark", "red", "right:2%; top:-32px", 4)],
+                 links=[("Source", GH + "Rome")],
+                 tilt=-0.8, drop=40, tape="t", width=94),
         ]),
         (4, [
             card("iitd", "Cryo-EM and the porosome, in miniature", GH, None, "mid",
@@ -500,6 +506,7 @@ DEMOS = {
     "kerf": (SITE + "Kerf/", "Diff and merge some geometry"),
     "forkestra": (SITE + "Forkestra/", "Play a GitHub year"),
     "bardly": (SITE + "Bardly/", "Lengthen a link"),
+    "rome": (SITE + "Rome/", "Walk round Rome"),
 }
 GALLERY = {
     "exhaustion": ["pbe-route"],
