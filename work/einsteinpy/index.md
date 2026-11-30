@@ -5,11 +5,9 @@ October 2026. Section: Open source.
 ## Results
 
 - Merged #697: Earth's radius was 6731 km. It is 6371 km.
+- Merged #710: The angular part of the JNW metric divided by c squared
 - Merged #706: Bessel function arguments in gravitational waves
 - Merged #704: The Sun's constants and Λ taken from astropy
-- Open #708: Lorentz transforms of lower indices, keeping the parent metric
-- Open #693: A test suite that runs under pytest 9, with three tests that could never fail
-- Issue #692: Tests that pass no matter what
 
 ## Story
 
