@@ -23,6 +23,7 @@ This file is generated from the cards on the home page, so it lists every projec
 
 - [GitHub](https://github.com/pragyaangaur)
 - [LinkedIn](https://www.linkedin.com/in/pragyaangaur/)
+- [Resume](https://pragyaangaur.dev/resume)
 - [ORCID](https://orcid.org/0009-0009-4037-2478)
 - [Google Scholar](https://scholar.google.com/citations?user=GomKcxcAAAAJ)
 
@@ -212,6 +213,7 @@ October 2026
 
 - National Solar Observatory challenge on Kaggle, with the paper and code out for 15 November
 - Whole-disk U-Nets, five models fused into one answer
+- Finished 67th on the final leaderboard
 
 #### Links
 

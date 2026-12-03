@@ -8,6 +8,7 @@ October 2026. Section: The Sun.
 
 - National Solar Observatory challenge on Kaggle, with the paper and code out for 15 November
 - Whole-disk U-Nets, five models fused into one answer
+- Finished 67th on the final leaderboard
 
 ## Links
 
