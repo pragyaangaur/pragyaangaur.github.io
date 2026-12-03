@@ -138,7 +138,8 @@ SPREADS = [
             card("filament", "Solar Filament Segmentation Challenge", GH + "NSO-Solar-Filament-Challenge", "filament", "mid",
                  "Outline every dark filament on the Sun in ground-based H-alpha images, one mask per filament, on a disk where even the three human annotators disagree.",
                  bullets=["National Solar Observatory challenge on Kaggle, with the paper and code out for 15 November",
-                          "Whole-disk U-Nets, five models fused into one answer"],
+                          "Whole-disk U-Nets, five models fused into one answer",
+                          "Finished 67th on the final leaderboard"],
                  tilt=-1.0, drop=40, tape="t"),
         ]),
         (5, [
@@ -656,6 +657,7 @@ LINKS_TOP = [
     ("Email", "mailto:pragyaangaur12@gmail.com"),
     ("GitHub", "https://github.com/pragyaangaur"),
     ("LinkedIn", "https://www.linkedin.com/in/pragyaangaur/"),
+    ("Resume", "https://pragyaangaur.dev/resume"),
     ("ORCID", "https://orcid.org/0009-0009-4037-2478"),
     ("Google Scholar", "https://scholar.google.com/citations?user=GomKcxcAAAAJ"),
 ]
@@ -1002,7 +1004,7 @@ def build():
     write("index.json", dumps({
         "site": ORIGIN + "/", "about": "Every card on pragyaangaur.dev as data. The same facts are on the board and in llms.txt.",
         "person": {"name": "Pragyaan Gaur", "affiliation": "National Institute of Technology Agartala",
-                   "email": "pragyaangaur12@gmail.com", "profiles": [u for _, u in LINKS_TOP[1:]]},
+                   "email": "pragyaangaur12@gmail.com", "profiles": [u for t, u in LINKS_TOP[1:] if t != "Resume"]},
         "sections": [{"id": sid, "title": heading, "url": f"{ORIGIN}/#{sid}"} for sid, heading, _, _ in SPREADS],
         "projects": [record(c, sid, heading) for c, sid, heading, _ in CARDS]}, ensure_ascii=False, indent=1) + "\n")
     write("llms.txt", llms())
