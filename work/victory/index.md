@@ -6,8 +6,9 @@ November 2026. Section: Things that run where they shouldn't.
 
 ## Results
 
-- 500+ GitHub stars, 250k+ people reached, featured on PCMag
-- Outside contributors send pull requests, and a volunteer test fleet runs it on real Macs
+- 520+ GitHub stars, 250k+ people reached, featured on PCMag, heise, Firstpost and Fireship
+- Outside contributors sent pull requests, and a volunteer test fleet ran it on real Macs
+- Taken down by Take-Two under the DMCA in December 2026
 
 ## Story
 

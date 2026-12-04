@@ -65,8 +65,8 @@ PDF version: https://pragyaangaur.dev/resume/
 
 ## Software Development
 
-- **[VIctory for macOS](https://github.com/pragyaangaur/VIctory-macOS)** | Wine, D3DMetal, C, Apple Silicon | **500+ GitHub stars**
-  Brought a Windows game runtime to Apple Silicon Macs, with outside contributors and a volunteer test fleet. Featured in [**PCMag**](https://www.pcmag.com/news/community-efforts-to-port-gta-6-to-pc-and-mac-show-early-success), [**heise**](https://www.heise.de/en/news/GTA-VI-on-Mac-Early-experiments-deliver-a-tiny-frame-rate-11543350.html) and [**Firstpost**](https://www.firstpost.com/tech/want-to-play-gta-6-on-a-mac-heres-how-unofficial-projects-are-making-it-possible-14063434.html).
+- **[VIctory for macOS](https://github.com/pragyaangaur/VIctory-macOS)** | Wine, D3DMetal, C, Apple Silicon | **520+ GitHub stars**
+  Brought a Windows game runtime to Apple Silicon Macs, with outside contributors and a volunteer test fleet. Featured in [**PCMag**](https://www.pcmag.com/news/community-efforts-to-port-gta-6-to-pc-and-mac-show-early-success), [**heise**](https://www.heise.de/en/news/GTA-VI-on-Mac-Early-experiments-deliver-a-tiny-frame-rate-11543350.html), [**Firstpost**](https://www.firstpost.com/tech/want-to-play-gta-6-on-a-mac-heres-how-unofficial-projects-are-making-it-possible-14063434.html) and **Fireship**. Taken down by Take-Two under the DMCA in December 2026.
 - **[Inkwell](https://github.com/pragyaangaur/Inkwell)** | Alpine Linux, C, On-Device LLM | [**Featured on Hackaday**](https://hackaday.com/2026/11/06/its-alpine-linux-on-a-kindle-paperwhite-3/)
   Built a Linux userspace for a jailbroken Kindle Paperwhite 3, with a home screen, an offline LLM chatbot and Doom.
 - **[rdgeneric](https://github.com/pragyaangaur/Can-It-Run-Minecraft)** | C, Portability | [Demo](https://pragyaangaur.dev/Can-It-Run-Minecraft/)

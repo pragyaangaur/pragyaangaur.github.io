@@ -1185,8 +1185,9 @@
    "description": "An open source runtime for the Xbox Series build of GTA VI, brought to Apple Silicon Macs through Wine and Metal. It never touches a game file, so you bring your own.",
    "when": "2026-11",
    "results": [
-    "500+ GitHub stars, 250k+ people reached, featured on PCMag",
-    "Outside contributors send pull requests, and a volunteer test fleet runs it on real Macs"
+    "520+ GitHub stars, 250k+ people reached, featured on PCMag, heise, Firstpost and Fireship",
+    "Outside contributors sent pull requests, and a volunteer test fleet ran it on real Macs",
+    "Taken down by Take-Two under the DMCA in December 2026"
    ],
    "links": [
     {
