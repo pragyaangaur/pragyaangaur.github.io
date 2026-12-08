@@ -31,9 +31,9 @@ PDF version: https://pragyaangaur.dev/resume/
 
 ## Solar Physics
 
-- **[Max Planck Institute for Solar System Research](https://github.com/pragyaangaur/MPS-Internship)** — Research Intern (Göttingen, Germany
+- **[Max Planck Institute for Solar System Research](https://github.com/pragyaangaur/MPS-Internship)** — Research Intern (Göttingen, Germany | Apr 2026 – Jul 2026)
   - Supervised by Dr. Natalie Krivova. Combined **900,000 classifications** from **12,323 citizen-science volunteers** into a single daily sunspot record with propagated uncertainty.
-- **IIT Delhi** — Research Intern (New Delhi, India
+- **IIT Delhi** — Research Intern (New Delhi, India | Dec 2026 – Jan 2027)
   - Supervised by Dr. Nitin Yadav. Measuring the speed and damping of **coronal MHD waves** from **CoMP** Doppler data, with time-distance seismology.
 - **[SETU](https://github.com/pragyaangaur/SETU)** — [Live demo](https://pragyaangaur.dev/SETU/)
   Forecast geomagnetically induced currents in the North East Indian power grid with a **19,000-parameter network** written in NumPy. Issued **114 live forecasts with 0 false alarms**. Regional Runner-up, IET India Scholarship Award.
