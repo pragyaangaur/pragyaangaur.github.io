@@ -300,12 +300,12 @@
    "page": "https://pragyaangaur.dev/work/iitd-waves/",
    "markdown": "https://pragyaangaur.dev/work/iitd-waves/index.md",
    "url": "https://home.iitd.ac.in/",
-   "description": "Waves ripple along the Sun's magnetic field out into the corona. I measure how fast they travel and how quickly they fade, from Doppler maps of the corona taken by the Coronal Multi-channel Polarimeter.",
+   "description": "Measuring how fast waves travel along the Sun's magnetic field out into the corona, from Doppler maps taken by the Coronal Multi-channel Polarimeter.",
    "role": "Research intern, December 2026, New Delhi",
    "when": "2026-12",
    "results": [
     "Supervised by Dr. Nitin Yadav",
-    "Rebuilding the time-distance seismology of Tomczyk and McIntosh (2009), then comparing quiet Sun, active regions and plumes",
+    "Rebuilding the time-distance seismology of Tomczyk and McIntosh (2009)",
     "Attended the ASI symposium on coronal observations"
    ],
    "links": [
@@ -589,7 +589,7 @@
    "markdown": "https://pragyaangaur.dev/work/paperlane/index.md",
    "url": "https://pragyaangaur.dev/Paperlane/",
    "description": "Every morning's new arXiv maths papers. When a paper links a Lean project, Paperlane builds it on a clean machine and publishes the result.",
-   "when": "2026-10",
+   "when": "2026-11",
    "results": [
     "Reached nearly 4,000 mathematicians in 8 countries, at MIT, Carnegie Mellon and the University of Chicago, all by cold email",
     "140 Lean projects checked, and 112 of them build",
@@ -605,7 +605,7 @@
      "url": "https://github.com/pragyaangaur/Paperlane"
     }
    ],
-   "story": "I wanted one place to see which new maths papers come with code or Lean proofs. Every signal is computed by plain code with no model, so a bad summary can never fake a flag, and it has been live since 24 October 2026. Researchers now put its Lean builds badge in their own repositories and cite it in their papers.",
+   "story": "I wanted one place to see which new maths papers come with code or Lean proofs. Every signal is computed by plain code with no model, so a bad summary can never fake a flag. Researchers now put its Lean builds badge in their own repositories and cite it in their papers.",
    "related": [
     "cauchy",
     "polyhex",

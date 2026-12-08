@@ -248,14 +248,14 @@ Research intern, April to July 2026, Göttingen
 
 ### [Indian Institute of Technology Delhi](https://pragyaangaur.dev/work/iitd-waves/)
 
-> Waves ripple along the Sun's magnetic field out into the corona. I measure how fast they travel and how quickly they fade, from Doppler maps of the corona taken by the Coronal Multi-channel Polarimeter.
+> Measuring how fast waves travel along the Sun's magnetic field out into the corona, from Doppler maps taken by the Coronal Multi-channel Polarimeter.
 
 Research intern, December 2026, New Delhi. December 2026
 
 #### Results
 
 - Supervised by Dr. Nitin Yadav
-- Rebuilding the time-distance seismology of Tomczyk and McIntosh (2009), then comparing quiet Sun, active regions and plumes
+- Rebuilding the time-distance seismology of Tomczyk and McIntosh (2009)
 - Attended the ASI symposium on coronal observations
 
 #### Story
@@ -495,7 +495,7 @@ The question was whether two balls thrown in opposite directions, spinning oppos
 
 > Every morning's new arXiv maths papers. When a paper links a Lean project, Paperlane builds it on a clean machine and publishes the result.
 
-October 2026
+November 2026
 
 #### Results
 
@@ -505,7 +505,7 @@ October 2026
 
 #### Story
 
-I wanted one place to see which new maths papers come with code or Lean proofs. Every signal is computed by plain code with no model, so a bad summary can never fake a flag, and it has been live since 24 October 2026. Researchers now put its Lean builds badge in their own repositories and cite it in their papers.
+I wanted one place to see which new maths papers come with code or Lean proofs. Every signal is computed by plain code with no model, so a bad summary can never fake a flag. Researchers now put its Lean builds badge in their own repositories and cite it in their papers.
 
 #### Links
 

@@ -1,13 +1,13 @@
 # Indian Institute of Technology Delhi
 
-> Waves ripple along the Sun's magnetic field out into the corona. I measure how fast they travel and how quickly they fade, from Doppler maps of the corona taken by the Coronal Multi-channel Polarimeter.
+> Measuring how fast waves travel along the Sun's magnetic field out into the corona, from Doppler maps taken by the Coronal Multi-channel Polarimeter.
 
 Research intern, December 2026, New Delhi. December 2026. Section: The Sun.
 
 ## Results
 
 - Supervised by Dr. Nitin Yadav
-- Rebuilding the time-distance seismology of Tomczyk and McIntosh (2009), then comparing quiet Sun, active regions and plumes
+- Rebuilding the time-distance seismology of Tomczyk and McIntosh (2009)
 - Attended the ASI symposium on coronal observations
 
 ## Story

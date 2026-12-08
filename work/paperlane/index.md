@@ -2,7 +2,7 @@
 
 > Every morning's new arXiv maths papers. When a paper links a Lean project, Paperlane builds it on a clean machine and publishes the result.
 
-October 2026. Section: Maths.
+November 2026. Section: Maths.
 
 ## Results
 
@@ -12,7 +12,7 @@ October 2026. Section: Maths.
 
 ## Story
 
-I wanted one place to see which new maths papers come with code or Lean proofs. Every signal is computed by plain code with no model, so a bad summary can never fake a flag, and it has been live since 24 October 2026. Researchers now put its Lean builds badge in their own repositories and cite it in their papers.
+I wanted one place to see which new maths papers come with code or Lean proofs. Every signal is computed by plain code with no model, so a bad summary can never fake a flag. Researchers now put its Lean builds badge in their own repositories and cite it in their papers.
 
 ## Links
 
