@@ -86,7 +86,7 @@ PDF version: https://pragyaangaur.dev/resume/
 
 - **Emergent Ventures Fellow**, Mercatus Center.
 - **beVisioneers: The Mercedes-Benz Fellowship**, Fellow and recipient of a €20,000 Pioneer Project Scholarship.
-- **Stanford Global Sustainability Challenge**, South Asia Winner.
+- **Stanford Global Sustainability Challenge**, Honourable Mention and South Asia Winner.
 - **Young Voices Award**, Global Top 10.
 - **Pulitzer Center** [Fighting Words Poetry Contest](https://pragyaangaur.dev/work/poem/), First Place, and [Local Letters for Global Change](https://pragyaangaur.dev/work/letter/), Global Top 10.
 - [**LeetCode Knight**](https://pragyaangaur.dev/work/leetcode/), reached in 80 days.
