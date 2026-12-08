@@ -22,6 +22,8 @@ PDF version: https://pragyaangaur.dev/resume/
   Computed the eighth term of A390200 (**1,261,889**) with two independent programs, and extended A189077 from **16 to 70 terms** ([code](https://github.com/pragyaangaur/Compositions-Avoiding-13-2)).
 - **[How Long Is a Game of Uno?](https://github.com/pragyaangaur/Uno-Reverse-Engineered)** | Probability, Simulation | [arXiv:2610.14076](https://arxiv.org/abs/2610.14076)
   Derived a **(27/19)NM law** for game length from **58 million simulated games**.
+- **[Paperlane](https://github.com/pragyaangaur/Paperlane)** | Lean 4, Python, GitHub Actions | [Live site](https://pragyaangaur.dev/Paperlane/)
+  Lists each day's new arXiv mathematics papers and builds every linked Lean project on a clean machine. Checked **140 projects**, of which 112 build. Reached **nearly 4,000 mathematicians** in 8 countries by cold email, including researchers at MIT, Carnegie Mellon and the University of Chicago. **Prove2Me** at Columbia imports its data daily, and **Proofs and Prompts** featured it.
 - **[NumPy](https://github.com/pragyaangaur/NumPy-Lean-Check) and [EinsteinPy Lean Check](https://github.com/pragyaangaur/EinsteinPy-Lean-Check)** | Lean 4, Differential Testing
   Modelled each library in Lean 4 and tested the model against the real code.
   - NumPy 2.5.4: **121 properties proved**, 87 refuted and **55 bug records**, of which 26 are new upstream.
@@ -71,8 +73,6 @@ PDF version: https://pragyaangaur.dev/resume/
   Built a Linux userspace for a jailbroken Kindle Paperwhite 3, with a home screen, an offline LLM chatbot and Doom.
 - **[rdgeneric](https://github.com/pragyaangaur/Can-It-Run-Minecraft)** | C, Portability | [Demo](https://pragyaangaur.dev/Can-It-Run-Minecraft/)
   Rewrote early Minecraft as **one freestanding C file**, ported in the style of doomgeneric, running on five platforms down to a 486. Also built [LED Doom](https://pragyaangaur.dev/LED-Doom/), which plays Doom's first episode on one RGB LED and one button.
-- **[Paperlane](https://github.com/pragyaangaur/Paperlane)** | Python, GitHub Actions, RSS | [Live site](https://pragyaangaur.dev/Paperlane/)
-  Runs a live daily feed of new arXiv mathematics papers with code and Lean signals, built for researchers and their agents.
 
 ## Open Source
 
