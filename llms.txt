@@ -246,29 +246,31 @@ Research intern, April to July 2026, Göttingen
 - [SETU](https://pragyaangaur.dev/work/setu/index.md)
 - [The Sun, drawn with equations](https://pragyaangaur.dev/work/sun-equations/index.md)
 
-### [Magnetic limb-darkening audit](https://pragyaangaur.dev/work/limb-audit/)
+### [Indian Institute of Technology Delhi](https://pragyaangaur.dev/work/iitd-waves/)
 
-> A 2024 Nature Astronomy paper said magnetic fields explain why stars look darker at their edges. I audited it.
+> Waves ripple along the Sun's magnetic field out into the corona. I measure how fast they travel and how quickly they fade, from Doppler maps of the corona taken by the Coronal Multi-channel Polarimeter.
 
-September 2026
+Research intern, December 2026, New Delhi. December 2026
 
 #### Results
 
-- Half the evidence, h2, is the size of a systematic its own data source warns about, so the result rests on h1 alone
+- Supervised by Dr. Nitin Yadav
+- Rebuilding the time-distance seismology of Tomczyk and McIntosh (2009), then comparing quiet Sun, active regions and plumes
+- Attended the ASI symposium on coronal observations
 
 #### Story
 
-The project began as a wrapper around the batman transit modelling package and slowly turned into an audit. I found that the observed values come from a paper that warns about exactly the systematic the 2024 result never mentions.
+The Coronal Multi-channel Polarimeter found in 2007 that Alfvénic waves are everywhere in the corona. Its data are public, so I am measuring the speed and damping of those waves off the solar limb and asking how they change from one kind of region to another.
 
 #### Links
 
-- [Project](https://github.com/pragyaangaur/Magnetic-Limb-Darkening-Audit)
+- [Project](https://home.iitd.ac.in/)
 
 #### See also
 
 - [Max Planck Institute for Solar System Research](https://pragyaangaur.dev/work/mps/index.md)
-- [The melting temperature of a next-token distribution](https://pragyaangaur.dev/work/token/index.md)
 - [SETU](https://pragyaangaur.dev/work/setu/index.md)
+- [SunPy](https://pragyaangaur.dev/work/sunpy/index.md)
 
 ### [The Sun, drawn with equations](https://pragyaangaur.dev/work/sun-equations/)
 
@@ -325,6 +327,30 @@ Heliox began as SunPy rebuilt offline to see how a solar toolkit fits together. 
 - [SunPy](https://pragyaangaur.dev/work/sunpy/index.md)
 - [Magnetic limb-darkening audit](https://pragyaangaur.dev/work/limb-audit/index.md)
 - [Sunion](https://pragyaangaur.dev/work/sunion/index.md)
+
+### [Magnetic limb-darkening audit](https://pragyaangaur.dev/work/limb-audit/)
+
+> A 2024 Nature Astronomy paper said magnetic fields explain why stars look darker at their edges. I audited it.
+
+September 2026
+
+#### Results
+
+- Half the evidence, h2, is the size of a systematic its own data source warns about, so the result rests on h1 alone
+
+#### Story
+
+The project began as a wrapper around the batman transit modelling package and slowly turned into an audit. I found that the observed values come from a paper that warns about exactly the systematic the 2024 result never mentions.
+
+#### Links
+
+- [Project](https://github.com/pragyaangaur/Magnetic-Limb-Darkening-Audit)
+
+#### See also
+
+- [Max Planck Institute for Solar System Research](https://pragyaangaur.dev/work/mps/index.md)
+- [The melting temperature of a next-token distribution](https://pragyaangaur.dev/work/token/index.md)
+- [SETU](https://pragyaangaur.dev/work/setu/index.md)
 
 ## Maths
 

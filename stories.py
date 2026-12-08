@@ -8,6 +8,7 @@ STORIES = {
     "setu": dict(when="September 2026", story="Setu means bridge, and SETU carries a measurement made in space to a switching decision in a control room. The neural network is written straight on NumPy with no ML framework, and the live nowcast ran until 20 September 2026.", related=("mps", "limb-audit", "sunpy")),
     "filament": dict(when="October 2026", story="", related=("setu", "mps", "sunpy")),
     "mps": dict(when="", story="", related=("sunpy", "setu", "sun-equations")),
+    "iitd-waves": dict(when="December 2026", story="The Coronal Multi-channel Polarimeter found in 2007 that Alfvénic waves are everywhere in the corona. Its data are public, so I am measuring the speed and damping of those waves off the solar limb and asking how they change from one kind of region to another.", related=("mps", "setu", "sunpy")),
     "limb-audit": dict(when="September 2026", story="The project began as a wrapper around the batman transit modelling package and slowly turned into an audit. I found that the observed values come from a paper that warns about exactly the systematic the 2024 result never mentions.", related=("mps", "token", "setu")),
     "sun-equations": dict(when="", story="I drew the Sun the way Hamid Naderi Yeganeh draws his pictures, with a closed formula for every pixel. There is no random number generator and no image filter, and the whole picture is secretly a temperature map.", related=("sunion", "mps", "cauchy")),
     "sunion": dict(when="", story="", related=("sun-equations", "setu", "mps")),

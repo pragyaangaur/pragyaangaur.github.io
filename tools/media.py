@@ -27,6 +27,7 @@ STILLS = [
     ("sc-cad", P + "SkyCatcher Simulations/integration/figures/cad_way1_cutaway.png", 700),
     ("kmc-card", PDF + "img-027.jpg", 800),
     ("setu-poster", P + "IET Project/presentation/linkedin/setu_linkedin.png", 1200),
+    ("comp-waves", "tools/sources/comp-waves.png", 1000),
     ("filament", HOME + "Kaggle Competitions/Solar Filament Segmentation Challenge/report/example.jpg", 1100),
     ("setu-map", P + "IET Project/docs/figures/02_direction_and_map.png", 900),
     ("mps-wall", PDF + "img-064.jpg", 1000),

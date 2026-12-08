@@ -294,28 +294,31 @@
    ]
   },
   {
-   "id": "limb-audit",
-   "title": "Magnetic limb-darkening audit",
+   "id": "iitd-waves",
+   "title": "Indian Institute of Technology Delhi",
    "section": "The Sun",
-   "page": "https://pragyaangaur.dev/work/limb-audit/",
-   "markdown": "https://pragyaangaur.dev/work/limb-audit/index.md",
-   "url": "https://github.com/pragyaangaur/Magnetic-Limb-Darkening-Audit",
-   "description": "A 2024 Nature Astronomy paper said magnetic fields explain why stars look darker at their edges. I audited it.",
-   "when": "2026-09",
+   "page": "https://pragyaangaur.dev/work/iitd-waves/",
+   "markdown": "https://pragyaangaur.dev/work/iitd-waves/index.md",
+   "url": "https://home.iitd.ac.in/",
+   "description": "Waves ripple along the Sun's magnetic field out into the corona. I measure how fast they travel and how quickly they fade, from Doppler maps of the corona taken by the Coronal Multi-channel Polarimeter.",
+   "role": "Research intern, December 2026, New Delhi",
+   "when": "2026-12",
    "results": [
-    "Half the evidence, h2, is the size of a systematic its own data source warns about, so the result rests on h1 alone"
+    "Supervised by Dr. Nitin Yadav",
+    "Rebuilding the time-distance seismology of Tomczyk and McIntosh (2009), then comparing quiet Sun, active regions and plumes",
+    "Attended the ASI symposium on coronal observations"
    ],
    "links": [
     {
      "label": "Project",
-     "url": "https://github.com/pragyaangaur/Magnetic-Limb-Darkening-Audit"
+     "url": "https://home.iitd.ac.in/"
     }
    ],
-   "story": "The project began as a wrapper around the batman transit modelling package and slowly turned into an audit. I found that the observed values come from a paper that warns about exactly the systematic the 2024 result never mentions.",
+   "story": "The Coronal Multi-channel Polarimeter found in 2007 that Alfvénic waves are everywhere in the corona. Its data are public, so I am measuring the speed and damping of those waves off the solar limb and asking how they change from one kind of region to another.",
    "related": [
     "mps",
-    "token",
-    "setu"
+    "setu",
+    "sunpy"
    ]
   },
   {
@@ -382,6 +385,31 @@
     "sunpy",
     "limb-audit",
     "sunion"
+   ]
+  },
+  {
+   "id": "limb-audit",
+   "title": "Magnetic limb-darkening audit",
+   "section": "The Sun",
+   "page": "https://pragyaangaur.dev/work/limb-audit/",
+   "markdown": "https://pragyaangaur.dev/work/limb-audit/index.md",
+   "url": "https://github.com/pragyaangaur/Magnetic-Limb-Darkening-Audit",
+   "description": "A 2024 Nature Astronomy paper said magnetic fields explain why stars look darker at their edges. I audited it.",
+   "when": "2026-09",
+   "results": [
+    "Half the evidence, h2, is the size of a systematic its own data source warns about, so the result rests on h1 alone"
+   ],
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://github.com/pragyaangaur/Magnetic-Limb-Darkening-Audit"
+    }
+   ],
+   "story": "The project began as a wrapper around the batman transit modelling package and slowly turned into an audit. I found that the observed values come from a paper that warns about exactly the systematic the 2024 result never mentions.",
+   "related": [
+    "mps",
+    "token",
+    "setu"
    ]
   },
   {

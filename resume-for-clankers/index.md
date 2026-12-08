@@ -33,8 +33,10 @@ PDF version: https://pragyaangaur.dev/resume/
 
 - **[Max Planck Institute for Solar System Research](https://github.com/pragyaangaur/MPS-Internship)** — Research Intern (Göttingen, Germany | Apr 2026 – Jul 2026)
   - Supervised by Dr. Natalie Krivova. Combined **900,000 classifications** from **12,323 citizen-science volunteers** into a single daily sunspot record with propagated uncertainty.
-- **IIT Delhi** — Incoming Research Intern (New Delhi, India | Dec 2026 – Jan 2027)
-  - Solar Observations and Simulations Group.
+- **IIT Delhi** — Research Intern (New Delhi, India | Dec 2026 – Jan 2027)
+  - Supervised by Dr. Nitin Yadav. Analysing **propagating MHD waves** in the solar corona from public **CoMP** Doppler velocity and polarisation data in the Fe XIII line.
+  - Reproducing the **time-distance seismology** of Tomczyk & McIntosh (2009) to measure wave speed and damping off the limb, and comparing quiet Sun, active region and plume.
+  - Attended the ASI symposium on coronal observations.
 - **[SETU](https://github.com/pragyaangaur/SETU)** | Python, NumPy, Space Weather | [Live demo](https://pragyaangaur.dev/SETU/)
   Forecast geomagnetically induced currents in the North East Indian power grid with a **19,000-parameter network** written in NumPy. Issued **114 live forecasts with 0 false alarms**. Regional Runner-up, IET India Scholarship Award.
 - **[Magnetic Limb-Darkening Audit](https://github.com/pragyaangaur/Magnetic-Limb-Darkening-Audit)** | Stellar Atmospheres, Python
