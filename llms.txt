@@ -1171,6 +1171,7 @@ November 2026
 
 - Merged #33306: numpy/numpy: np.bincount overflowing its output length at the largest intp
 - Merged #12: hyperionaidev/smolmaxxing: the Kindle Paperwhite 3 as device #5, with an fp16 fix for 32-bit Arm
+- Merged #90: su2code/Tutorials: a P1 radiation case with a Python heat source
 
 #### Story
 
@@ -1181,6 +1182,7 @@ The WineGDK bug turned up while getting Minecraft Bedrock to run on the Mac. The
 - [Project](https://github.com/pragyaangaur)
 - [NumPy #33306](https://github.com/numpy/numpy/pull/33306)
 - [smolmaxxing #12](https://github.com/hyperionaidev/smolmaxxing/pull/12)
+- [SU2 Tutorials #90](https://github.com/su2code/Tutorials/pull/90)
 
 #### See also
 

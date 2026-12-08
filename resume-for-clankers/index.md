@@ -79,7 +79,7 @@ PDF version: https://pragyaangaur.dev/resume/
 ## Open Source
 
 - [**SunPy**](https://github.com/sunpy/sunpy) — Merged PRs [#8741](https://github.com/sunpy/sunpy/pull/8741), [#8720](https://github.com/sunpy/sunpy/pull/8720) and [#8706](https://github.com/sunpy/sunpy/pull/8706).
-- [**SU2**](https://github.com/su2code/SU2) — Merged PRs [#3021](https://github.com/su2code/SU2/pull/3021), [#2940](https://github.com/su2code/SU2/pull/2940), [#2897](https://github.com/su2code/SU2/pull/2897) and [#2867](https://github.com/su2code/SU2/pull/2867).
+- [**SU2**](https://github.com/su2code/SU2) — Merged PRs [#3021](https://github.com/su2code/SU2/pull/3021), [#2940](https://github.com/su2code/SU2/pull/2940), [#2897](https://github.com/su2code/SU2/pull/2897) and [#2867](https://github.com/su2code/SU2/pull/2867), and the P1 radiation tutorial ([Tutorials #90](https://github.com/su2code/Tutorials/pull/90)).
 - [**EinsteinPy**](https://github.com/einsteinpy/einsteinpy) — Merged PRs [#710](https://github.com/einsteinpy/einsteinpy/pull/710), [#706](https://github.com/einsteinpy/einsteinpy/pull/706), [#704](https://github.com/einsteinpy/einsteinpy/pull/704) and [#697](https://github.com/einsteinpy/einsteinpy/pull/697).
 
 ## Technical Skills

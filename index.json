@@ -1380,7 +1380,7 @@
    "page": "https://pragyaangaur.dev/work/other-oss/",
    "markdown": "https://pragyaangaur.dev/work/other-oss/index.md",
    "url": "https://github.com/pragyaangaur",
-   "description": "numpy/numpy: np.bincount overflowing its output length at the largest intp hyperionaidev/smolmaxxing: the Kindle Paperwhite 3 as device #5, with an fp16 fix for 32-bit Arm",
+   "description": "numpy/numpy: np.bincount overflowing its output length at the largest intp hyperionaidev/smolmaxxing: the Kindle Paperwhite 3 as device #5, with an fp16 fix for 32-bit Arm su2code/Tutorials: a P1 radiation case with a Python heat source",
    "when": "2026-11",
    "contributions": [
     {
@@ -1392,6 +1392,11 @@
      "state": "merged",
      "number": 12,
      "text": "hyperionaidev/smolmaxxing: the Kindle Paperwhite 3 as device #5, with an fp16 fix for 32-bit Arm"
+    },
+    {
+     "state": "merged",
+     "number": 90,
+     "text": "su2code/Tutorials: a P1 radiation case with a Python heat source"
     }
    ],
    "links": [
@@ -1406,6 +1411,10 @@
     {
      "label": "smolmaxxing #12",
      "url": "https://github.com/hyperionaidev/smolmaxxing/pull/12"
+    },
+    {
+     "label": "SU2 Tutorials #90",
+     "url": "https://github.com/su2code/Tutorials/pull/90"
     }
    ],
    "story": "The WineGDK bug turned up while getting Minecraft Bedrock to run on the Mac. The runtime wrote 256 bytes into a 32 byte area, so I reported it upstream with a fix.",

@@ -407,8 +407,10 @@ SPREADS = [
                  tilt=0.8, drop=40, width=96),
             card("other-oss", "Other", "https://github.com/pragyaangaur", None, "gh",
                  prs=[("merged", 33306, "numpy/numpy: np.bincount overflowing its output length at the largest intp"),
-                      ("merged", 12, "hyperionaidev/smolmaxxing: the Kindle Paperwhite 3 as device #5, with an fp16 fix for 32-bit Arm")],
-                 links=[("NumPy #33306", "https://github.com/numpy/numpy/pull/33306"), ("smolmaxxing #12", "https://github.com/hyperionaidev/smolmaxxing/pull/12")],
+                      ("merged", 12, "hyperionaidev/smolmaxxing: the Kindle Paperwhite 3 as device #5, with an fp16 fix for 32-bit Arm"),
+                      ("merged", 90, "su2code/Tutorials: a P1 radiation case with a Python heat source")],
+                 links=[("NumPy #33306", "https://github.com/numpy/numpy/pull/33306"), ("smolmaxxing #12", "https://github.com/hyperionaidev/smolmaxxing/pull/12"),
+                        ("SU2 Tutorials #90", "https://github.com/su2code/Tutorials/pull/90")],
                  tilt=-0.9, drop=40, width=92, align="right"),
         ]),
         (4, [
