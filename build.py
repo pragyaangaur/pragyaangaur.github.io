@@ -362,7 +362,7 @@ SPREADS = [
             card("victory", "VIctory for macOS", GH + "VIctory-macOS", "victory", "mid",
                  "An open source runtime for the Xbox Series build of GTA VI, brought to Apple Silicon Macs through Wine and Metal. It never touches a game file, so you bring your own.",
                  bullets=["==520+ GitHub stars==, ==250k+ people reached==, [[featured on PCMag, heise, Firstpost and Fireship]]",
-                          "Outside contributors sent pull requests, and a volunteer test fleet ran it on real Macs",
+                          "==200+ contributors== and ==900+ pull requests==",
                           "Taken down by Take-Two under the DMCA in December 2026"],
                  links=[("Code", GH + "VIctory-macOS")],
                  tilt=-0.8, drop=40, tape="t", width=96, align="right"),
