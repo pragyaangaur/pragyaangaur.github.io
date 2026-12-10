@@ -42,7 +42,7 @@ RESEARCH = [
     ("Andrews-Curtis Census", "Group theory, Lean 4", "Nov 2026",
      ["Classified every balanced presentation up to total length 14 and searched 2.9 billion orbits to length 25, verified in 829 Lean 4 files."]),
     ("NumPy and EinsteinPy Lean Check", "Formal verification, differential testing", "Nov 2026",
-     ["Modelled NumPy and EinsteinPy in Lean 4 and tested the models against the real libraries: 294 properties proved and 88 bug records, 50 of them new upstream. Also checked India's 2023 criminal code (BNS) in Lean 4, found 9 drafting defects and sent the report to the Government of India."]),
+     ["Modelled NumPy and EinsteinPy in Lean 4 and tested the models against the real libraries: 294 properties proved and 88 bug records, 50 of them new upstream. Also checked India’s 2023 criminal code (BNS) in Lean 4, found 9 drafting defects and sent the report to the national government."]),
     ("The Melting Temperature of a Next-Token Distribution", "LLMs, statistical mechanics", "Oct 2026",
      ["Derived a closed-form melting temperature for softmax sampling and confirmed it on 12 models across a 976x range of vocabulary sizes. Published 8 negative results on hallucination detection."]),
     ("Ship of Theseus", "LLM interpretability, model merging", "Nov 2026",

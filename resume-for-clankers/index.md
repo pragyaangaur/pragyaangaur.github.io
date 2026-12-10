@@ -28,7 +28,7 @@ PDF version: https://pragyaangaur.dev/resume/
   Modelled each library in Lean 4 and tested the model against the real code.
   - NumPy 2.5.4: **121 properties proved**, 87 refuted and **55 bug records**, of which 26 are new upstream.
   - EinsteinPy: **173 properties proved**, 47 refuted and **33 bug records**, of which 24 are new.
-  - [BNS-Lean-Check](https://github.com/pragyaangaur/BNS-Lean-Check): India's 2023 criminal code in Lean 4, with **9 drafting defects** found and the report sent to the Government of India.
+  - [BNS](https://github.com/pragyaangaur/BNS-Lean-Check): India’s 2023 criminal code in Lean 4, with **9 drafting defects** found and the report sent to the national government.
 
 ## Solar Physics
 
