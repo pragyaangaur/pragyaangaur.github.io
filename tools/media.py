@@ -36,6 +36,7 @@ STILLS = [
     ("solar-batman", P + "Solar Batman/results/figures/systematics_budget.png", 1000),
     ("token-thermo", P + "Entropy Hallucination Problem/figs/fig7_vocab.png", 1200),
     ("uno-law", P + "Uno/figures/fluid_limit.png", 900),
+    ("bns-lean", P + "India Code Lean/docs/post/bns-post.png", 800, 0.05, 0.2533, 1, 0.74),
     ("uno-meme", P + "Uno/submission/linkedin-meme.png", 700),
     ("magnus", PDF + "img-031.jpg", 1000),
     ("polyhex", PDF + "img-041.jpg", 900),

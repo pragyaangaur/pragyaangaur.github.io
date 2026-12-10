@@ -482,6 +482,12 @@ SPREADS = [
             card("forkestra", "Forkestra", SITE + "Forkestra/", "forkestra", "small",
                  "Paste a GitHub profile and its year plays as an orchestra. Linus Torvalds' year makes a decent song.",
                  tilt=1.2, drop=40, width=90, align="right"),
+            card("bns-lean", "Checking India's criminal code in Lean", GH + "BNS-Lean-Check", "bns-lean", "small",
+                 "I turned the Bharatiya Nyaya Sanhita, India's 2023 criminal code, into Lean 4 and let the proof checker read it. Section 111 defines organised crime using itself.",
+                 bullets=["==9 drafting defects==, with every quotation machine-checked against the Gazette",
+                          "The report is [[sent to the Government of India]] and on Zenodo"],
+                 links=[("Code", GH + "BNS-Lean-Check"), ("Report on Zenodo", "https://doi.org/10.5281/zenodo.24983275")],
+                 tilt=0.9, drop=30, width=92, align="right"),
         ]),
         (4, [
             card("bardly", "Bardly", SITE + "Bardly/", "bardly", "small",

@@ -68,3 +68,4 @@ einsteinpy-sun 785 294
 victory 900 310
 rome 900 506
 comp-waves 1000 527
+bns-lean 800 512

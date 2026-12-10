@@ -1685,6 +1685,36 @@
    ]
   },
   {
+   "id": "bns-lean",
+   "title": "Checking India's criminal code in Lean",
+   "section": "Random things",
+   "page": "https://pragyaangaur.dev/work/bns-lean/",
+   "markdown": "https://pragyaangaur.dev/work/bns-lean/index.md",
+   "url": "https://github.com/pragyaangaur/BNS-Lean-Check",
+   "description": "I turned the Bharatiya Nyaya Sanhita, India's 2023 criminal code, into Lean 4 and let the proof checker read it. Section 111 defines organised crime using itself.",
+   "when": "2026-12",
+   "results": [
+    "9 drafting defects, with every quotation machine-checked against the Gazette",
+    "The report is sent to the Government of India and on Zenodo"
+   ],
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://github.com/pragyaangaur/BNS-Lean-Check"
+    },
+    {
+     "label": "Report on Zenodo",
+     "url": "https://doi.org/10.5281/zenodo.24983275"
+    }
+   ],
+   "story": "After NumPy and einsteinpy I wanted a text where a bug matters more than in a library. I rewrote the Act in Lean 4 and checked it against the Gazette, and on 10 December I emailed the report to the Legislative Department and the Ministry of Home Affairs, among others. Nothing has been fixed yet.",
+   "related": [
+    "numpy-lean",
+    "einsteinpy-lean",
+    "exhaustion"
+   ]
+  },
+  {
    "id": "bardly",
    "title": "Bardly",
    "section": "Random things",
