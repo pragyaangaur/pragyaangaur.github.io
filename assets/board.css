@@ -3,21 +3,21 @@
 
 :root {
   --hand: "Kalam", "Bradley Hand", cursive;
-  --red: #c4392c;
-  --blue: #2347a6;
-  --green: #2c7a45;
-  --graphite: #5a5c56;
-  --hl: rgba(255, 214, 51, 0.5);
+  --red: #2b2b2b;
+  --blue: #6a6a6a;
+  --green: #4a4a4a;
+  --graphite: #707070;
+  --hl: rgba(17, 18, 16, 0.14);
   --print: #ffffff;
   --shadow: 0 1px 2px rgba(17, 18, 16, 0.08), 0 10px 26px rgba(17, 18, 16, 0.09);
 }
-.ink-copper { --ink: #9b4a1c; }
-.ink-amber { --ink: #855800; }
-.ink-indigo { --ink: #2f3f91; }
-.ink-teal { --ink: #0f6a6a; }
-.ink-plum { --ink: #6e2c6c; }
-.ink-forest { --ink: #2c6a3a; }
-.ink-oxblood { --ink: #7d1f2c; }
+.ink-copper { --ink: #2b2b2b; }
+.ink-amber { --ink: #505050; }
+.ink-indigo { --ink: #3a3a3a; }
+.ink-teal { --ink: #666666; }
+.ink-plum { --ink: #444444; }
+.ink-forest { --ink: #5c5c5c; }
+.ink-oxblood { --ink: #333333; }
 
 .bar { display: flex; justify-content: space-between; align-items: baseline; max-width: 1440px; margin: 0 auto; padding: 30px 48px 0; font-size: 18px; }
 .bar .name { font-size: 32px; letter-spacing: -0.01em; }
@@ -86,11 +86,11 @@ html { scroll-behavior: smooth; }
 
 /* certificate and index-card slips */
 .k-award { background: var(--print); padding: 22px 24px 20px; box-shadow: var(--shadow); outline: 1px solid var(--ink); outline-offset: -7px; }
-.k-text { background: var(--print) repeating-linear-gradient(transparent 0 25px, rgba(35, 71, 166, 0.13) 25px 26px); background-position: 0 36px; padding: 22px 24px 18px; box-shadow: var(--shadow); border-top: 2px solid rgba(196, 57, 44, 0.45); }
+.k-text { background: var(--print) repeating-linear-gradient(transparent 0 25px, rgba(17, 18, 16, 0.07) 25px 26px); background-position: 0 36px; padding: 22px 24px 18px; box-shadow: var(--shadow); border-top: 2px solid rgba(17, 18, 16, 0.30); }
 .k-award ul, .k-text ul { margin-top: 6px; }
 
 /* pen marks */
-mark { color: inherit; background: linear-gradient(100deg, transparent 1%, var(--hl) 3%, rgba(255, 214, 51, 0.38) 96%, transparent 99%) 0 70% / 100% 72% no-repeat; padding: 0 2px; }
+mark { color: inherit; background: linear-gradient(100deg, transparent 1%, var(--hl) 3%, rgba(17, 18, 16, 0.10) 96%, transparent 99%) 0 70% / 100% 72% no-repeat; padding: 0 2px; }
 .ring { display: inline-block; white-space: nowrap; line-height: 1.2; padding: 1px 8px 0; margin: -2px -6px; border: 2px solid var(--red); border-radius: 50% 44% 52% 47% / 58% 50% 52% 46%; transform: rotate(-1.5deg); }
 .nw { white-space: nowrap; }
 .ul { text-decoration: underline; text-decoration-color: var(--blue); text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-skip-ink: none; }
@@ -198,7 +198,7 @@ blockquote span { display: block; font-style: normal; font-size: 13.5px; color: 
 
 /* By order of the Crown: five clicks on the name stamp it across the page */
 .crown { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; pointer-events: none; }
-.crown span { white-space: nowrap; font: 700 clamp(20px, 4.4vw, 66px)/1 var(--tex); letter-spacing: 0.12em; text-transform: uppercase; color: #9b1c2c; border: 6px solid #9b1c2c; outline: 2px solid #9b1c2c; outline-offset: 8px; padding: 22px 34px 18px; background: rgba(253, 253, 252, 0.6); mix-blend-mode: multiply; animation: stamp 2.6s ease forwards; }
+.crown span { white-space: nowrap; font: 700 clamp(20px, 4.4vw, 66px)/1 var(--tex); letter-spacing: 0.12em; text-transform: uppercase; color: #333333; border: 6px solid #333333; outline: 2px solid #333333; outline-offset: 8px; padding: 22px 34px 18px; background: rgba(253, 253, 252, 0.6); mix-blend-mode: multiply; animation: stamp 2.6s ease forwards; }
 @keyframes stamp {
   0% { transform: rotate(-8deg) scale(2.4); opacity: 0; }
   14% { transform: rotate(-8deg) scale(0.96); opacity: 0.92; }
@@ -236,24 +236,24 @@ blockquote span { display: block; font-style: normal; font-size: 13.5px; color: 
   --soft: #a8a9a2;
   --hair: #34352f;
   --print: #1d1e1b;
-  --red: #ef7a6c;
-  --blue: #8aa4f0;
-  --green: #74c38c;
+  --red: #dedede;
+  --blue: #a0a0a0;
+  --green: #bcbcbc;
   --graphite: #a3a59d;
-  --hl: rgba(255, 214, 51, 0.28);
+  --hl: rgba(255, 255, 255, 0.20);
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.5), 0 10px 26px rgba(0, 0, 0, 0.45);
   color-scheme: dark;
 }
-[data-theme="dark"] .ink-copper { --ink: #e69a6c; }
-[data-theme="dark"] .ink-amber { --ink: #e3b450; }
-[data-theme="dark"] .ink-indigo { --ink: #9eabf0; }
-[data-theme="dark"] .ink-teal { --ink: #5cc6c4; }
-[data-theme="dark"] .ink-plum { --ink: #d897d4; }
-[data-theme="dark"] .ink-forest { --ink: #7fca8f; }
-[data-theme="dark"] .ink-oxblood { --ink: #ec8b98; }
+[data-theme="dark"] .ink-copper { --ink: #e8e8e8; }
+[data-theme="dark"] .ink-amber { --ink: #bdbdbd; }
+[data-theme="dark"] .ink-indigo { --ink: #d4d4d4; }
+[data-theme="dark"] .ink-teal { --ink: #a6a6a6; }
+[data-theme="dark"] .ink-plum { --ink: #c8c8c8; }
+[data-theme="dark"] .ink-forest { --ink: #b0b0b0; }
+[data-theme="dark"] .ink-oxblood { --ink: #dcdcdc; }
 [data-theme="dark"] .ink-graphite { --ink: #a3a59d; }
 [data-theme="dark"] .tape { background: rgba(200, 190, 150, 0.35); }
-[data-theme="dark"] .k-text { background-image: repeating-linear-gradient(transparent 0 25px, rgba(138, 164, 240, 0.12) 25px 26px); }
+[data-theme="dark"] .k-text { background-image: repeating-linear-gradient(transparent 0 25px, rgba(255, 255, 255, 0.07) 25px 26px); }
 [data-theme="dark"] .logos img { background: #f2f2ee; padding: 4px 6px; border-radius: 4px; box-sizing: content-box; }
 [data-theme="dark"] .more a:hover { color: var(--paper); }
 [data-theme="dark"] .tag { color: var(--paper); }
@@ -261,7 +261,7 @@ blockquote span { display: block; font-style: normal; font-size: 13.5px; color: 
 [data-theme="dark"] .k-gh .repo { background: #252723; border-color: #3d444d; color: var(--ink); }
 [data-theme="dark"] .k-gh .repo .stars { color: var(--soft); }
 [data-theme="dark"] .prs li { border-color: #2f322d; }
-[data-theme="dark"] .crown span { mix-blend-mode: normal; color: #ec8b98; border-color: #ec8b98; outline-color: #ec8b98; background: rgba(19, 20, 18, 0.7); }
+[data-theme="dark"] .crown span { mix-blend-mode: normal; color: #dedede; border-color: #dedede; outline-color: #dedede; background: rgba(19, 20, 18, 0.7); }
 [data-theme="dark"] img:not(.logos img), [data-theme="dark"] video { filter: brightness(0.92); }
 
 /* Each card is cut out along a dashed line, and a click lifts it off the board to centre stage. */

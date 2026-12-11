@@ -3,7 +3,7 @@
   var board = document.querySelector(".board");
   var svg = board.querySelector(".threads");
   var NS = "http://www.w3.org/2000/svg";
-  var INK = { red: "#c4392c", blue: "#2347a6", green: "#2c7a45", graphite: "#5a5c56" };
+  var INK = { red: "#2b2b2b", blue: "#6a6a6a", green: "#4a4a4a", graphite: "#707070" };
   var links = (board.dataset.links || "").split(";").filter(Boolean).map(function (s) { return s.split(">"); });
 
   function box(el) {
