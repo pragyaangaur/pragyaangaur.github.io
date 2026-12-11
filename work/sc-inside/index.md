@@ -2,7 +2,7 @@
 
 > Flue gas rises through a copper catalyst bed and leaves as clean air. The sulphur comes out the side as acid.
 
-Section: The reactor.
+Section: The Reactor.
 
 ## Story
 

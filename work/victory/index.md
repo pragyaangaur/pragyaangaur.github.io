@@ -2,7 +2,7 @@
 
 > An open source runtime for the Xbox Series build of GTA VI, brought to Apple Silicon Macs through Wine and Metal. It never touches a game file, so you bring your own.
 
-November 2026. Section: Game development.
+November 2026. Section: Video Games.
 
 ## Results
 

@@ -2,7 +2,7 @@
 
 > My whole campus at full size in Minecraft, one block to one metre, from the main gate to the hostels. You can walk through all three floors of the Library.
 
-November 2026. Section: Game development.
+November 2026. Section: Video Games.
 
 ## Results
 

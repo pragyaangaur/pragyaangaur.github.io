@@ -2,7 +2,7 @@
 
 > Doom's first episode on one RGB LED and one button. Possibly the lowest resolution Doom has ever been played at.
 
-October 2026. Section: Game development.
+October 2026. Section: Video Games.
 
 ## Story
 

@@ -2,7 +2,7 @@
 
 > Sulphur slowly poisons copper. The maths says copper only works in patches of three or more connected atoms, whatever the rate constants are.
 
-October 2026. Section: The reactor.
+October 2026. Section: The Reactor.
 
 Paper: [Rate-independent limits on a sulphating, self-renewing oxide catalyst](https://doi.org/10.26434/chemrxiv.15009719/v1)
 

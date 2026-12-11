@@ -2,7 +2,7 @@
 
 > The full reactor in CAD, and then in SU2 CFD.
 
-Section: The reactor.
+Section: The Reactor.
 
 ## Results
 

@@ -2,7 +2,7 @@
 
 > Minecraft has Java. Now it has Java. The coffee restores hunger and grants Speed and Haste, with a 20% chance of Nausea.
 
-Section: Game development.
+Section: Video Games.
 
 ## Links
 

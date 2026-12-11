@@ -2,7 +2,7 @@
 
 > Factory chimneys in India pour out sulphur dioxide. SkyCatcher sits inside the chimney and turns it into sulphuric acid that can be sold, on a copper catalyst that keeps renewing itself.
 
-Founder, since July 2024. September 2026. Section: The reactor.
+Founder, since July 2024. September 2026. Section: The Reactor.
 
 ## Results
 

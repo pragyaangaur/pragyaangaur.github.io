@@ -44,17 +44,17 @@ This file is generated from the cards on the home page, so it lists every projec
 
 ## Sections
 
-- [The reactor](https://pragyaangaur.dev/#reactor)
+- [The Reactor](https://pragyaangaur.dev/#reactor)
 - [The Sun](https://pragyaangaur.dev/#sun)
 - [Maths](https://pragyaangaur.dev/#maths)
 - [AI, LLMs, and ML](https://pragyaangaur.dev/#ai)
-- [Game development](https://pragyaangaur.dev/#run)
+- [Video Games](https://pragyaangaur.dev/#run)
 - [Automation](https://pragyaangaur.dev/#automation)
 - [Open source](https://pragyaangaur.dev/#open-source)
 - [Writing](https://pragyaangaur.dev/#writing)
 - [Random things](https://pragyaangaur.dev/#random)
 
-## The reactor
+## The Reactor
 
 ### [Inside the chimney](https://pragyaangaur.dev/work/sc-inside/)
 
@@ -914,7 +914,7 @@ I built it in one day on 30 August 2026. The model runs inside your own browser,
 - [Fly Brain LeetCode](https://pragyaangaur.dev/work/fly/index.md)
 - [Bardly](https://pragyaangaur.dev/work/bardly/index.md)
 
-## Game development
+## Video Games
 
 ### [LED Doom](https://pragyaangaur.dev/work/led-doom/)
 

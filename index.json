@@ -15,7 +15,7 @@
  "sections": [
   {
    "id": "reactor",
-   "title": "The reactor",
+   "title": "The Reactor",
    "url": "https://pragyaangaur.dev/#reactor"
   },
   {
@@ -35,7 +35,7 @@
   },
   {
    "id": "run",
-   "title": "Game development",
+   "title": "Video Games",
    "url": "https://pragyaangaur.dev/#run"
   },
   {
@@ -63,7 +63,7 @@
   {
    "id": "sc-inside",
    "title": "Inside the chimney",
-   "section": "The reactor",
+   "section": "The Reactor",
    "page": "https://pragyaangaur.dev/work/sc-inside/",
    "markdown": "https://pragyaangaur.dev/work/sc-inside/index.md",
    "url": "https://bevisioneers.world/profile/pragyaan-gaur",
@@ -84,7 +84,7 @@
   {
    "id": "kmc",
    "title": "Keeping a copper catalyst alive",
-   "section": "The reactor",
+   "section": "The Reactor",
    "page": "https://pragyaangaur.dev/work/kmc/",
    "markdown": "https://pragyaangaur.dev/work/kmc/index.md",
    "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009719/v1",
@@ -121,7 +121,7 @@
   {
    "id": "skycatcher",
    "title": "SkyCatcher",
-   "section": "The reactor",
+   "section": "The Reactor",
    "page": "https://pragyaangaur.dev/work/skycatcher/",
    "markdown": "https://pragyaangaur.dev/work/skycatcher/index.md",
    "url": "https://bevisioneers.world/profile/pragyaan-gaur",
@@ -153,7 +153,7 @@
   {
    "id": "young-voices",
    "title": "Young Voices Award",
-   "section": "The reactor",
+   "section": "The Reactor",
    "page": "https://pragyaangaur.dev/#young-voices",
    "url": "https://bevisioneers.world/profile/pragyaan-gaur",
    "description": "Global Top 10 for SkyCatcher, 2024",
@@ -174,7 +174,7 @@
   {
    "id": "sc-cad",
    "title": "CAD and CFD",
-   "section": "The reactor",
+   "section": "The Reactor",
    "page": "https://pragyaangaur.dev/work/sc-cad/",
    "markdown": "https://pragyaangaur.dev/work/sc-cad/index.md",
    "url": "https://github.com/pragyaangaur/SkyCatcher",
@@ -197,7 +197,7 @@
   {
    "id": "stanford",
    "title": "Stanford Global Sustainability Challenge",
-   "section": "The reactor",
+   "section": "The Reactor",
    "page": "https://pragyaangaur.dev/#stanford",
    "url": "https://sustainability.stanford.edu/",
    "description": "South Asia Winner and Honourable Mention, 2026 Finals at IIT Bombay, then at TUM in Munich",
@@ -1071,7 +1071,7 @@
   {
    "id": "led-doom",
    "title": "LED Doom",
-   "section": "Game development",
+   "section": "Video Games",
    "page": "https://pragyaangaur.dev/work/led-doom/",
    "markdown": "https://pragyaangaur.dev/work/led-doom/index.md",
    "url": "https://pragyaangaur.dev/LED-Doom/",
@@ -1093,7 +1093,7 @@
   {
    "id": "knee-deep",
    "title": "Knee-Deep in the Mines",
-   "section": "Game development",
+   "section": "Video Games",
    "page": "https://pragyaangaur.dev/work/knee-deep/",
    "markdown": "https://pragyaangaur.dev/work/knee-deep/index.md",
    "url": "https://github.com/pragyaangaur/Knee-Deep-In-The-Mines",
@@ -1115,7 +1115,7 @@
   {
    "id": "coffee",
    "title": "Java Edition",
-   "section": "Game development",
+   "section": "Video Games",
    "page": "https://pragyaangaur.dev/work/coffee/",
    "markdown": "https://pragyaangaur.dev/work/coffee/index.md",
    "url": "https://github.com/pragyaangaur/Java-Edition",
@@ -1135,7 +1135,7 @@
   {
    "id": "nita-mc",
    "title": "NIT Agartala in Minecraft",
-   "section": "Game development",
+   "section": "Video Games",
    "page": "https://pragyaangaur.dev/work/nita-mc/",
    "markdown": "https://pragyaangaur.dev/work/nita-mc/index.md",
    "url": "https://github.com/pragyaangaur/NIT-Agartala-Minecraft",
@@ -1165,7 +1165,7 @@
   {
    "id": "bedrock",
    "title": "Minecraft Bedrock on macOS",
-   "section": "Game development",
+   "section": "Video Games",
    "page": "https://pragyaangaur.dev/work/bedrock/",
    "markdown": "https://pragyaangaur.dev/work/bedrock/index.md",
    "url": "https://pragyaangaur.dev/Minecraft-Bedrock-macOS/",
@@ -1190,7 +1190,7 @@
   {
    "id": "rdgeneric",
    "title": "rdgeneric",
-   "section": "Game development",
+   "section": "Video Games",
    "page": "https://pragyaangaur.dev/work/rdgeneric/",
    "markdown": "https://pragyaangaur.dev/work/rdgeneric/index.md",
    "url": "https://pragyaangaur.dev/Can-It-Run-Minecraft/",
@@ -1215,7 +1215,7 @@
   {
    "id": "victory",
    "title": "VIctory for macOS",
-   "section": "Game development",
+   "section": "Video Games",
    "page": "https://pragyaangaur.dev/work/victory/",
    "markdown": "https://pragyaangaur.dev/work/victory/index.md",
    "url": "https://github.com/pragyaangaur/VIctory-macOS",
