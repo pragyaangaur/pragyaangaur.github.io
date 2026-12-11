@@ -86,7 +86,7 @@ PERSON = {
 
 # Each spread: (id, heading, ink, [(column width, [cards])]). A column with no cards is breathing room.
 SPREADS = [
-    ("reactor", "The reactor", "copper", [
+    ("reactor", "The Reactor", "copper", [
         (3, [
             card("sc-inside", "Inside the chimney", BEV, "sc-diagram", "small",
                  "Flue gas rises through a copper catalyst bed and leaves as clean air. The sulphur comes out the side as acid.",
@@ -324,7 +324,7 @@ SPREADS = [
                  tilt=1.0, drop=40, width=90, align="right"),
         ]),
     ]),
-    ("run", "Game development", "forest", [
+    ("run", "Video Games", "forest", [
         (3, [
             card("led-doom", "LED Doom", SITE + "LED-Doom/", "led-doom", "small",
                  "Doom's first episode on one RGB LED and one button. Possibly the lowest resolution Doom has ever been played at.",
