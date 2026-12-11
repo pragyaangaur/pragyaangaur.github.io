@@ -2,7 +2,7 @@
 
 > Doom's own game files, merged straight into Minecraft as a mod.
 
-October 2026. Section: Things that run where they shouldn't.
+October 2026. Section: Game development.
 
 ## Story
 

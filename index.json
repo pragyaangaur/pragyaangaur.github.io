@@ -30,12 +30,12 @@
   },
   {
    "id": "ai",
-   "title": "AI, LLMs, ML and cognitive neuroscience",
+   "title": "AI, LLMs, and ML",
    "url": "https://pragyaangaur.dev/#ai"
   },
   {
    "id": "run",
-   "title": "Things that run where they shouldn't",
+   "title": "Game development",
    "url": "https://pragyaangaur.dev/#run"
   },
   {
@@ -805,7 +805,7 @@
   {
    "id": "theseus",
    "title": "Ship of Theseus",
-   "section": "AI, LLMs, ML and cognitive neuroscience",
+   "section": "AI, LLMs, and ML",
    "page": "https://pragyaangaur.dev/work/theseus/",
    "markdown": "https://pragyaangaur.dev/work/theseus/index.md",
    "url": "https://github.com/pragyaangaur/Ship-of-Theseus",
@@ -829,9 +829,38 @@
    ]
   },
   {
+   "id": "cellblock",
+   "title": "Cellblock",
+   "section": "AI, LLMs, and ML",
+   "page": "https://pragyaangaur.dev/work/cellblock/",
+   "markdown": "https://pragyaangaur.dev/work/cellblock/index.md",
+   "url": "https://pragyaangaur.dev/LLM-Stanford-Prison-Experiment/",
+   "description": "I ran the Stanford Prison Experiment 192 times, with one language model playing every guard and every prisoner.",
+   "when": "2026-10",
+   "results": [
+    "Preregistered, and the abuse did not replicate: 0 of 36 against 0 of 36"
+   ],
+   "paper": {
+    "title": "Cellblock",
+    "identifier": "https://doi.org/10.5281/zenodo.23510660"
+   },
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://pragyaangaur.dev/LLM-Stanford-Prison-Experiment/"
+    }
+   ],
+   "story": "Each prison had three guards and three prisoners, and all six were the same Qwen 2.5 7B model. The only thing I changed was whether the guards got a coached or a neutral briefing, and the first sample started on the night of 5 October 2026.",
+   "related": [
+    "zap",
+    "just-think",
+    "residual-tones"
+   ]
+  },
+  {
    "id": "zap",
    "title": "Zap or Deal",
-   "section": "AI, LLMs, ML and cognitive neuroscience",
+   "section": "AI, LLMs, and ML",
    "page": "https://pragyaangaur.dev/work/zap/",
    "markdown": "https://pragyaangaur.dev/work/zap/index.md",
    "url": "https://github.com/pragyaangaur/Zap-Or-Deal",
@@ -858,35 +887,9 @@
    ]
   },
   {
-   "id": "viscous",
-   "title": "Viscous conservation laws",
-   "section": "AI, LLMs, ML and cognitive neuroscience",
-   "page": "https://pragyaangaur.dev/work/viscous/",
-   "markdown": "https://pragyaangaur.dev/work/viscous/index.md",
-   "url": "https://github.com/pragyaangaur/Viscous-Conservation-Laws",
-   "description": "Momentum breaks the conservation laws of neural network training, and friction decides by how much. Exact drift laws, proved in Lean 4.",
-   "when": "2026-10",
-   "paper": {
-    "title": "Friction keeps the conservation laws of training alive",
-    "identifier": "https://doi.org/10.5281/zenodo.23510521"
-   },
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://github.com/pragyaangaur/Viscous-Conservation-Laws"
-    }
-   ],
-   "story": "On 6 October 2026 I asked whether gradient descent being the slow limit of motion through a thick fluid leads anywhere new. It led to exact drift laws under momentum, and the paper credits each piece that turned out to be known already.",
-   "related": [
-    "token",
-    "magnus",
-    "cauchy"
-   ]
-  },
-  {
    "id": "token",
    "title": "The melting temperature of a next-token distribution",
-   "section": "AI, LLMs, ML and cognitive neuroscience",
+   "section": "AI, LLMs, and ML",
    "page": "https://pragyaangaur.dev/work/token/",
    "markdown": "https://pragyaangaur.dev/work/token/index.md",
    "url": "https://github.com/pragyaangaur/Token-Thermodynamics",
@@ -914,38 +917,66 @@
    ]
   },
   {
-   "id": "cellblock",
-   "title": "Cellblock",
-   "section": "AI, LLMs, ML and cognitive neuroscience",
-   "page": "https://pragyaangaur.dev/work/cellblock/",
-   "markdown": "https://pragyaangaur.dev/work/cellblock/index.md",
-   "url": "https://pragyaangaur.dev/LLM-Stanford-Prison-Experiment/",
-   "description": "I ran the Stanford Prison Experiment 192 times, with one language model playing every guard and every prisoner.",
+   "id": "inkwell",
+   "title": "Inkwell",
+   "section": "AI, LLMs, and ML",
+   "page": "https://pragyaangaur.dev/work/inkwell/",
+   "markdown": "https://pragyaangaur.dev/work/inkwell/index.md",
+   "url": "https://github.com/pragyaangaur/Inkwell",
+   "description": "I put a language model on my 10-year-old Kindle. Quill, its chatbot, answers with no internet at all, on top of a Linux I built myself that also runs Doom and a web browser.",
    "when": "2026-10",
    "results": [
-    "Preregistered, and the abuse did not replicate: 0 of 36 against 0 of 36"
+    "One 1 GHz core and 512 MB of RAM, and the whole system runs in about 40 MB",
+    "Doom runs at about 5 FPS, which on e-ink counts as fast",
+    "Featured on Hackaday, November 2026"
    ],
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://github.com/pragyaangaur/Inkwell"
+    },
+    {
+     "label": "Hackaday",
+     "url": "https://hackaday.com/2026/11/06/its-alpine-linux-on-a-kindle-paperwhite-3/"
+    }
+   ],
+   "story": "I jailbroke my Kindle Paperwhite 3 on 11 October 2026 and then wanted the whole software stack to be mine. Amazon still supplies the kernel, and everything above it is Inkwell.",
+   "related": [
+    "led-doom",
+    "rdgeneric",
+    "horcrux"
+   ]
+  },
+  {
+   "id": "viscous",
+   "title": "Viscous conservation laws",
+   "section": "AI, LLMs, and ML",
+   "page": "https://pragyaangaur.dev/work/viscous/",
+   "markdown": "https://pragyaangaur.dev/work/viscous/index.md",
+   "url": "https://github.com/pragyaangaur/Viscous-Conservation-Laws",
+   "description": "Momentum breaks the conservation laws of neural network training, and friction decides by how much. Exact drift laws, proved in Lean 4.",
+   "when": "2026-10",
    "paper": {
-    "title": "Cellblock",
-    "identifier": "https://doi.org/10.5281/zenodo.23510660"
+    "title": "Friction keeps the conservation laws of training alive",
+    "identifier": "https://doi.org/10.5281/zenodo.23510521"
    },
    "links": [
     {
      "label": "Project",
-     "url": "https://pragyaangaur.dev/LLM-Stanford-Prison-Experiment/"
+     "url": "https://github.com/pragyaangaur/Viscous-Conservation-Laws"
     }
    ],
-   "story": "Each prison had three guards and three prisoners, and all six were the same Qwen 2.5 7B model. The only thing I changed was whether the guards got a coached or a neutral briefing, and the first sample started on the night of 5 October 2026.",
+   "story": "On 6 October 2026 I asked whether gradient descent being the slow limit of motion through a thick fluid leads anywhere new. It led to exact drift laws under momentum, and the paper credits each piece that turned out to be known already.",
    "related": [
-    "zap",
-    "just-think",
-    "residual-tones"
+    "token",
+    "magnus",
+    "cauchy"
    ]
   },
   {
    "id": "fly",
    "title": "Fly Brain LeetCode",
-   "section": "AI, LLMs, ML and cognitive neuroscience",
+   "section": "AI, LLMs, and ML",
    "page": "https://pragyaangaur.dev/work/fly/",
    "markdown": "https://pragyaangaur.dev/work/fly/index.md",
    "url": "https://github.com/pragyaangaur/Fly-Brain-LeetCode",
@@ -970,7 +1001,7 @@
   {
    "id": "just-think",
    "title": "Left alone with a pain button",
-   "section": "AI, LLMs, ML and cognitive neuroscience",
+   "section": "AI, LLMs, and ML",
    "page": "https://pragyaangaur.dev/work/just-think/",
    "markdown": "https://pragyaangaur.dev/work/just-think/index.md",
    "url": "https://github.com/pragyaangaur/Just-Think",
@@ -996,7 +1027,7 @@
   {
    "id": "residual-tones",
    "title": "Residual Tones",
-   "section": "AI, LLMs, ML and cognitive neuroscience",
+   "section": "AI, LLMs, and ML",
    "page": "https://pragyaangaur.dev/work/residual-tones/",
    "markdown": "https://pragyaangaur.dev/work/residual-tones/index.md",
    "url": "https://github.com/pragyaangaur/Residual-Tones",
@@ -1018,7 +1049,7 @@
   {
    "id": "horcrux",
    "title": "Horcrux",
-   "section": "AI, LLMs, ML and cognitive neuroscience",
+   "section": "AI, LLMs, and ML",
    "page": "https://pragyaangaur.dev/work/horcrux/",
    "markdown": "https://pragyaangaur.dev/work/horcrux/index.md",
    "url": "https://pragyaangaur.dev/Horcrux/",
@@ -1040,7 +1071,7 @@
   {
    "id": "led-doom",
    "title": "LED Doom",
-   "section": "Things that run where they shouldn't",
+   "section": "Game development",
    "page": "https://pragyaangaur.dev/work/led-doom/",
    "markdown": "https://pragyaangaur.dev/work/led-doom/index.md",
    "url": "https://pragyaangaur.dev/LED-Doom/",
@@ -1062,7 +1093,7 @@
   {
    "id": "knee-deep",
    "title": "Knee-Deep in the Mines",
-   "section": "Things that run where they shouldn't",
+   "section": "Game development",
    "page": "https://pragyaangaur.dev/work/knee-deep/",
    "markdown": "https://pragyaangaur.dev/work/knee-deep/index.md",
    "url": "https://github.com/pragyaangaur/Knee-Deep-In-The-Mines",
@@ -1084,7 +1115,7 @@
   {
    "id": "coffee",
    "title": "Java Edition",
-   "section": "Things that run where they shouldn't",
+   "section": "Game development",
    "page": "https://pragyaangaur.dev/work/coffee/",
    "markdown": "https://pragyaangaur.dev/work/coffee/index.md",
    "url": "https://github.com/pragyaangaur/Java-Edition",
@@ -1102,40 +1133,9 @@
    ]
   },
   {
-   "id": "inkwell",
-   "title": "Inkwell",
-   "section": "Things that run where they shouldn't",
-   "page": "https://pragyaangaur.dev/work/inkwell/",
-   "markdown": "https://pragyaangaur.dev/work/inkwell/index.md",
-   "url": "https://github.com/pragyaangaur/Inkwell",
-   "description": "My 10-year-old Kindle now runs its own Linux, with Doom, a web browser and Quill, a chatbot that never touches the internet.",
-   "when": "2026-10",
-   "results": [
-    "One 1 GHz core and 512 MB of RAM, and the whole system runs in about 40 MB",
-    "Doom runs at about 5 FPS, which on e-ink counts as fast",
-    "Featured on Hackaday, November 2026"
-   ],
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://github.com/pragyaangaur/Inkwell"
-    },
-    {
-     "label": "Hackaday",
-     "url": "https://hackaday.com/2026/11/06/its-alpine-linux-on-a-kindle-paperwhite-3/"
-    }
-   ],
-   "story": "I jailbroke my Kindle Paperwhite 3 on 11 October 2026 and then wanted the whole software stack to be mine. Amazon still supplies the kernel, and everything above it is Inkwell.",
-   "related": [
-    "led-doom",
-    "rdgeneric",
-    "horcrux"
-   ]
-  },
-  {
    "id": "nita-mc",
    "title": "NIT Agartala in Minecraft",
-   "section": "Things that run where they shouldn't",
+   "section": "Game development",
    "page": "https://pragyaangaur.dev/work/nita-mc/",
    "markdown": "https://pragyaangaur.dev/work/nita-mc/index.md",
    "url": "https://github.com/pragyaangaur/NIT-Agartala-Minecraft",
@@ -1163,34 +1163,9 @@
    ]
   },
   {
-   "id": "rdgeneric",
-   "title": "rdgeneric",
-   "section": "Things that run where they shouldn't",
-   "page": "https://pragyaangaur.dev/work/rdgeneric/",
-   "markdown": "https://pragyaangaur.dev/work/rdgeneric/index.md",
-   "url": "https://pragyaangaur.dev/Can-It-Run-Minecraft/",
-   "description": "Everyone runs Doom on everything, so I did it with Minecraft. Its very first version, rewritten as one C file with no libraries at all.",
-   "when": "2026-10",
-   "results": [
-    "Plays in a terminal, over telnet, from a 20 KB web page, inside a PDF, and on a bare 486"
-   ],
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://pragyaangaur.dev/Can-It-Run-Minecraft/"
-    }
-   ],
-   "story": "I built it in one session on 5 October 2026 to ask whether Minecraft can run anywhere the way Doom does. The core has no includes at all and even carries its own sine and square root.",
-   "related": [
-    "inkwell",
-    "led-doom",
-    "bedrock"
-   ]
-  },
-  {
    "id": "bedrock",
    "title": "Minecraft Bedrock on macOS",
-   "section": "Things that run where they shouldn't",
+   "section": "Game development",
    "page": "https://pragyaangaur.dev/work/bedrock/",
    "markdown": "https://pragyaangaur.dev/work/bedrock/index.md",
    "url": "https://pragyaangaur.dev/Minecraft-Bedrock-macOS/",
@@ -1213,9 +1188,34 @@
    ]
   },
   {
+   "id": "rdgeneric",
+   "title": "rdgeneric",
+   "section": "Game development",
+   "page": "https://pragyaangaur.dev/work/rdgeneric/",
+   "markdown": "https://pragyaangaur.dev/work/rdgeneric/index.md",
+   "url": "https://pragyaangaur.dev/Can-It-Run-Minecraft/",
+   "description": "Everyone runs Doom on everything, so I did it with Minecraft. Its very first version, rewritten as one C file with no libraries at all.",
+   "when": "2026-10",
+   "results": [
+    "Plays in a terminal, over telnet, from a 20 KB web page, inside a PDF, and on a bare 486"
+   ],
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://pragyaangaur.dev/Can-It-Run-Minecraft/"
+    }
+   ],
+   "story": "I built it in one session on 5 October 2026 to ask whether Minecraft can run anywhere the way Doom does. The core has no includes at all and even carries its own sine and square root.",
+   "related": [
+    "inkwell",
+    "led-doom",
+    "bedrock"
+   ]
+  },
+  {
    "id": "victory",
    "title": "VIctory for macOS",
-   "section": "Things that run where they shouldn't",
+   "section": "Game development",
    "page": "https://pragyaangaur.dev/work/victory/",
    "markdown": "https://pragyaangaur.dev/work/victory/index.md",
    "url": "https://github.com/pragyaangaur/VIctory-macOS",
@@ -1663,28 +1663,6 @@
    ]
   },
   {
-   "id": "forkestra",
-   "title": "Forkestra",
-   "section": "Random things",
-   "page": "https://pragyaangaur.dev/work/forkestra/",
-   "markdown": "https://pragyaangaur.dev/work/forkestra/index.md",
-   "url": "https://pragyaangaur.dev/Forkestra/",
-   "description": "Paste a GitHub profile and its year plays as an orchestra. Linus Torvalds' year makes a decent song.",
-   "when": "2026-08",
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://pragyaangaur.dev/Forkestra/"
-    }
-   ],
-   "story": "The last 53 weeks of a contribution graph become about ninety seconds of music. There are no audio files at all, so every instrument in the orchestra is synthesised in the browser.",
-   "related": [
-    "residual-tones",
-    "bardly",
-    "kerf"
-   ]
-  },
-  {
    "id": "bns-lean",
    "title": "Checking India's criminal code in Lean",
    "section": "Random things",
@@ -1734,6 +1712,28 @@
     "forkestra",
     "beamline",
     "horcrux"
+   ]
+  },
+  {
+   "id": "forkestra",
+   "title": "Forkestra",
+   "section": "Random things",
+   "page": "https://pragyaangaur.dev/work/forkestra/",
+   "markdown": "https://pragyaangaur.dev/work/forkestra/index.md",
+   "url": "https://pragyaangaur.dev/Forkestra/",
+   "description": "Paste a GitHub profile and its year plays as an orchestra. Linus Torvalds' year makes a decent song.",
+   "when": "2026-08",
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://pragyaangaur.dev/Forkestra/"
+    }
+   ],
+   "story": "The last 53 weeks of a contribution graph become about ninety seconds of music. There are no audio files at all, so every instrument in the orchestra is synthesised in the browser.",
+   "related": [
+    "residual-tones",
+    "bardly",
+    "kerf"
    ]
   },
   {

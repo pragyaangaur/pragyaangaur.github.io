@@ -2,7 +2,7 @@
 
 > A preregistered test of whether a language model left alone will press a button that steers it into pain.
 
-October 2026. Section: AI, LLMs, ML and cognitive neuroscience.
+October 2026. Section: AI, LLMs, and ML.
 
 Paper: [Left Alone with a Pain Button](https://doi.org/10.5281/zenodo.23510640)
 

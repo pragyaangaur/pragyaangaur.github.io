@@ -2,7 +2,7 @@
 
 > Tom Riddle's diary as a browser tab. Write on the right page and a small model answers in ink on the left.
 
-August 2026. Section: AI, LLMs, ML and cognitive neuroscience.
+August 2026. Section: AI, LLMs, and ML.
 
 ## Story
 

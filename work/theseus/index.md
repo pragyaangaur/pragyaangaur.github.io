@@ -2,7 +2,7 @@
 
 > I swapped the 31 parts of one language model, Qwen, one at a time for the matching parts of another, DeepSeek. After every swap I asked the hybrid who it was.
 
-November 2026. Section: AI, LLMs, ML and cognitive neuroscience.
+November 2026. Section: AI, LLMs, and ML.
 
 “Hello! I'm an AI assistant created by {{ company }} to help with your tasks.” (A hybrid with 26 of its 31 parts from DeepSeek)
 

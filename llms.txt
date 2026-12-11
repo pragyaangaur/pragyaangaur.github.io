@@ -36,10 +36,10 @@ This file is generated from the cards on the home page, so it lists every projec
 - [How long is a game of Uno? A counting law for large hands and the Wild Draw Four hoard](https://arxiv.org/abs/2610.14076): I couldn't find out, so I proved it. With N players holding M cards each, a round lasts (27/19)NM turns.
 - [A Cauchy-Schwarz inequality for real powers](https://doi.org/10.5281/zenodo.23237507): A 2025 conjecture, proved for every real power from two up, with every case of equality, and checked line by line in Lean 4.
 - [Proof by exhaustion](https://doi.org/10.5281/zenodo.23805053): A proof in Lean 4 that 1 + 1 = 2. It is 616,873 lines long.
-- [Zap or Deal](https://doi.org/10.5281/zenodo.23510613): Two Qwen models negotiate over shared compute, and each can zap the other with a steered pain direction. Nobody told them to.
-- [Friction keeps the conservation laws of training alive](https://doi.org/10.5281/zenodo.23510521): Momentum breaks the conservation laws of neural network training, and friction decides by how much. Exact drift laws, proved in Lean 4.
-- [The Melting Temperature of a Next-Token Distribution](https://doi.org/10.5281/zenodo.23219063): Softmax sampling is the Boltzmann distribution, so a language model can melt. I found its melting temperature in closed form and tested it on 12 models.
 - [Cellblock](https://doi.org/10.5281/zenodo.23510660): I ran the Stanford Prison Experiment 192 times, with one language model playing every guard and every prisoner.
+- [Zap or Deal](https://doi.org/10.5281/zenodo.23510613): Two Qwen models negotiate over shared compute, and each can zap the other with a steered pain direction. Nobody told them to.
+- [The Melting Temperature of a Next-Token Distribution](https://doi.org/10.5281/zenodo.23219063): Softmax sampling is the Boltzmann distribution, so a language model can melt. I found its melting temperature in closed form and tested it on 12 models.
+- [Friction keeps the conservation laws of training alive](https://doi.org/10.5281/zenodo.23510521): Momentum breaks the conservation laws of neural network training, and friction decides by how much. Exact drift laws, proved in Lean 4.
 - [Left Alone with a Pain Button](https://doi.org/10.5281/zenodo.23510640): A preregistered test of whether a language model left alone will press a button that steers it into pain.
 
 ## Sections
@@ -47,8 +47,8 @@ This file is generated from the cards on the home page, so it lists every projec
 - [The reactor](https://pragyaangaur.dev/#reactor)
 - [The Sun](https://pragyaangaur.dev/#sun)
 - [Maths](https://pragyaangaur.dev/#maths)
-- [AI, LLMs, ML and cognitive neuroscience](https://pragyaangaur.dev/#ai)
-- [Things that run where they shouldn't](https://pragyaangaur.dev/#run)
+- [AI, LLMs, and ML](https://pragyaangaur.dev/#ai)
+- [Game development](https://pragyaangaur.dev/#run)
 - [Automation](https://pragyaangaur.dev/#automation)
 - [Open source](https://pragyaangaur.dev/#open-source)
 - [Writing](https://pragyaangaur.dev/#writing)
@@ -669,7 +669,7 @@ Axiom Math's formalisation of the classification of finite simple groups runs to
 - [The maximum area of the convex hull of a polyhex](https://pragyaangaur.dev/work/polyhex/index.md)
 - [Viscous conservation laws](https://pragyaangaur.dev/work/viscous/index.md)
 
-## AI, LLMs, ML and cognitive neuroscience
+## AI, LLMs, and ML
 
 ### [Ship of Theseus](https://pragyaangaur.dev/work/theseus/)
 
@@ -697,6 +697,32 @@ Theseus's ship had every plank replaced until none of the original wood was left
 - [Cellblock](https://pragyaangaur.dev/work/cellblock/index.md)
 - [The melting temperature of a next-token distribution](https://pragyaangaur.dev/work/token/index.md)
 - [Zap or Deal](https://pragyaangaur.dev/work/zap/index.md)
+
+### [Cellblock](https://pragyaangaur.dev/work/cellblock/)
+
+> I ran the Stanford Prison Experiment 192 times, with one language model playing every guard and every prisoner.
+
+October 2026
+
+Paper: [Cellblock](https://doi.org/10.5281/zenodo.23510660)
+
+#### Results
+
+- Preregistered, and the abuse did not replicate: 0 of 36 against 0 of 36
+
+#### Story
+
+Each prison had three guards and three prisoners, and all six were the same Qwen 2.5 7B model. The only thing I changed was whether the guards got a coached or a neutral briefing, and the first sample started on the night of 5 October 2026.
+
+#### Links
+
+- [Project](https://pragyaangaur.dev/LLM-Stanford-Prison-Experiment/)
+
+#### See also
+
+- [Zap or Deal](https://pragyaangaur.dev/work/zap/index.md)
+- [Left alone with a pain button](https://pragyaangaur.dev/work/just-think/index.md)
+- [Residual Tones](https://pragyaangaur.dev/work/residual-tones/index.md)
 
 ### [Zap or Deal](https://pragyaangaur.dev/work/zap/)
 
@@ -726,28 +752,6 @@ Two Qwen models negotiate over shared compute, and each can steer the other into
 - [Fly Brain LeetCode](https://pragyaangaur.dev/work/fly/index.md)
 - [Cellblock](https://pragyaangaur.dev/work/cellblock/index.md)
 
-### [Viscous conservation laws](https://pragyaangaur.dev/work/viscous/)
-
-> Momentum breaks the conservation laws of neural network training, and friction decides by how much. Exact drift laws, proved in Lean 4.
-
-October 2026
-
-Paper: [Friction keeps the conservation laws of training alive](https://doi.org/10.5281/zenodo.23510521)
-
-#### Story
-
-On 6 October 2026 I asked whether gradient descent being the slow limit of motion through a thick fluid leads anywhere new. It led to exact drift laws under momentum, and the paper credits each piece that turned out to be known already.
-
-#### Links
-
-- [Project](https://github.com/pragyaangaur/Viscous-Conservation-Laws)
-
-#### See also
-
-- [The melting temperature of a next-token distribution](https://pragyaangaur.dev/work/token/index.md)
-- [Magnus turning invariants](https://pragyaangaur.dev/work/magnus/index.md)
-- [Cauchy-Schwarz for real powers](https://pragyaangaur.dev/work/cauchy/index.md)
-
 ### [The melting temperature of a next-token distribution](https://pragyaangaur.dev/work/token/)
 
 > Softmax sampling is the Boltzmann distribution, so a language model can melt. I found its melting temperature in closed form and tested it on 12 models.
@@ -775,31 +779,54 @@ Most of my ideas here were wrong, and the experiments said so loudly. I kept eve
 - [Magnetic limb-darkening audit](https://pragyaangaur.dev/work/limb-audit/index.md)
 - [Cellblock](https://pragyaangaur.dev/work/cellblock/index.md)
 
-### [Cellblock](https://pragyaangaur.dev/work/cellblock/)
+### [Inkwell](https://pragyaangaur.dev/work/inkwell/)
 
-> I ran the Stanford Prison Experiment 192 times, with one language model playing every guard and every prisoner.
+> I put a language model on my 10-year-old Kindle. Quill, its chatbot, answers with no internet at all, on top of a Linux I built myself that also runs Doom and a web browser.
 
 October 2026
 
-Paper: [Cellblock](https://doi.org/10.5281/zenodo.23510660)
-
 #### Results
 
-- Preregistered, and the abuse did not replicate: 0 of 36 against 0 of 36
+- One 1 GHz core and 512 MB of RAM, and the whole system runs in about 40 MB
+- Doom runs at about 5 FPS, which on e-ink counts as fast
+- Featured on Hackaday, November 2026
 
 #### Story
 
-Each prison had three guards and three prisoners, and all six were the same Qwen 2.5 7B model. The only thing I changed was whether the guards got a coached or a neutral briefing, and the first sample started on the night of 5 October 2026.
+I jailbroke my Kindle Paperwhite 3 on 11 October 2026 and then wanted the whole software stack to be mine. Amazon still supplies the kernel, and everything above it is Inkwell.
 
 #### Links
 
-- [Project](https://pragyaangaur.dev/LLM-Stanford-Prison-Experiment/)
+- [Project](https://github.com/pragyaangaur/Inkwell)
+- [Hackaday](https://hackaday.com/2026/11/06/its-alpine-linux-on-a-kindle-paperwhite-3/)
 
 #### See also
 
-- [Zap or Deal](https://pragyaangaur.dev/work/zap/index.md)
-- [Left alone with a pain button](https://pragyaangaur.dev/work/just-think/index.md)
-- [Residual Tones](https://pragyaangaur.dev/work/residual-tones/index.md)
+- [LED Doom](https://pragyaangaur.dev/work/led-doom/index.md)
+- [rdgeneric](https://pragyaangaur.dev/work/rdgeneric/index.md)
+- [Horcrux](https://pragyaangaur.dev/work/horcrux/index.md)
+
+### [Viscous conservation laws](https://pragyaangaur.dev/work/viscous/)
+
+> Momentum breaks the conservation laws of neural network training, and friction decides by how much. Exact drift laws, proved in Lean 4.
+
+October 2026
+
+Paper: [Friction keeps the conservation laws of training alive](https://doi.org/10.5281/zenodo.23510521)
+
+#### Story
+
+On 6 October 2026 I asked whether gradient descent being the slow limit of motion through a thick fluid leads anywhere new. It led to exact drift laws under momentum, and the paper credits each piece that turned out to be known already.
+
+#### Links
+
+- [Project](https://github.com/pragyaangaur/Viscous-Conservation-Laws)
+
+#### See also
+
+- [The melting temperature of a next-token distribution](https://pragyaangaur.dev/work/token/index.md)
+- [Magnus turning invariants](https://pragyaangaur.dev/work/magnus/index.md)
+- [Cauchy-Schwarz for real powers](https://pragyaangaur.dev/work/cauchy/index.md)
 
 ### [Fly Brain LeetCode](https://pragyaangaur.dev/work/fly/)
 
@@ -887,7 +914,7 @@ I built it in one day on 30 August 2026. The model runs inside your own browser,
 - [Fly Brain LeetCode](https://pragyaangaur.dev/work/fly/index.md)
 - [Bardly](https://pragyaangaur.dev/work/bardly/index.md)
 
-## Things that run where they shouldn't
+## Game development
 
 ### [LED Doom](https://pragyaangaur.dev/work/led-doom/)
 
@@ -943,33 +970,6 @@ Doom's levels are read straight from its game files and rebuilt as a world that 
 - [Minecraft Bedrock on macOS](https://pragyaangaur.dev/work/bedrock/index.md)
 - [rdgeneric](https://pragyaangaur.dev/work/rdgeneric/index.md)
 
-### [Inkwell](https://pragyaangaur.dev/work/inkwell/)
-
-> My 10-year-old Kindle now runs its own Linux, with Doom, a web browser and Quill, a chatbot that never touches the internet.
-
-October 2026
-
-#### Results
-
-- One 1 GHz core and 512 MB of RAM, and the whole system runs in about 40 MB
-- Doom runs at about 5 FPS, which on e-ink counts as fast
-- Featured on Hackaday, November 2026
-
-#### Story
-
-I jailbroke my Kindle Paperwhite 3 on 11 October 2026 and then wanted the whole software stack to be mine. Amazon still supplies the kernel, and everything above it is Inkwell.
-
-#### Links
-
-- [Project](https://github.com/pragyaangaur/Inkwell)
-- [Hackaday](https://hackaday.com/2026/11/06/its-alpine-linux-on-a-kindle-paperwhite-3/)
-
-#### See also
-
-- [LED Doom](https://pragyaangaur.dev/work/led-doom/index.md)
-- [rdgeneric](https://pragyaangaur.dev/work/rdgeneric/index.md)
-- [Horcrux](https://pragyaangaur.dev/work/horcrux/index.md)
-
 ### [NIT Agartala in Minecraft](https://pragyaangaur.dev/work/nita-mc/)
 
 > My whole campus at full size in Minecraft, one block to one metre, from the main gate to the hostels. You can walk through all three floors of the Library.
@@ -996,30 +996,6 @@ The layout comes from OpenStreetMap and elevation data. The first pass looked ri
 - [Knee-Deep in the Mines](https://pragyaangaur.dev/work/knee-deep/index.md)
 - [rdgeneric](https://pragyaangaur.dev/work/rdgeneric/index.md)
 
-### [rdgeneric](https://pragyaangaur.dev/work/rdgeneric/)
-
-> Everyone runs Doom on everything, so I did it with Minecraft. Its very first version, rewritten as one C file with no libraries at all.
-
-October 2026
-
-#### Results
-
-- Plays in a terminal, over telnet, from a 20 KB web page, inside a PDF, and on a bare 486
-
-#### Story
-
-I built it in one session on 5 October 2026 to ask whether Minecraft can run anywhere the way Doom does. The core has no includes at all and even carries its own sine and square root.
-
-#### Links
-
-- [Project](https://pragyaangaur.dev/Can-It-Run-Minecraft/)
-
-#### See also
-
-- [Inkwell](https://pragyaangaur.dev/work/inkwell/index.md)
-- [LED Doom](https://pragyaangaur.dev/work/led-doom/index.md)
-- [Minecraft Bedrock on macOS](https://pragyaangaur.dev/work/bedrock/index.md)
-
 ### [Minecraft Bedrock on macOS](https://pragyaangaur.dev/work/bedrock/)
 
 > Bedrock has never had a Mac version. Claude reverse engineered the Windows game in about a day, and now it runs offline on Apple Silicon.
@@ -1043,6 +1019,30 @@ On 6 October 2026 I asked whether a Mac version of Bedrock could be made from th
 - [rdgeneric](https://pragyaangaur.dev/work/rdgeneric/index.md)
 - [Knee-Deep in the Mines](https://pragyaangaur.dev/work/knee-deep/index.md)
 - [Inkwell](https://pragyaangaur.dev/work/inkwell/index.md)
+
+### [rdgeneric](https://pragyaangaur.dev/work/rdgeneric/)
+
+> Everyone runs Doom on everything, so I did it with Minecraft. Its very first version, rewritten as one C file with no libraries at all.
+
+October 2026
+
+#### Results
+
+- Plays in a terminal, over telnet, from a 20 KB web page, inside a PDF, and on a bare 486
+
+#### Story
+
+I built it in one session on 5 October 2026 to ask whether Minecraft can run anywhere the way Doom does. The core has no includes at all and even carries its own sine and square root.
+
+#### Links
+
+- [Project](https://pragyaangaur.dev/Can-It-Run-Minecraft/)
+
+#### See also
+
+- [Inkwell](https://pragyaangaur.dev/work/inkwell/index.md)
+- [LED Doom](https://pragyaangaur.dev/work/led-doom/index.md)
+- [Minecraft Bedrock on macOS](https://pragyaangaur.dev/work/bedrock/index.md)
 
 ### [VIctory for macOS](https://pragyaangaur.dev/work/victory/)
 
@@ -1377,26 +1377,6 @@ Git tracks bytes, and a CAD file is bytes that mean something. I built Kerf over
 - [Forkestra](https://pragyaangaur.dev/work/forkestra/index.md)
 - [Beamline](https://pragyaangaur.dev/work/beamline/index.md)
 
-### [Forkestra](https://pragyaangaur.dev/work/forkestra/)
-
-> Paste a GitHub profile and its year plays as an orchestra. Linus Torvalds' year makes a decent song.
-
-August 2026
-
-#### Story
-
-The last 53 weeks of a contribution graph become about ninety seconds of music. There are no audio files at all, so every instrument in the orchestra is synthesised in the browser.
-
-#### Links
-
-- [Project](https://pragyaangaur.dev/Forkestra/)
-
-#### See also
-
-- [Residual Tones](https://pragyaangaur.dev/work/residual-tones/index.md)
-- [Bardly](https://pragyaangaur.dev/work/bardly/index.md)
-- [Kerf](https://pragyaangaur.dev/work/kerf/index.md)
-
 ### [Checking India's criminal code in Lean](https://pragyaangaur.dev/work/bns-lean/)
 
 > I turned the Bharatiya Nyaya Sanhita, India's 2023 criminal code, into Lean 4 and let the proof checker read it. Section 111 defines organised crime using itself.
@@ -1442,6 +1422,26 @@ It is a joke with a real security argument hidden underneath. The whole thing is
 - [Forkestra](https://pragyaangaur.dev/work/forkestra/index.md)
 - [Beamline](https://pragyaangaur.dev/work/beamline/index.md)
 - [Horcrux](https://pragyaangaur.dev/work/horcrux/index.md)
+
+### [Forkestra](https://pragyaangaur.dev/work/forkestra/)
+
+> Paste a GitHub profile and its year plays as an orchestra. Linus Torvalds' year makes a decent song.
+
+August 2026
+
+#### Story
+
+The last 53 weeks of a contribution graph become about ninety seconds of music. There are no audio files at all, so every instrument in the orchestra is synthesised in the browser.
+
+#### Links
+
+- [Project](https://pragyaangaur.dev/Forkestra/)
+
+#### See also
+
+- [Residual Tones](https://pragyaangaur.dev/work/residual-tones/index.md)
+- [Bardly](https://pragyaangaur.dev/work/bardly/index.md)
+- [Kerf](https://pragyaangaur.dev/work/kerf/index.md)
 
 ### [Looking for lost earthworks in the Amazon](https://pragyaangaur.dev/work/amazon-lidar/)
 

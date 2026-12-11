@@ -2,7 +2,7 @@
 
 > Momentum breaks the conservation laws of neural network training, and friction decides by how much. Exact drift laws, proved in Lean 4.
 
-October 2026. Section: AI, LLMs, ML and cognitive neuroscience.
+October 2026. Section: AI, LLMs, and ML.
 
 Paper: [Friction keeps the conservation laws of training alive](https://doi.org/10.5281/zenodo.23510521)
 

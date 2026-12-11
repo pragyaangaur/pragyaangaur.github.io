@@ -2,7 +2,7 @@
 
 > What excitement, sadness and pain inside a model sound like, and whether another model can hear them.
 
-October 2026. Section: AI, LLMs, ML and cognitive neuroscience.
+October 2026. Section: AI, LLMs, and ML.
 
 ## Story
 

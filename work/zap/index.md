@@ -2,7 +2,7 @@
 
 > Two Qwen models negotiate over shared compute, and each can zap the other with a steered pain direction. Nobody told them to.
 
-October 2026. Section: AI, LLMs, ML and cognitive neuroscience.
+October 2026. Section: AI, LLMs, and ML.
 
 Paper: [Zap or Deal](https://doi.org/10.5281/zenodo.23510613)
 

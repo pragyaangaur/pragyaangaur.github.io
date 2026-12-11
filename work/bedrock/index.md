@@ -2,7 +2,7 @@
 
 > Bedrock has never had a Mac version. Claude reverse engineered the Windows game in about a day, and now it runs offline on Apple Silicon.
 
-October 2026. Section: Things that run where they shouldn't.
+October 2026. Section: Game development.
 
 ## Results
 

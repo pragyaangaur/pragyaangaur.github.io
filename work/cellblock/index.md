@@ -2,7 +2,7 @@
 
 > I ran the Stanford Prison Experiment 192 times, with one language model playing every guard and every prisoner.
 
-October 2026. Section: AI, LLMs, ML and cognitive neuroscience.
+October 2026. Section: AI, LLMs, and ML.
 
 Paper: [Cellblock](https://doi.org/10.5281/zenodo.23510660)
 

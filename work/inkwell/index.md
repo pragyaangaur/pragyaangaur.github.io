@@ -1,8 +1,8 @@
 # Inkwell
 
-> My 10-year-old Kindle now runs its own Linux, with Doom, a web browser and Quill, a chatbot that never touches the internet.
+> I put a language model on my 10-year-old Kindle. Quill, its chatbot, answers with no internet at all, on top of a Linux I built myself that also runs Doom and a web browser.
 
-October 2026. Section: Things that run where they shouldn't.
+October 2026. Section: AI, LLMs, and ML.
 
 ## Results
 

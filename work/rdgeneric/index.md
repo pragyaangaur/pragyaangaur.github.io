@@ -2,7 +2,7 @@
 
 > Everyone runs Doom on everything, so I did it with Minecraft. Its very first version, rewritten as one C file with no libraries at all.
 
-October 2026. Section: Things that run where they shouldn't.
+October 2026. Section: Game development.
 
 ## Results
 

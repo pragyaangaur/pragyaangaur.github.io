@@ -2,7 +2,7 @@
 
 > All 138,639 neurons of a real fruit fly, frozen exactly as mapped by FlyWire, solving LeetCode.
 
-September 2026. Section: AI, LLMs, ML and cognitive neuroscience.
+September 2026. Section: AI, LLMs, and ML.
 
 ## Results
 

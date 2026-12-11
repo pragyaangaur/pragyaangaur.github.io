@@ -2,7 +2,7 @@
 
 > Softmax sampling is the Boltzmann distribution, so a language model can melt. I found its melting temperature in closed form and tested it on 12 models.
 
-October 2026. Section: AI, LLMs, ML and cognitive neuroscience.
+October 2026. Section: AI, LLMs, and ML.
 
 Paper: [The Melting Temperature of a Next-Token Distribution](https://doi.org/10.5281/zenodo.23219063)
 
