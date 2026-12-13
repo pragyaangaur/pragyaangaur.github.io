@@ -10,7 +10,7 @@ Git tracks bytes, and a CAD file is bytes that mean something. I built Kerf over
 
 ## Links
 
-- [Project](https://pragyaangaur.dev/Kerf/)
+- [Project](https://pragyaangaur.dev/kerf/)
 
 ## See also
 

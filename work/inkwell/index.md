@@ -16,7 +16,7 @@ I jailbroke my Kindle Paperwhite 3 on 11 October 2026 and then wanted the whole 
 
 ## Links
 
-- [Project](https://github.com/pragyaangaur/Inkwell)
+- [Project](https://github.com/pragyaangaur/inkwell)
 - [Hackaday](https://hackaday.com/2026/11/06/its-alpine-linux-on-a-kindle-paperwhite-3/)
 
 ## See also

@@ -15,7 +15,7 @@ After NumPy and einsteinpy I wanted a text where a bug matters more than in a li
 
 ## Links
 
-- [Project](https://github.com/pragyaangaur/BNS-Lean-Check)
+- [Project](https://github.com/pragyaangaur/bns-lean-check)
 - [Report on Zenodo](https://doi.org/10.5281/zenodo.24983275)
 
 ## See also

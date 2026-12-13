@@ -10,7 +10,7 @@ Section: The Reactor.
 
 ## Links
 
-- [Project](https://github.com/pragyaangaur/SkyCatcher)
+- [Project](https://github.com/pragyaangaur/skycatcher)
 
 ## See also
 

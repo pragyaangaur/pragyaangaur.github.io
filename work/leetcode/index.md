@@ -10,7 +10,7 @@ Section: Automation.
 
 ## Links
 
-- [Project](https://github.com/pragyaangaur/1337-Bot)
+- [Project](https://github.com/pragyaangaur/1337-bot)
 
 ## See also
 

@@ -18,7 +18,7 @@ Two Qwen models negotiate over shared compute, and each can steer the other into
 
 ## Links
 
-- [Project](https://github.com/pragyaangaur/Zap-Or-Deal)
+- [Project](https://github.com/pragyaangaur/zap-or-deal)
 
 ## See also
 

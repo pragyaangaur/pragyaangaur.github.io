@@ -15,8 +15,8 @@ Python and Julia had already been checked against Lean models, and nobody had do
 
 ## Links
 
-- [Project](https://github.com/pragyaangaur/NumPy-Lean-Check)
-- [Article](https://pragyaangaur.dev/NumPy-Lean-Check/)
+- [Project](https://github.com/pragyaangaur/numpy-lean-check)
+- [Article](https://pragyaangaur.dev/numpy-lean-check/)
 - [Issue #33305](https://github.com/numpy/numpy/issues/33305)
 
 ## See also

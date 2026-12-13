@@ -15,7 +15,7 @@ Setu means bridge, and SETU carries a measurement made in space to a switching d
 
 ## Links
 
-- [Project](https://pragyaangaur.dev/SETU/)
+- [Project](https://pragyaangaur.dev/setu/)
 
 ## See also
 

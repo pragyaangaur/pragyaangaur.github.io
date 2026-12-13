@@ -10,7 +10,7 @@ It is a joke with a real security argument hidden underneath. The whole thing is
 
 ## Links
 
-- [Project](https://pragyaangaur.dev/Bardly/)
+- [Project](https://pragyaangaur.dev/bardly/)
 
 ## See also
 

@@ -10,7 +10,7 @@ Doom's levels are read straight from its game files and rebuilt as a world that 
 
 ## Links
 
-- [Project](https://github.com/pragyaangaur/Knee-Deep-In-The-Mines)
+- [Project](https://github.com/pragyaangaur/knee-deep-in-the-mines)
 
 ## See also
 

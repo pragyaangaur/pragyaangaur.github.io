@@ -12,7 +12,7 @@ This is my version of Wilson's famous study where people left alone with their t
 
 ## Links
 
-- [Project](https://github.com/pragyaangaur/Just-Think)
+- [Project](https://github.com/pragyaangaur/just-think)
 
 ## See also
 

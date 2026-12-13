@@ -14,7 +14,7 @@ The project began as a wrapper around the batman transit modelling package and s
 
 ## Links
 
-- [Project](https://github.com/pragyaangaur/Magnetic-Limb-Darkening-Audit)
+- [Project](https://github.com/pragyaangaur/magnetic-limb-darkening-audit)
 
 ## See also
 

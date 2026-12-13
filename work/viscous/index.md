@@ -12,7 +12,7 @@ On 6 October 2026 I asked whether gradient descent being the slow limit of motio
 
 ## Links
 
-- [Project](https://github.com/pragyaangaur/Viscous-Conservation-Laws)
+- [Project](https://github.com/pragyaangaur/viscous-conservation-laws)
 
 ## See also
 

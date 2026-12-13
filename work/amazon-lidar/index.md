@@ -14,7 +14,7 @@ Pietro Miotti found a Maya site with lidar and AI agents, then learned it was al
 
 ## Links
 
-- [Project](https://github.com/pragyaangaur/Amazon-Earthworks-Lidar)
+- [Project](https://github.com/pragyaangaur/amazon-earthworks-lidar)
 
 ## See also
 

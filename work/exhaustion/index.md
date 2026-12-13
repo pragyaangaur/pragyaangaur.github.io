@@ -18,7 +18,7 @@ Axiom Math's formalisation of the classification of finite simple groups runs to
 ## Links
 
 - [Project](https://doi.org/10.5281/zenodo.23805053)
-- [Code](https://github.com/pragyaangaur/Proof-By-Exhaustion)
+- [Code](https://github.com/pragyaangaur/proof-by-exhaustion)
 
 ## See also
 

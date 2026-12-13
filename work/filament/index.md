@@ -12,7 +12,7 @@ October 2026. Section: The Sun.
 
 ## Links
 
-- [Project](https://github.com/pragyaangaur/NSO-Solar-Filament-Challenge)
+- [Project](https://github.com/pragyaangaur/nso-solar-filament-challenge)
 
 ## See also
 

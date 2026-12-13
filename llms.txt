@@ -94,7 +94,7 @@ I wanted to know whether the copper catalyst inside SkyCatcher could survive its
 
 - [Project](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009719/v1)
 - [ChemRxiv](https://doi.org/10.26434/chemrxiv.15009719/v1)
-- [Code](https://github.com/pragyaangaur/Renewing-Catalyst-Kinetics)
+- [Code](https://github.com/pragyaangaur/renewing-catalyst-kinetics)
 
 #### See also
 
@@ -121,7 +121,7 @@ SkyCatcher started with a simple wish to stop chimneys in India from breathing s
 #### Links
 
 - [Project](https://bevisioneers.world/profile/pragyaan-gaur)
-- [Code](https://github.com/pragyaangaur/SkyCatcher)
+- [Code](https://github.com/pragyaangaur/skycatcher)
 
 #### See also
 
@@ -153,7 +153,7 @@ SkyCatcher started with a simple wish to stop chimneys in India from breathing s
 
 #### Links
 
-- [Project](https://github.com/pragyaangaur/SkyCatcher)
+- [Project](https://github.com/pragyaangaur/skycatcher)
 
 #### See also
 
@@ -195,7 +195,7 @@ Setu means bridge, and SETU carries a measurement made in space to a switching d
 
 #### Links
 
-- [Project](https://pragyaangaur.dev/SETU/)
+- [Project](https://pragyaangaur.dev/setu/)
 
 #### See also
 
@@ -217,7 +217,7 @@ October 2026
 
 #### Links
 
-- [Project](https://github.com/pragyaangaur/NSO-Solar-Filament-Challenge)
+- [Project](https://github.com/pragyaangaur/nso-solar-filament-challenge)
 
 #### See also
 
@@ -238,7 +238,7 @@ Research intern, April to July 2026, Göttingen
 
 #### Links
 
-- [Project](https://github.com/pragyaangaur/MPS-Internship)
+- [Project](https://github.com/pragyaangaur/mps-internship)
 
 #### See also
 
@@ -296,7 +296,7 @@ I drew the Sun the way Hamid Naderi Yeganeh draws his pictures, with a closed fo
 
 #### Links
 
-- [Project](https://pragyaangaur.dev/Sunion/)
+- [Project](https://pragyaangaur.dev/sunion/)
 
 #### See also
 
@@ -320,7 +320,7 @@ Heliox began as SunPy rebuilt offline to see how a solar toolkit fits together. 
 
 #### Links
 
-- [Project](https://github.com/pragyaangaur/Heliox)
+- [Project](https://github.com/pragyaangaur/heliox)
 
 #### See also
 
@@ -344,7 +344,7 @@ The project began as a wrapper around the batman transit modelling package and s
 
 #### Links
 
-- [Project](https://github.com/pragyaangaur/Magnetic-Limb-Darkening-Audit)
+- [Project](https://github.com/pragyaangaur/magnetic-limb-darkening-audit)
 
 #### See also
 
@@ -374,7 +374,7 @@ The question came from Sascha Kurz in 2008 and sat waiting for an answer. I prov
 
 - [Project](https://arxiv.org/abs/2609.30310)
 - [OEIS A399934](https://oeis.org/A399934)
-- [Lean proof](https://github.com/pragyaangaur/Polyhex-Hull)
+- [Lean proof](https://github.com/pragyaangaur/polyhex-hull)
 - [Palomar registry](https://palomar-registry.org/entry?id=PALOMAR-2026-10-27-000022&version=1)
 
 #### See also
@@ -404,7 +404,7 @@ The SAIR Foundation and Caltech ran a challenge on the conjecture, and I entered
 #### Links
 
 - [Project](https://doi.org/10.5281/zenodo.24035724)
-- [Code and Lean](https://github.com/pragyaangaur/Andrews-Curtis-Conjecture)
+- [Code and Lean](https://github.com/pragyaangaur/andrews-curtis-conjecture)
 
 #### See also
 
@@ -429,7 +429,7 @@ Counting shapes on a flat grid is hard enough, and on the hyperbolic plane the c
 #### Links
 
 - [Project](https://oeis.org/A390200)
-- [Code](https://github.com/pragyaangaur/Hyperbolic-Polyplet-Enumerator)
+- [Code](https://github.com/pragyaangaur/hyperbolic-polyplet-enumerator)
 
 #### See also
 
@@ -454,7 +454,7 @@ After NumPy I wanted to try the same method on a physics library, with Physlib a
 
 #### Links
 
-- [Project](https://github.com/pragyaangaur/EinsteinPy-Lean-Check)
+- [Project](https://github.com/pragyaangaur/einsteinpy-lean-check)
 - [Issue #712](https://github.com/einsteinpy/einsteinpy/issues/712)
 
 #### See also
@@ -483,7 +483,7 @@ The question was whether two balls thrown in opposite directions, spinning oppos
 #### Links
 
 - [Project](https://arxiv.org/abs/2609.30305)
-- [Code](https://github.com/pragyaangaur/Magnus-Turning-Invariants)
+- [Code](https://github.com/pragyaangaur/magnus-turning-invariants)
 
 #### See also
 
@@ -509,8 +509,8 @@ I wanted one place to see which new maths papers come with code or Lean proofs. 
 
 #### Links
 
-- [Project](https://pragyaangaur.dev/Paperlane/)
-- [Code](https://github.com/pragyaangaur/Paperlane)
+- [Project](https://pragyaangaur.dev/paperlane/)
+- [Code](https://github.com/pragyaangaur/paperlane)
 
 #### See also
 
@@ -533,7 +533,7 @@ TriKing now also lives on my jailbroken Kindle, where you tap to rotate and flic
 #### Links
 
 - [Project](https://triking.itch.io/triking)
-- [Code](https://github.com/pragyaangaur/TriKing)
+- [Code](https://github.com/pragyaangaur/triking)
 
 #### See also
 
@@ -558,8 +558,8 @@ Python and Julia had already been checked against Lean models, and nobody had do
 
 #### Links
 
-- [Project](https://github.com/pragyaangaur/NumPy-Lean-Check)
-- [Article](https://pragyaangaur.dev/NumPy-Lean-Check/)
+- [Project](https://github.com/pragyaangaur/numpy-lean-check)
+- [Article](https://pragyaangaur.dev/numpy-lean-check/)
 - [Issue #33305](https://github.com/numpy/numpy/issues/33305)
 
 #### See also
@@ -588,7 +588,7 @@ On 7 October 2026 I wondered whether anyone knew how long a game of Uno lasts, a
 #### Links
 
 - [Project](https://arxiv.org/abs/2610.14076)
-- [Code](https://github.com/pragyaangaur/Uno-Reverse-Engineered)
+- [Code](https://github.com/pragyaangaur/uno-reverse-engineered)
 
 #### See also
 
@@ -630,9 +630,9 @@ This was my entry to Principia's Fall competition, which asks for a solution, a 
 
 #### Links
 
-- [Project](https://pragyaangaur.dev/Real-Power-Cauchy-Schwarz/)
+- [Project](https://pragyaangaur.dev/real-power-cauchy-schwarz/)
 - [Paper](https://doi.org/10.5281/zenodo.23237507)
-- [Lean proof](https://github.com/pragyaangaur/Real-Power-Cauchy-Schwarz)
+- [Lean proof](https://github.com/pragyaangaur/real-power-cauchy-schwarz)
 - [Palomar registry](https://palomar-registry.org/entry?id=PALOMAR-2026-10-27-000021&version=1)
 
 #### See also
@@ -661,7 +661,7 @@ Axiom Math's formalisation of the classification of finite simple groups runs to
 #### Links
 
 - [Project](https://doi.org/10.5281/zenodo.23805053)
-- [Code](https://github.com/pragyaangaur/Proof-By-Exhaustion)
+- [Code](https://github.com/pragyaangaur/proof-by-exhaustion)
 
 #### See also
 
@@ -690,7 +690,7 @@ Theseus's ship had every plank replaced until none of the original wood was left
 
 #### Links
 
-- [Project](https://github.com/pragyaangaur/Ship-of-Theseus)
+- [Project](https://github.com/pragyaangaur/ship-of-theseus)
 
 #### See also
 
@@ -716,7 +716,7 @@ Each prison had three guards and three prisoners, and all six were the same Qwen
 
 #### Links
 
-- [Project](https://pragyaangaur.dev/LLM-Stanford-Prison-Experiment/)
+- [Project](https://pragyaangaur.dev/llm-stanford-prison-experiment/)
 
 #### See also
 
@@ -744,7 +744,7 @@ Two Qwen models negotiate over shared compute, and each can steer the other into
 
 #### Links
 
-- [Project](https://github.com/pragyaangaur/Zap-Or-Deal)
+- [Project](https://github.com/pragyaangaur/zap-or-deal)
 
 #### See also
 
@@ -771,7 +771,7 @@ Most of my ideas here were wrong, and the experiments said so loudly. I kept eve
 
 #### Links
 
-- [Project](https://github.com/pragyaangaur/Token-Thermodynamics)
+- [Project](https://github.com/pragyaangaur/token-thermodynamics)
 
 #### See also
 
@@ -797,7 +797,7 @@ I jailbroke my Kindle Paperwhite 3 on 11 October 2026 and then wanted the whole 
 
 #### Links
 
-- [Project](https://github.com/pragyaangaur/Inkwell)
+- [Project](https://github.com/pragyaangaur/inkwell)
 - [Hackaday](https://hackaday.com/2026/11/06/its-alpine-linux-on-a-kindle-paperwhite-3/)
 
 #### See also
@@ -820,7 +820,7 @@ On 6 October 2026 I asked whether gradient descent being the slow limit of motio
 
 #### Links
 
-- [Project](https://github.com/pragyaangaur/Viscous-Conservation-Laws)
+- [Project](https://github.com/pragyaangaur/viscous-conservation-laws)
 
 #### See also
 
@@ -844,7 +844,7 @@ This started as a follow up to an interview practice tool I had built. The fly's
 
 #### Links
 
-- [Project](https://github.com/pragyaangaur/Fly-Brain-LeetCode)
+- [Project](https://github.com/pragyaangaur/fly-brain-leetcode)
 
 #### See also
 
@@ -866,7 +866,7 @@ This is my version of Wilson's famous study where people left alone with their t
 
 #### Links
 
-- [Project](https://github.com/pragyaangaur/Just-Think)
+- [Project](https://github.com/pragyaangaur/just-think)
 
 #### See also
 
@@ -886,7 +886,7 @@ I took the emotion directions from the Pain Axis study and turned them into soun
 
 #### Links
 
-- [Project](https://github.com/pragyaangaur/Residual-Tones)
+- [Project](https://github.com/pragyaangaur/residual-tones)
 
 #### See also
 
@@ -906,7 +906,7 @@ I built it in one day on 30 August 2026. The model runs inside your own browser,
 
 #### Links
 
-- [Project](https://pragyaangaur.dev/Horcrux/)
+- [Project](https://pragyaangaur.dev/horcrux/)
 
 #### See also
 
@@ -928,7 +928,7 @@ I built it on 5 October 2026, and a test bot that only sees the LED colour clear
 
 #### Links
 
-- [Project](https://pragyaangaur.dev/LED-Doom/)
+- [Project](https://pragyaangaur.dev/led-doom/)
 
 #### See also
 
@@ -948,7 +948,7 @@ Doom's levels are read straight from its game files and rebuilt as a world that 
 
 #### Links
 
-- [Project](https://github.com/pragyaangaur/Knee-Deep-In-The-Mines)
+- [Project](https://github.com/pragyaangaur/knee-deep-in-the-mines)
 
 #### See also
 
@@ -962,7 +962,7 @@ Doom's levels are read straight from its game files and rebuilt as a world that 
 
 #### Links
 
-- [Project](https://github.com/pragyaangaur/Java-Edition)
+- [Project](https://github.com/pragyaangaur/java-edition)
 
 #### See also
 
@@ -987,8 +987,8 @@ The layout comes from OpenStreetMap and elevation data. The first pass looked ri
 
 #### Links
 
-- [Project](https://github.com/pragyaangaur/NIT-Agartala-Minecraft)
-- [Download the world](https://github.com/pragyaangaur/NIT-Agartala-Minecraft/releases/latest)
+- [Project](https://github.com/pragyaangaur/nit-agartala-minecraft)
+- [Download the world](https://github.com/pragyaangaur/nit-agartala-minecraft/releases/latest)
 
 #### See also
 
@@ -1012,7 +1012,7 @@ On 6 October 2026 I asked whether a Mac version of Bedrock could be made from th
 
 #### Links
 
-- [Project](https://pragyaangaur.dev/Minecraft-Bedrock-macOS/)
+- [Project](https://pragyaangaur.dev/minecraft-bedrock-macos/)
 
 #### See also
 
@@ -1036,7 +1036,7 @@ I built it in one session on 5 October 2026 to ask whether Minecraft can run any
 
 #### Links
 
-- [Project](https://pragyaangaur.dev/Can-It-Run-Minecraft/)
+- [Project](https://pragyaangaur.dev/can-it-run-minecraft/)
 
 #### See also
 
@@ -1088,7 +1088,7 @@ The bot reads each question, solves it, types the answer and starts the next gam
 
 #### Links
 
-- [Project](https://github.com/pragyaangaur/Matiks-Bot)
+- [Project](https://github.com/pragyaangaur/matiks-bot)
 
 #### See also
 
@@ -1106,7 +1106,7 @@ The bot reads each question, solves it, types the answer and starts the next gam
 
 #### Links
 
-- [Project](https://github.com/pragyaangaur/1337-Bot)
+- [Project](https://github.com/pragyaangaur/1337-bot)
 
 #### See also
 
@@ -1270,8 +1270,8 @@ I put a Claude Pro prize on predicting the next number, and nobody claimed it. T
 
 #### Links
 
-- [Project](https://pragyaangaur.dev/Beamline/)
-- [The cloud chamber](https://github.com/pragyaangaur/Beamline-Cloud-Chamber)
+- [Project](https://pragyaangaur.dev/beamline/)
+- [The cloud chamber](https://github.com/pragyaangaur/beamline-cloud-chamber)
 
 #### See also
 
@@ -1325,8 +1325,8 @@ Every street, building, park and bend of the Tiber sits where it is in the real 
 
 #### Links
 
-- [Project](https://pragyaangaur.dev/Rome/)
-- [Source](https://github.com/pragyaangaur/Rome)
+- [Project](https://pragyaangaur.dev/rome/)
+- [Source](https://github.com/pragyaangaur/rome)
 
 #### See also
 
@@ -1369,7 +1369,7 @@ Git tracks bytes, and a CAD file is bytes that mean something. I built Kerf over
 
 #### Links
 
-- [Project](https://pragyaangaur.dev/Kerf/)
+- [Project](https://pragyaangaur.dev/kerf/)
 
 #### See also
 
@@ -1394,7 +1394,7 @@ After NumPy and einsteinpy I wanted a text where a bug matters more than in a li
 
 #### Links
 
-- [Project](https://github.com/pragyaangaur/BNS-Lean-Check)
+- [Project](https://github.com/pragyaangaur/bns-lean-check)
 - [Report on Zenodo](https://doi.org/10.5281/zenodo.24983275)
 
 #### See also
@@ -1415,7 +1415,7 @@ It is a joke with a real security argument hidden underneath. The whole thing is
 
 #### Links
 
-- [Project](https://pragyaangaur.dev/Bardly/)
+- [Project](https://pragyaangaur.dev/bardly/)
 
 #### See also
 
@@ -1435,7 +1435,7 @@ The last 53 weeks of a contribution graph become about ninety seconds of music. 
 
 #### Links
 
-- [Project](https://pragyaangaur.dev/Forkestra/)
+- [Project](https://pragyaangaur.dev/forkestra/)
 
 #### See also
 
@@ -1459,7 +1459,7 @@ Pietro Miotti found a Maya site with lidar and AI agents, then learned it was al
 
 #### Links
 
-- [Project](https://github.com/pragyaangaur/Amazon-Earthworks-Lidar)
+- [Project](https://github.com/pragyaangaur/amazon-earthworks-lidar)
 
 #### See also
 
@@ -1483,7 +1483,7 @@ Jane Street asked for one small chip that can learn any wire protocol from softw
 
 #### Links
 
-- [Project](https://github.com/pragyaangaur/Linecraft)
+- [Project](https://github.com/pragyaangaur/linecraft)
 
 #### See also
 

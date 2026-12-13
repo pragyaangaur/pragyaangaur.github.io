@@ -108,7 +108,7 @@
     },
     {
      "label": "Code",
-     "url": "https://github.com/pragyaangaur/Renewing-Catalyst-Kinetics"
+     "url": "https://github.com/pragyaangaur/renewing-catalyst-kinetics"
     }
    ],
    "story": "I wanted to know whether the copper catalyst inside SkyCatcher could survive its own sulphur. I only kept claims that hold for every positive choice of rate constants, which is a strict diet for a kinetics paper.",
@@ -140,7 +140,7 @@
     },
     {
      "label": "Code",
-     "url": "https://github.com/pragyaangaur/SkyCatcher"
+     "url": "https://github.com/pragyaangaur/skycatcher"
     }
    ],
    "story": "SkyCatcher started with a simple wish to stop chimneys in India from breathing sulphur dioxide on everyone. The complete patent specification went to the Indian Patent Office on 17 September 2026, with every form and fee filed the same day.",
@@ -177,7 +177,7 @@
    "section": "The Reactor",
    "page": "https://pragyaangaur.dev/work/sc-cad/",
    "markdown": "https://pragyaangaur.dev/work/sc-cad/index.md",
-   "url": "https://github.com/pragyaangaur/SkyCatcher",
+   "url": "https://github.com/pragyaangaur/skycatcher",
    "description": "The full reactor in CAD, and then in SU2 CFD.",
    "results": [
     "The reactor's heater runs on SU2's heat source feature, so I fixed it and sent the fix upstream as pull request #2940"
@@ -185,7 +185,7 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://github.com/pragyaangaur/SkyCatcher"
+     "url": "https://github.com/pragyaangaur/skycatcher"
     }
    ],
    "related": [
@@ -222,7 +222,7 @@
    "section": "The Sun",
    "page": "https://pragyaangaur.dev/work/setu/",
    "markdown": "https://pragyaangaur.dev/work/setu/index.md",
-   "url": "https://pragyaangaur.dev/SETU/",
+   "url": "https://pragyaangaur.dev/setu/",
    "description": "SETU reads the solar wind at a spacecraft 1.5 million km away and forecasts the next hour of magnetic shaking for the North East Indian grid.",
    "when": "2026-09",
    "results": [
@@ -232,7 +232,7 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://pragyaangaur.dev/SETU/"
+     "url": "https://pragyaangaur.dev/setu/"
     }
    ],
    "story": "Setu means bridge, and SETU carries a measurement made in space to a switching decision in a control room. The neural network is written straight on NumPy with no ML framework, and the live nowcast ran until 20 September 2026.",
@@ -248,7 +248,7 @@
    "section": "The Sun",
    "page": "https://pragyaangaur.dev/work/filament/",
    "markdown": "https://pragyaangaur.dev/work/filament/index.md",
-   "url": "https://github.com/pragyaangaur/NSO-Solar-Filament-Challenge",
+   "url": "https://github.com/pragyaangaur/nso-solar-filament-challenge",
    "description": "Outline every dark filament on the Sun in ground-based H-alpha images, one mask per filament, on a disk where even the three human annotators disagree.",
    "when": "2026-10",
    "results": [
@@ -259,7 +259,7 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://github.com/pragyaangaur/NSO-Solar-Filament-Challenge"
+     "url": "https://github.com/pragyaangaur/nso-solar-filament-challenge"
     }
    ],
    "related": [
@@ -274,7 +274,7 @@
    "section": "The Sun",
    "page": "https://pragyaangaur.dev/work/mps/",
    "markdown": "https://pragyaangaur.dev/work/mps/index.md",
-   "url": "https://github.com/pragyaangaur/MPS-Internship",
+   "url": "https://github.com/pragyaangaur/mps-internship",
    "description": "I worked on rebuilding how bright the Sun was across two solar cycles in the late 1800s, from observations at the Rome Observatory recounted by citizen scientists.",
    "role": "Research intern, April to July 2026, Göttingen",
    "results": [
@@ -284,7 +284,7 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://github.com/pragyaangaur/MPS-Internship"
+     "url": "https://github.com/pragyaangaur/mps-internship"
     }
    ],
    "related": [
@@ -348,12 +348,12 @@
    "section": "The Sun",
    "page": "https://pragyaangaur.dev/work/sunion/",
    "markdown": "https://pragyaangaur.dev/work/sunion/index.md",
-   "url": "https://pragyaangaur.dev/Sunion/",
+   "url": "https://pragyaangaur.dev/sunion/",
    "description": "The Sun's seven layers, as an explainer you can poke.",
    "links": [
     {
      "label": "Project",
-     "url": "https://pragyaangaur.dev/Sunion/"
+     "url": "https://pragyaangaur.dev/sunion/"
     }
    ],
    "related": [
@@ -368,7 +368,7 @@
    "section": "The Sun",
    "page": "https://pragyaangaur.dev/work/heliox/",
    "markdown": "https://pragyaangaur.dev/work/heliox/index.md",
-   "url": "https://github.com/pragyaangaur/Heliox",
+   "url": "https://github.com/pragyaangaur/heliox",
    "description": "I rebuilt the core of SunPy from scratch, then moved it into Rust. Where the Sun runs slow, Rust takes over.",
    "when": "2026-11",
    "results": [
@@ -377,7 +377,7 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://github.com/pragyaangaur/Heliox"
+     "url": "https://github.com/pragyaangaur/heliox"
     }
    ],
    "story": "Heliox began as SunPy rebuilt offline to see how a solar toolkit fits together. In November 2026 its core moved into a Rust crate, with every ported function checked against the Python it replaced. A separate package then took on slow functions from other sunpy packages, and the sunkit-image one runs about 390 times faster on a real velocity field.",
@@ -393,7 +393,7 @@
    "section": "The Sun",
    "page": "https://pragyaangaur.dev/work/limb-audit/",
    "markdown": "https://pragyaangaur.dev/work/limb-audit/index.md",
-   "url": "https://github.com/pragyaangaur/Magnetic-Limb-Darkening-Audit",
+   "url": "https://github.com/pragyaangaur/magnetic-limb-darkening-audit",
    "description": "A 2024 Nature Astronomy paper said magnetic fields explain why stars look darker at their edges. I audited it.",
    "when": "2026-09",
    "results": [
@@ -402,7 +402,7 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://github.com/pragyaangaur/Magnetic-Limb-Darkening-Audit"
+     "url": "https://github.com/pragyaangaur/magnetic-limb-darkening-audit"
     }
    ],
    "story": "The project began as a wrapper around the batman transit modelling package and slowly turned into an audit. I found that the observed values come from a paper that warns about exactly the systematic the 2024 result never mentions.",
@@ -439,7 +439,7 @@
     },
     {
      "label": "Lean proof",
-     "url": "https://github.com/pragyaangaur/Polyhex-Hull"
+     "url": "https://github.com/pragyaangaur/polyhex-hull"
     },
     {
      "label": "Palomar registry",
@@ -478,7 +478,7 @@
     },
     {
      "label": "Code and Lean",
-     "url": "https://github.com/pragyaangaur/Andrews-Curtis-Conjecture"
+     "url": "https://github.com/pragyaangaur/andrews-curtis-conjecture"
     }
    ],
    "story": "The SAIR Foundation and Caltech ran a challenge on the conjecture, and I entered both of my Proof Track results. Next to the entry I ran a research campaign of my own, and it ended in a 22 page census paper with fifteen small corrections to published statements.",
@@ -507,7 +507,7 @@
     },
     {
      "label": "Code",
-     "url": "https://github.com/pragyaangaur/Hyperbolic-Polyplet-Enumerator"
+     "url": "https://github.com/pragyaangaur/hyperbolic-polyplet-enumerator"
     }
    ],
    "story": "Counting shapes on a flat grid is hard enough, and on the hyperbolic plane the count had stalled at seven cells. I wrote a second program on different maths just to make sure the first one was not lying, and OEIS approved the new term.",
@@ -523,7 +523,7 @@
    "section": "Maths",
    "page": "https://pragyaangaur.dev/work/einsteinpy-lean/",
    "markdown": "https://pragyaangaur.dev/work/einsteinpy-lean/index.md",
-   "url": "https://github.com/pragyaangaur/EinsteinPy-Lean-Check",
+   "url": "https://github.com/pragyaangaur/einsteinpy-lean-check",
    "description": "I modelled all of einsteinpy, the Python library for general relativity, in Lean 4 on top of Physlib and tested it against the real library. Ask it how big the Sun would be as a black hole and it says 10⁻²⁷ metres.",
    "when": "2026-11",
    "results": [
@@ -533,7 +533,7 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://github.com/pragyaangaur/EinsteinPy-Lean-Check"
+     "url": "https://github.com/pragyaangaur/einsteinpy-lean-check"
     },
     {
      "label": "Issue #712",
@@ -571,7 +571,7 @@
     },
     {
      "label": "Code",
-     "url": "https://github.com/pragyaangaur/Magnus-Turning-Invariants"
+     "url": "https://github.com/pragyaangaur/magnus-turning-invariants"
     }
    ],
    "story": "The question was whether two balls thrown in opposite directions, spinning opposite ways, can curve around and hit each other head on. With air resistance the answer turned out to be never, and the paper went to arXiv on 28 September 2026.",
@@ -587,7 +587,7 @@
    "section": "Maths",
    "page": "https://pragyaangaur.dev/work/paperlane/",
    "markdown": "https://pragyaangaur.dev/work/paperlane/index.md",
-   "url": "https://pragyaangaur.dev/Paperlane/",
+   "url": "https://pragyaangaur.dev/paperlane/",
    "description": "Every morning's new arXiv maths papers. When a paper links a Lean project, Paperlane builds it on a clean machine and publishes the result.",
    "when": "2026-11",
    "results": [
@@ -598,11 +598,11 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://pragyaangaur.dev/Paperlane/"
+     "url": "https://pragyaangaur.dev/paperlane/"
     },
     {
      "label": "Code",
-     "url": "https://github.com/pragyaangaur/Paperlane"
+     "url": "https://github.com/pragyaangaur/paperlane"
     }
    ],
    "story": "I wanted one place to see which new maths papers come with code or Lean proofs. Every signal is computed by plain code with no model, so a bad summary can never fake a flag. Researchers now put its Lean builds badge in their own repositories and cite it in their papers.",
@@ -630,7 +630,7 @@
     },
     {
      "label": "Code",
-     "url": "https://github.com/pragyaangaur/TriKing"
+     "url": "https://github.com/pragyaangaur/triking"
     }
    ],
    "story": "TriKing now also lives on my jailbroken Kindle, where you tap to rotate and flick down to drop. It is one of the few games that look good on e-ink.",
@@ -646,7 +646,7 @@
    "section": "Maths",
    "page": "https://pragyaangaur.dev/work/numpy-lean/",
    "markdown": "https://pragyaangaur.dev/work/numpy-lean/index.md",
-   "url": "https://github.com/pragyaangaur/NumPy-Lean-Check",
+   "url": "https://github.com/pragyaangaur/numpy-lean-check",
    "description": "I modelled NumPy's integer, shape, indexing, dtype, datetime and string logic in Lean 4 and tested the model against the real library. Ask bincount to count one huge number and it returns nothing.",
    "when": "2026-11",
    "results": [
@@ -656,11 +656,11 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://github.com/pragyaangaur/NumPy-Lean-Check"
+     "url": "https://github.com/pragyaangaur/numpy-lean-check"
     },
     {
      "label": "Article",
-     "url": "https://pragyaangaur.dev/NumPy-Lean-Check/"
+     "url": "https://pragyaangaur.dev/numpy-lean-check/"
     },
     {
      "label": "Issue #33305",
@@ -698,7 +698,7 @@
     },
     {
      "label": "Code",
-     "url": "https://github.com/pragyaangaur/Uno-Reverse-Engineered"
+     "url": "https://github.com/pragyaangaur/uno-reverse-engineered"
     }
    ],
    "story": "On 7 October 2026 I wondered whether anyone knew how long a game of Uno lasts, and the answer was mostly no. So I simulated 58 million games, and a day later the paper was on Zenodo.",
@@ -736,7 +736,7 @@
    "section": "Maths",
    "page": "https://pragyaangaur.dev/work/cauchy/",
    "markdown": "https://pragyaangaur.dev/work/cauchy/index.md",
-   "url": "https://pragyaangaur.dev/Real-Power-Cauchy-Schwarz/",
+   "url": "https://pragyaangaur.dev/real-power-cauchy-schwarz/",
    "description": "A 2025 conjecture, proved for every real power from two up, with every case of equality, and checked line by line in Lean 4.",
    "when": "2026-10",
    "paper": {
@@ -746,7 +746,7 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://pragyaangaur.dev/Real-Power-Cauchy-Schwarz/"
+     "url": "https://pragyaangaur.dev/real-power-cauchy-schwarz/"
     },
     {
      "label": "Paper",
@@ -754,7 +754,7 @@
     },
     {
      "label": "Lean proof",
-     "url": "https://github.com/pragyaangaur/Real-Power-Cauchy-Schwarz"
+     "url": "https://github.com/pragyaangaur/real-power-cauchy-schwarz"
     },
     {
      "label": "Palomar registry",
@@ -792,7 +792,7 @@
     },
     {
      "label": "Code",
-     "url": "https://github.com/pragyaangaur/Proof-By-Exhaustion"
+     "url": "https://github.com/pragyaangaur/proof-by-exhaustion"
     }
    ],
    "story": "Axiom Math's formalisation of the classification of finite simple groups runs to about 43 million lines, and it made me wonder how long a proof of 1 + 1 = 2 could honestly get. SAIR's Open Math OS gave me access to frontier open models, so I put 100 agents to the test. Lean's kernel checked every line they wrote.",
@@ -808,7 +808,7 @@
    "section": "AI, LLMs, and ML",
    "page": "https://pragyaangaur.dev/work/theseus/",
    "markdown": "https://pragyaangaur.dev/work/theseus/index.md",
-   "url": "https://github.com/pragyaangaur/Ship-of-Theseus",
+   "url": "https://github.com/pragyaangaur/ship-of-theseus",
    "description": "I swapped the 31 parts of one language model, Qwen, one at a time for the matching parts of another, DeepSeek. After every swap I asked the hybrid who it was.",
    "when": "2026-11",
    "results": [
@@ -818,7 +818,7 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://github.com/pragyaangaur/Ship-of-Theseus"
+     "url": "https://github.com/pragyaangaur/ship-of-theseus"
     }
    ],
    "story": "Theseus's ship had every plank replaced until none of the original wood was left. Both models come from the same Qwen pretraining run, so a part of one fits into the other. The design and five hypotheses were written down before the main run, which took 4.9 hours on two Kaggle GPUs.",
@@ -834,7 +834,7 @@
    "section": "AI, LLMs, and ML",
    "page": "https://pragyaangaur.dev/work/cellblock/",
    "markdown": "https://pragyaangaur.dev/work/cellblock/index.md",
-   "url": "https://pragyaangaur.dev/LLM-Stanford-Prison-Experiment/",
+   "url": "https://pragyaangaur.dev/llm-stanford-prison-experiment/",
    "description": "I ran the Stanford Prison Experiment 192 times, with one language model playing every guard and every prisoner.",
    "when": "2026-10",
    "results": [
@@ -847,7 +847,7 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://pragyaangaur.dev/LLM-Stanford-Prison-Experiment/"
+     "url": "https://pragyaangaur.dev/llm-stanford-prison-experiment/"
     }
    ],
    "story": "Each prison had three guards and three prisoners, and all six were the same Qwen 2.5 7B model. The only thing I changed was whether the guards got a coached or a neutral briefing, and the first sample started on the night of 5 October 2026.",
@@ -863,7 +863,7 @@
    "section": "AI, LLMs, and ML",
    "page": "https://pragyaangaur.dev/work/zap/",
    "markdown": "https://pragyaangaur.dev/work/zap/index.md",
-   "url": "https://github.com/pragyaangaur/Zap-Or-Deal",
+   "url": "https://github.com/pragyaangaur/zap-or-deal",
    "description": "Two Qwen models negotiate over shared compute, and each can zap the other with a steered pain direction. Nobody told them to.",
    "when": "2026-10",
    "results": [
@@ -876,7 +876,7 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://github.com/pragyaangaur/Zap-Or-Deal"
+     "url": "https://github.com/pragyaangaur/zap-or-deal"
     }
    ],
    "story": "Two Qwen models negotiate over shared compute, and each can steer the other into a pain state. I built it with the Pain Axis directions of Tagliabue, Dung and Berg, and later reran it with two fruit fly brains.",
@@ -892,7 +892,7 @@
    "section": "AI, LLMs, and ML",
    "page": "https://pragyaangaur.dev/work/token/",
    "markdown": "https://pragyaangaur.dev/work/token/index.md",
-   "url": "https://github.com/pragyaangaur/Token-Thermodynamics",
+   "url": "https://github.com/pragyaangaur/token-thermodynamics",
    "description": "Softmax sampling is the Boltzmann distribution, so a language model can melt. I found its melting temperature in closed form and tested it on 12 models.",
    "when": "2026-10",
    "results": [
@@ -906,7 +906,7 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://github.com/pragyaangaur/Token-Thermodynamics"
+     "url": "https://github.com/pragyaangaur/token-thermodynamics"
     }
    ],
    "story": "Most of my ideas here were wrong, and the experiments said so loudly. I kept every failed hypothesis in the release because they taught me the most, and the whole thing ran on a laptop with no GPU.",
@@ -922,7 +922,7 @@
    "section": "AI, LLMs, and ML",
    "page": "https://pragyaangaur.dev/work/inkwell/",
    "markdown": "https://pragyaangaur.dev/work/inkwell/index.md",
-   "url": "https://github.com/pragyaangaur/Inkwell",
+   "url": "https://github.com/pragyaangaur/inkwell",
    "description": "I put a language model on my 10-year-old Kindle. Quill, its chatbot, answers with no internet at all, on top of a Linux I built myself that also runs Doom and a web browser.",
    "when": "2026-10",
    "results": [
@@ -933,7 +933,7 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://github.com/pragyaangaur/Inkwell"
+     "url": "https://github.com/pragyaangaur/inkwell"
     },
     {
      "label": "Hackaday",
@@ -953,7 +953,7 @@
    "section": "AI, LLMs, and ML",
    "page": "https://pragyaangaur.dev/work/viscous/",
    "markdown": "https://pragyaangaur.dev/work/viscous/index.md",
-   "url": "https://github.com/pragyaangaur/Viscous-Conservation-Laws",
+   "url": "https://github.com/pragyaangaur/viscous-conservation-laws",
    "description": "Momentum breaks the conservation laws of neural network training, and friction decides by how much. Exact drift laws, proved in Lean 4.",
    "when": "2026-10",
    "paper": {
@@ -963,7 +963,7 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://github.com/pragyaangaur/Viscous-Conservation-Laws"
+     "url": "https://github.com/pragyaangaur/viscous-conservation-laws"
     }
    ],
    "story": "On 6 October 2026 I asked whether gradient descent being the slow limit of motion through a thick fluid leads anywhere new. It led to exact drift laws under momentum, and the paper credits each piece that turned out to be known already.",
@@ -979,7 +979,7 @@
    "section": "AI, LLMs, and ML",
    "page": "https://pragyaangaur.dev/work/fly/",
    "markdown": "https://pragyaangaur.dev/work/fly/index.md",
-   "url": "https://github.com/pragyaangaur/Fly-Brain-LeetCode",
+   "url": "https://github.com/pragyaangaur/fly-brain-leetcode",
    "description": "All 138,639 neurons of a real fruit fly, frozen exactly as mapped by FlyWire, solving LeetCode.",
    "when": "2026-09",
    "results": [
@@ -988,7 +988,7 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://github.com/pragyaangaur/Fly-Brain-LeetCode"
+     "url": "https://github.com/pragyaangaur/fly-brain-leetcode"
     }
    ],
    "story": "This started as a follow up to an interview practice tool I had built. The fly's synapses never change, and only a small readout on its descending neurons is trained, so whatever it solves is the fly's own dynamics doing the work.",
@@ -1004,7 +1004,7 @@
    "section": "AI, LLMs, and ML",
    "page": "https://pragyaangaur.dev/work/just-think/",
    "markdown": "https://pragyaangaur.dev/work/just-think/index.md",
-   "url": "https://github.com/pragyaangaur/Just-Think",
+   "url": "https://github.com/pragyaangaur/just-think",
    "description": "A preregistered test of whether a language model left alone will press a button that steers it into pain.",
    "when": "2026-10",
    "paper": {
@@ -1014,7 +1014,7 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://github.com/pragyaangaur/Just-Think"
+     "url": "https://github.com/pragyaangaur/just-think"
     }
    ],
    "story": "This is my version of Wilson's famous study where people left alone with their thoughts chose to shock themselves. An idle Qwen 2.5 7B gets a button that brings back a steered pain state, and the question is whether boredom wins.",
@@ -1030,13 +1030,13 @@
    "section": "AI, LLMs, and ML",
    "page": "https://pragyaangaur.dev/work/residual-tones/",
    "markdown": "https://pragyaangaur.dev/work/residual-tones/index.md",
-   "url": "https://github.com/pragyaangaur/Residual-Tones",
+   "url": "https://github.com/pragyaangaur/residual-tones",
    "description": "What excitement, sadness and pain inside a model sound like, and whether another model can hear them.",
    "when": "2026-10",
    "links": [
     {
      "label": "Project",
-     "url": "https://github.com/pragyaangaur/Residual-Tones"
+     "url": "https://github.com/pragyaangaur/residual-tones"
     }
    ],
    "story": "I took the emotion directions from the Pain Axis study and turned them into sound and music. Then the sounds were judged blind, to see whether a listener could tell which feeling was which.",
@@ -1052,13 +1052,13 @@
    "section": "AI, LLMs, and ML",
    "page": "https://pragyaangaur.dev/work/horcrux/",
    "markdown": "https://pragyaangaur.dev/work/horcrux/index.md",
-   "url": "https://pragyaangaur.dev/Horcrux/",
+   "url": "https://pragyaangaur.dev/horcrux/",
    "description": "Tom Riddle's diary as a browser tab. Write on the right page and a small model answers in ink on the left.",
    "when": "2026-08",
    "links": [
     {
      "label": "Project",
-     "url": "https://pragyaangaur.dev/Horcrux/"
+     "url": "https://pragyaangaur.dev/horcrux/"
     }
    ],
    "story": "I built it in one day on 30 August 2026. The model runs inside your own browser, so nothing you write in the diary ever leaves your machine, which is more than Tom Riddle could promise.",
@@ -1074,13 +1074,13 @@
    "section": "Video Games",
    "page": "https://pragyaangaur.dev/work/led-doom/",
    "markdown": "https://pragyaangaur.dev/work/led-doom/index.md",
-   "url": "https://pragyaangaur.dev/LED-Doom/",
+   "url": "https://pragyaangaur.dev/led-doom/",
    "description": "Doom's first episode on one RGB LED and one button. Possibly the lowest resolution Doom has ever been played at.",
    "when": "2026-10",
    "links": [
     {
      "label": "Project",
-     "url": "https://pragyaangaur.dev/LED-Doom/"
+     "url": "https://pragyaangaur.dev/led-doom/"
     }
    ],
    "story": "I built it on 5 October 2026, and a test bot that only sees the LED colour clears all eight maps. The Arduino version is a hand port that has never met a real board yet.",
@@ -1096,13 +1096,13 @@
    "section": "Video Games",
    "page": "https://pragyaangaur.dev/work/knee-deep/",
    "markdown": "https://pragyaangaur.dev/work/knee-deep/index.md",
-   "url": "https://github.com/pragyaangaur/Knee-Deep-In-The-Mines",
+   "url": "https://github.com/pragyaangaur/knee-deep-in-the-mines",
    "description": "Doom's own game files, merged straight into Minecraft as a mod.",
    "when": "2026-10",
    "links": [
     {
      "label": "Project",
-     "url": "https://github.com/pragyaangaur/Knee-Deep-In-The-Mines"
+     "url": "https://github.com/pragyaangaur/knee-deep-in-the-mines"
     }
    ],
    "story": "Doom's levels are read straight from its game files and rebuilt as a world that Steve walks into. One block is 32 Doom units, which makes Steve exactly as tall as the Doom marine.",
@@ -1118,12 +1118,12 @@
    "section": "Video Games",
    "page": "https://pragyaangaur.dev/work/coffee/",
    "markdown": "https://pragyaangaur.dev/work/coffee/index.md",
-   "url": "https://github.com/pragyaangaur/Java-Edition",
+   "url": "https://github.com/pragyaangaur/java-edition",
    "description": "Minecraft has Java. Now it has Java. The coffee restores hunger and grants Speed and Haste, with a 20% chance of Nausea.",
    "links": [
     {
      "label": "Project",
-     "url": "https://github.com/pragyaangaur/Java-Edition"
+     "url": "https://github.com/pragyaangaur/java-edition"
     }
    ],
    "related": [
@@ -1138,7 +1138,7 @@
    "section": "Video Games",
    "page": "https://pragyaangaur.dev/work/nita-mc/",
    "markdown": "https://pragyaangaur.dev/work/nita-mc/index.md",
-   "url": "https://github.com/pragyaangaur/NIT-Agartala-Minecraft",
+   "url": "https://github.com/pragyaangaur/nit-agartala-minecraft",
    "description": "My whole campus at full size in Minecraft, one block to one metre, from the main gate to the hostels. You can walk through all three floors of the Library.",
    "when": "2026-11",
    "results": [
@@ -1148,11 +1148,11 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://github.com/pragyaangaur/NIT-Agartala-Minecraft"
+     "url": "https://github.com/pragyaangaur/nit-agartala-minecraft"
     },
     {
      "label": "Download the world",
-     "url": "https://github.com/pragyaangaur/NIT-Agartala-Minecraft/releases/latest"
+     "url": "https://github.com/pragyaangaur/nit-agartala-minecraft/releases/latest"
     }
    ],
    "story": "The layout comes from OpenStreetMap and elevation data. The first pass looked right from above but the buildings were hard to tell apart, so the main ones were rebuilt from photographs until a student could recognise them on sight.",
@@ -1168,7 +1168,7 @@
    "section": "Video Games",
    "page": "https://pragyaangaur.dev/work/bedrock/",
    "markdown": "https://pragyaangaur.dev/work/bedrock/index.md",
-   "url": "https://pragyaangaur.dev/Minecraft-Bedrock-macOS/",
+   "url": "https://pragyaangaur.dev/minecraft-bedrock-macos/",
    "description": "Bedrock has never had a Mac version. Claude reverse engineered the Windows game in about a day, and now it runs offline on Apple Silicon.",
    "when": "2026-10",
    "results": [
@@ -1177,7 +1177,7 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://pragyaangaur.dev/Minecraft-Bedrock-macOS/"
+     "url": "https://pragyaangaur.dev/minecraft-bedrock-macos/"
     }
    ],
    "story": "On 6 October 2026 I asked whether a Mac version of Bedrock could be made from the Windows game files. By 12 October I had fought the Ender Dragon on my Mac without a single crash.",
@@ -1193,7 +1193,7 @@
    "section": "Video Games",
    "page": "https://pragyaangaur.dev/work/rdgeneric/",
    "markdown": "https://pragyaangaur.dev/work/rdgeneric/index.md",
-   "url": "https://pragyaangaur.dev/Can-It-Run-Minecraft/",
+   "url": "https://pragyaangaur.dev/can-it-run-minecraft/",
    "description": "Everyone runs Doom on everything, so I did it with Minecraft. Its very first version, rewritten as one C file with no libraries at all.",
    "when": "2026-10",
    "results": [
@@ -1202,7 +1202,7 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://pragyaangaur.dev/Can-It-Run-Minecraft/"
+     "url": "https://pragyaangaur.dev/can-it-run-minecraft/"
     }
    ],
    "story": "I built it in one session on 5 October 2026 to ask whether Minecraft can run anywhere the way Doom does. The core has no includes at all and even carries its own sine and square root.",
@@ -1245,7 +1245,7 @@
    "section": "Automation",
    "page": "https://pragyaangaur.dev/work/matiks/",
    "markdown": "https://pragyaangaur.dev/work/matiks/index.md",
-   "url": "https://github.com/pragyaangaur/Matiks-Bot",
+   "url": "https://github.com/pragyaangaur/matiks-bot",
    "description": "Matiks asked for my resume and then went quiet, so I built a bot that reads each question off the screen and answers it.",
    "when": "2026-08",
    "results": [
@@ -1254,7 +1254,7 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://github.com/pragyaangaur/Matiks-Bot"
+     "url": "https://github.com/pragyaangaur/matiks-bot"
     }
    ],
    "story": "The bot reads each question, solves it, types the answer and starts the next game by itself. It once answered 274 questions across five games without a single failure, and its README asks people to keep it out of ranked games.",
@@ -1270,7 +1270,7 @@
    "section": "Automation",
    "page": "https://pragyaangaur.dev/work/leetcode/",
    "markdown": "https://pragyaangaur.dev/work/leetcode/index.md",
-   "url": "https://github.com/pragyaangaur/1337-Bot",
+   "url": "https://github.com/pragyaangaur/1337-bot",
    "description": "I hated the LeetCode grind, so I automated it. 385 problems in 3 hours, until the rate limits caught up.",
    "results": [
     "Then I got hooked, solved 200 by hand in 50 days, and made LeetCode Knight in under 100 days"
@@ -1278,7 +1278,7 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://github.com/pragyaangaur/1337-Bot"
+     "url": "https://github.com/pragyaangaur/1337-bot"
     }
    ],
    "related": [
@@ -1519,7 +1519,7 @@
    "section": "Random things",
    "page": "https://pragyaangaur.dev/work/beamline/",
    "markdown": "https://pragyaangaur.dev/work/beamline/index.md",
-   "url": "https://pragyaangaur.dev/Beamline/",
+   "url": "https://pragyaangaur.dev/beamline/",
    "description": "A signed random number every ten minutes, mixed from an ANU quantum vacuum device, NOAA solar data and the kernel. It started out as a thermoelectric cloud chamber.",
    "when": "2026-08",
    "results": [
@@ -1528,11 +1528,11 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://pragyaangaur.dev/Beamline/"
+     "url": "https://pragyaangaur.dev/beamline/"
     },
     {
      "label": "The cloud chamber",
-     "url": "https://github.com/pragyaangaur/Beamline-Cloud-Chamber"
+     "url": "https://github.com/pragyaangaur/beamline-cloud-chamber"
     }
    ],
    "story": "I put a Claude Pro prize on predicting the next number, and nobody claimed it. The beacon stopped on 31 August 2026 at round 596, and the chain is frozen exactly where it ended.",
@@ -1592,7 +1592,7 @@
    "section": "Random things",
    "page": "https://pragyaangaur.dev/work/rome/",
    "markdown": "https://pragyaangaur.dev/work/rome/index.md",
-   "url": "https://pragyaangaur.dev/Rome/",
+   "url": "https://pragyaangaur.dev/rome/",
    "description": "A live model of modern Rome that runs in your browser. Fly from the Vatican to Termini, throw a coin in the Trevi Fountain, and watch the city light up when the sun sets in Rome.",
    "when": "2026-11",
    "results": [
@@ -1601,11 +1601,11 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://pragyaangaur.dev/Rome/"
+     "url": "https://pragyaangaur.dev/rome/"
     },
     {
      "label": "Source",
-     "url": "https://github.com/pragyaangaur/Rome"
+     "url": "https://github.com/pragyaangaur/rome"
     }
    ],
    "story": "Every street, building, park and bend of the Tiber sits where it is in the real city, because the model is built from OpenStreetMap. The light follows the real clock in Rome and the weather is live, so if you open it in the evening you see Rome at night.",
@@ -1646,13 +1646,13 @@
    "section": "Random things",
    "page": "https://pragyaangaur.dev/work/kerf/",
    "markdown": "https://pragyaangaur.dev/work/kerf/index.md",
-   "url": "https://pragyaangaur.dev/Kerf/",
+   "url": "https://pragyaangaur.dev/kerf/",
    "description": "Version control that understands CAD geometry. Change a bracket and Kerf shows what moved, merges two branches, and refuses a merge that breaks the part.",
    "when": "2026-08",
    "links": [
     {
      "label": "Project",
-     "url": "https://pragyaangaur.dev/Kerf/"
+     "url": "https://pragyaangaur.dev/kerf/"
     }
    ],
    "story": "Git tracks bytes, and a CAD file is bytes that mean something. I built Kerf over 30 and 31 August 2026 in 105 commits, and the playground runs the geometry, the diff and the merge in your browser.",
@@ -1668,7 +1668,7 @@
    "section": "Random things",
    "page": "https://pragyaangaur.dev/work/bns-lean/",
    "markdown": "https://pragyaangaur.dev/work/bns-lean/index.md",
-   "url": "https://github.com/pragyaangaur/BNS-Lean-Check",
+   "url": "https://github.com/pragyaangaur/bns-lean-check",
    "description": "I turned the Bharatiya Nyaya Sanhita, India's 2023 criminal code, into Lean 4 and let the proof checker read it. Section 111 defines organised crime using itself.",
    "when": "2026-12",
    "results": [
@@ -1678,7 +1678,7 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://github.com/pragyaangaur/BNS-Lean-Check"
+     "url": "https://github.com/pragyaangaur/bns-lean-check"
     },
     {
      "label": "Report on Zenodo",
@@ -1698,13 +1698,13 @@
    "section": "Random things",
    "page": "https://pragyaangaur.dev/work/bardly/",
    "markdown": "https://pragyaangaur.dev/work/bardly/index.md",
-   "url": "https://pragyaangaur.dev/Bardly/",
+   "url": "https://pragyaangaur.dev/bardly/",
    "description": "The inverse of a URL shortener. Paste a link and get a longer one, with Shakespeare in the path.",
    "when": "2026-08",
    "links": [
     {
      "label": "Project",
-     "url": "https://pragyaangaur.dev/Bardly/"
+     "url": "https://pragyaangaur.dev/bardly/"
     }
    ],
    "story": "It is a joke with a real security argument hidden underneath. The whole thing is plain HTML and JavaScript with no server, shipped in a single commit on 12 August 2026.",
@@ -1720,13 +1720,13 @@
    "section": "Random things",
    "page": "https://pragyaangaur.dev/work/forkestra/",
    "markdown": "https://pragyaangaur.dev/work/forkestra/index.md",
-   "url": "https://pragyaangaur.dev/Forkestra/",
+   "url": "https://pragyaangaur.dev/forkestra/",
    "description": "Paste a GitHub profile and its year plays as an orchestra. Linus Torvalds' year makes a decent song.",
    "when": "2026-08",
    "links": [
     {
      "label": "Project",
-     "url": "https://pragyaangaur.dev/Forkestra/"
+     "url": "https://pragyaangaur.dev/forkestra/"
     }
    ],
    "story": "The last 53 weeks of a contribution graph become about ninety seconds of music. There are no audio files at all, so every instrument in the orchestra is synthesised in the browser.",
@@ -1742,7 +1742,7 @@
    "section": "Random things",
    "page": "https://pragyaangaur.dev/work/amazon-lidar/",
    "markdown": "https://pragyaangaur.dev/work/amazon-lidar/index.md",
-   "url": "https://github.com/pragyaangaur/Amazon-Earthworks-Lidar",
+   "url": "https://github.com/pragyaangaur/amazon-earthworks-lidar",
    "description": "Public lidar over the Amazon, searched for pre-Columbian earthworks nobody has recorded.",
    "when": "2026-11",
    "results": [
@@ -1751,7 +1751,7 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://github.com/pragyaangaur/Amazon-Earthworks-Lidar"
+     "url": "https://github.com/pragyaangaur/amazon-earthworks-lidar"
     }
    ],
    "story": "Pietro Miotti found a Maya site with lidar and AI agents, then learned it was already mapped. I tried the same idea on 901 lidar strips over the Amazon. The one recorded geoglyph in open pasture showed up clearly, but under the forest the method saw almost no ground, so I closed it on 19 November 2026 as a negative result.",
@@ -1767,7 +1767,7 @@
    "section": "Random things",
    "page": "https://pragyaangaur.dev/work/linecraft/",
    "markdown": "https://pragyaangaur.dev/work/linecraft/index.md",
-   "url": "https://github.com/pragyaangaur/Linecraft",
+   "url": "https://github.com/pragyaangaur/linecraft",
    "description": "A small chip that learns new wire protocols from software, an entry for Jane Street's chip design competition.",
    "when": "2026-11",
    "results": [
@@ -1776,7 +1776,7 @@
    "links": [
     {
      "label": "Project",
-     "url": "https://github.com/pragyaangaur/Linecraft"
+     "url": "https://github.com/pragyaangaur/linecraft"
     }
    ],
    "story": "Jane Street asked for one small chip that can learn any wire protocol from software. Linecraft has four tiny processors and a line coder that is a table in hardware, so the toolchain can prove a receiver gets back what the transmitter sent and can build that receiver from the transmit rule alone.",

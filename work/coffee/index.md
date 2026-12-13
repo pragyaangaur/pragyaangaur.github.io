@@ -6,7 +6,7 @@ Section: Video Games.
 
 ## Links
 
-- [Project](https://github.com/pragyaangaur/Java-Edition)
+- [Project](https://github.com/pragyaangaur/java-edition)
 
 ## See also
 

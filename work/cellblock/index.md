@@ -16,7 +16,7 @@ Each prison had three guards and three prisoners, and all six were the same Qwen
 
 ## Links
 
-- [Project](https://pragyaangaur.dev/LLM-Stanford-Prison-Experiment/)
+- [Project](https://pragyaangaur.dev/llm-stanford-prison-experiment/)
 
 ## See also
 

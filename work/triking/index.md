@@ -15,7 +15,7 @@ TriKing now also lives on my jailbroken Kindle, where you tap to rotate and flic
 ## Links
 
 - [Project](https://triking.itch.io/triking)
-- [Code](https://github.com/pragyaangaur/TriKing)
+- [Code](https://github.com/pragyaangaur/triking)
 
 ## See also
 

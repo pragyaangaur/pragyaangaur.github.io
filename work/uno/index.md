@@ -18,7 +18,7 @@ On 7 October 2026 I wondered whether anyone knew how long a game of Uno lasts, a
 ## Links
 
 - [Project](https://arxiv.org/abs/2610.14076)
-- [Code](https://github.com/pragyaangaur/Uno-Reverse-Engineered)
+- [Code](https://github.com/pragyaangaur/uno-reverse-engineered)
 
 ## See also
 

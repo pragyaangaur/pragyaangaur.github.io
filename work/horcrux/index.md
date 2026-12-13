@@ -10,7 +10,7 @@ I built it in one day on 30 August 2026. The model runs inside your own browser,
 
 ## Links
 
-- [Project](https://pragyaangaur.dev/Horcrux/)
+- [Project](https://pragyaangaur.dev/horcrux/)
 
 ## See also
 

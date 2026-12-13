@@ -14,7 +14,7 @@ On 6 October 2026 I asked whether a Mac version of Bedrock could be made from th
 
 ## Links
 
-- [Project](https://pragyaangaur.dev/Minecraft-Bedrock-macOS/)
+- [Project](https://pragyaangaur.dev/minecraft-bedrock-macos/)
 
 ## See also
 

@@ -14,7 +14,7 @@ I built it in one session on 5 October 2026 to ask whether Minecraft can run any
 
 ## Links
 
-- [Project](https://pragyaangaur.dev/Can-It-Run-Minecraft/)
+- [Project](https://pragyaangaur.dev/can-it-run-minecraft/)
 
 ## See also
 

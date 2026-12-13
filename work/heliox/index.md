@@ -14,7 +14,7 @@ Heliox began as SunPy rebuilt offline to see how a solar toolkit fits together. 
 
 ## Links
 
-- [Project](https://github.com/pragyaangaur/Heliox)
+- [Project](https://github.com/pragyaangaur/heliox)
 
 ## See also
 

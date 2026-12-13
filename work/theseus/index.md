@@ -17,7 +17,7 @@ Theseus's ship had every plank replaced until none of the original wood was left
 
 ## Links
 
-- [Project](https://github.com/pragyaangaur/Ship-of-Theseus)
+- [Project](https://github.com/pragyaangaur/ship-of-theseus)
 
 ## See also
 

@@ -14,8 +14,8 @@ I put a Claude Pro prize on predicting the next number, and nobody claimed it. T
 
 ## Links
 
-- [Project](https://pragyaangaur.dev/Beamline/)
-- [The cloud chamber](https://github.com/pragyaangaur/Beamline-Cloud-Chamber)
+- [Project](https://pragyaangaur.dev/beamline/)
+- [The cloud chamber](https://github.com/pragyaangaur/beamline-cloud-chamber)
 
 ## See also
 

@@ -16,8 +16,8 @@ I wanted one place to see which new maths papers come with code or Lean proofs. 
 
 ## Links
 
-- [Project](https://pragyaangaur.dev/Paperlane/)
-- [Code](https://github.com/pragyaangaur/Paperlane)
+- [Project](https://pragyaangaur.dev/paperlane/)
+- [Code](https://github.com/pragyaangaur/paperlane)
 
 ## See also
 

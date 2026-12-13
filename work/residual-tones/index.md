@@ -10,7 +10,7 @@ I took the emotion directions from the Pain Axis study and turned them into soun
 
 ## Links
 
-- [Project](https://github.com/pragyaangaur/Residual-Tones)
+- [Project](https://github.com/pragyaangaur/residual-tones)
 
 ## See also
 

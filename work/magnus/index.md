@@ -18,7 +18,7 @@ The question was whether two balls thrown in opposite directions, spinning oppos
 ## Links
 
 - [Project](https://arxiv.org/abs/2609.30305)
-- [Code](https://github.com/pragyaangaur/Magnus-Turning-Invariants)
+- [Code](https://github.com/pragyaangaur/magnus-turning-invariants)
 
 ## See also
 

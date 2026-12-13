@@ -15,7 +15,7 @@ After NumPy I wanted to try the same method on a physics library, with Physlib a
 
 ## Links
 
-- [Project](https://github.com/pragyaangaur/EinsteinPy-Lean-Check)
+- [Project](https://github.com/pragyaangaur/einsteinpy-lean-check)
 - [Issue #712](https://github.com/einsteinpy/einsteinpy/issues/712)
 
 ## See also

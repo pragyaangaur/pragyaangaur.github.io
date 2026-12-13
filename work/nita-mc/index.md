@@ -15,8 +15,8 @@ The layout comes from OpenStreetMap and elevation data. The first pass looked ri
 
 ## Links
 
-- [Project](https://github.com/pragyaangaur/NIT-Agartala-Minecraft)
-- [Download the world](https://github.com/pragyaangaur/NIT-Agartala-Minecraft/releases/latest)
+- [Project](https://github.com/pragyaangaur/nit-agartala-minecraft)
+- [Download the world](https://github.com/pragyaangaur/nit-agartala-minecraft/releases/latest)
 
 ## See also
 

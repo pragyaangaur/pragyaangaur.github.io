@@ -14,7 +14,7 @@ The bot reads each question, solves it, types the answer and starts the next gam
 
 ## Links
 
-- [Project](https://github.com/pragyaangaur/Matiks-Bot)
+- [Project](https://github.com/pragyaangaur/matiks-bot)
 
 ## See also
 

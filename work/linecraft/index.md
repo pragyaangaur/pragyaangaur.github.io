@@ -14,7 +14,7 @@ Jane Street asked for one small chip that can learn any wire protocol from softw
 
 ## Links
 
-- [Project](https://github.com/pragyaangaur/Linecraft)
+- [Project](https://github.com/pragyaangaur/linecraft)
 
 ## See also
 

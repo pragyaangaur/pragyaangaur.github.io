@@ -14,8 +14,8 @@ Every street, building, park and bend of the Tiber sits where it is in the real 
 
 ## Links
 
-- [Project](https://pragyaangaur.dev/Rome/)
-- [Source](https://github.com/pragyaangaur/Rome)
+- [Project](https://pragyaangaur.dev/rome/)
+- [Source](https://github.com/pragyaangaur/rome)
 
 ## See also
 

@@ -10,7 +10,7 @@ I built it on 5 October 2026, and a test bot that only sees the LED colour clear
 
 ## Links
 
-- [Project](https://pragyaangaur.dev/LED-Doom/)
+- [Project](https://pragyaangaur.dev/led-doom/)
 
 ## See also
 

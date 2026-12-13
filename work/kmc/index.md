@@ -18,7 +18,7 @@ I wanted to know whether the copper catalyst inside SkyCatcher could survive its
 
 - [Project](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009719/v1)
 - [ChemRxiv](https://doi.org/10.26434/chemrxiv.15009719/v1)
-- [Code](https://github.com/pragyaangaur/Renewing-Catalyst-Kinetics)
+- [Code](https://github.com/pragyaangaur/renewing-catalyst-kinetics)
 
 ## See also
 

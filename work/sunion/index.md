@@ -6,7 +6,7 @@ Section: The Sun.
 
 ## Links
 
-- [Project](https://pragyaangaur.dev/Sunion/)
+- [Project](https://pragyaangaur.dev/sunion/)
 
 ## See also
 

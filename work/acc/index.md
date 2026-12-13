@@ -19,7 +19,7 @@ The SAIR Foundation and Caltech ran a challenge on the conjecture, and I entered
 ## Links
 
 - [Project](https://doi.org/10.5281/zenodo.24035724)
-- [Code and Lean](https://github.com/pragyaangaur/Andrews-Curtis-Conjecture)
+- [Code and Lean](https://github.com/pragyaangaur/andrews-curtis-conjecture)
 
 ## See also
 

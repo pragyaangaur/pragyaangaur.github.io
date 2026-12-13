@@ -12,9 +12,9 @@ This was my entry to Principia's Fall competition, which asks for a solution, a 
 
 ## Links
 
-- [Project](https://pragyaangaur.dev/Real-Power-Cauchy-Schwarz/)
+- [Project](https://pragyaangaur.dev/real-power-cauchy-schwarz/)
 - [Paper](https://doi.org/10.5281/zenodo.23237507)
-- [Lean proof](https://github.com/pragyaangaur/Real-Power-Cauchy-Schwarz)
+- [Lean proof](https://github.com/pragyaangaur/real-power-cauchy-schwarz)
 - [Palomar registry](https://palomar-registry.org/entry?id=PALOMAR-2026-10-27-000021&version=1)
 
 ## See also

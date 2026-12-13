@@ -17,7 +17,7 @@ SkyCatcher started with a simple wish to stop chimneys in India from breathing s
 ## Links
 
 - [Project](https://bevisioneers.world/profile/pragyaan-gaur)
-- [Code](https://github.com/pragyaangaur/SkyCatcher)
+- [Code](https://github.com/pragyaangaur/skycatcher)
 
 ## See also
 

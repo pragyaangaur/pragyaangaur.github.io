@@ -18,7 +18,7 @@ The question came from Sascha Kurz in 2008 and sat waiting for an answer. I prov
 
 - [Project](https://arxiv.org/abs/2609.30310)
 - [OEIS A399934](https://oeis.org/A399934)
-- [Lean proof](https://github.com/pragyaangaur/Polyhex-Hull)
+- [Lean proof](https://github.com/pragyaangaur/polyhex-hull)
 - [Palomar registry](https://palomar-registry.org/entry?id=PALOMAR-2026-10-27-000022&version=1)
 
 ## See also

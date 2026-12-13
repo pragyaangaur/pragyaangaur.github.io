@@ -14,7 +14,7 @@ This started as a follow up to an interview practice tool I had built. The fly's
 
 ## Links
 
-- [Project](https://github.com/pragyaangaur/Fly-Brain-LeetCode)
+- [Project](https://github.com/pragyaangaur/fly-brain-leetcode)
 
 ## See also
 

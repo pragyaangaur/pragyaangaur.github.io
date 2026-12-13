@@ -10,7 +10,7 @@ The last 53 weeks of a contribution graph become about ninety seconds of music. 
 
 ## Links
 
-- [Project](https://pragyaangaur.dev/Forkestra/)
+- [Project](https://pragyaangaur.dev/forkestra/)
 
 ## See also
 

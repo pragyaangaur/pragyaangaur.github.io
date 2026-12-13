@@ -17,7 +17,7 @@ Most of my ideas here were wrong, and the experiments said so loudly. I kept eve
 
 ## Links
 
-- [Project](https://github.com/pragyaangaur/Token-Thermodynamics)
+- [Project](https://github.com/pragyaangaur/token-thermodynamics)
 
 ## See also
 

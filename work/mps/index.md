@@ -11,7 +11,7 @@ Research intern, April to July 2026, Göttingen. Section: The Sun.
 
 ## Links
 
-- [Project](https://github.com/pragyaangaur/MPS-Internship)
+- [Project](https://github.com/pragyaangaur/mps-internship)
 
 ## See also
 

@@ -15,7 +15,7 @@ Counting shapes on a flat grid is hard enough, and on the hyperbolic plane the c
 ## Links
 
 - [Project](https://oeis.org/A390200)
-- [Code](https://github.com/pragyaangaur/Hyperbolic-Polyplet-Enumerator)
+- [Code](https://github.com/pragyaangaur/hyperbolic-polyplet-enumerator)
 
 ## See also
 
