@@ -114,6 +114,9 @@ AWARDS = [
 ]
 
 
+GOATCOUNTER = '<script data-goatcounter="https://pragyaan-dev.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n'
+
+
 def sections():
     """Every section as (heading, list of (title line, subtitle line, bullets))."""
     yield "Education", [(f"{o}, {p}", f"{t} | {d}", b) for o, t, p, d, b in EDUCATION]
@@ -183,4 +186,9 @@ if __name__ == "__main__":
     subprocess.run(["/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", "--headless", "--disable-gpu",
                     "--no-pdf-header-footer", f"--print-to-pdf={os.path.abspath(OUT + NAME + ' Resume.pdf')}",
                     "file://" + os.path.abspath(OUT + "index.html")], check=True, capture_output=True)
+    # The view counter goes in after printing, so building the PDF does not count as a visit.
+    with open(OUT + "index.html") as f:
+        page = f.read()
+    with open(OUT + "index.html", "w") as f:
+        f.write(page.replace("</head>", GOATCOUNTER + "</head>", 1))
     print("wrote", OUT)

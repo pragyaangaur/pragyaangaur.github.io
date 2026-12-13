@@ -791,6 +791,11 @@ def paths(html, root):
     return re.sub(r'srcset="([^"]*)"', lambda m: 'srcset="' + re.sub(r"(^|, )assets/", rf"\1{root}assets/", m[1]) + '"', html)
 
 
+# GoatCounter site code for the whole website. Paperlane has its own site, pragyaangaur.goatcounter.com.
+GOATCOUNTER = "pragyaan-dev"
+ANALYTICS_TAG = f'<script data-goatcounter="https://{GOATCOUNTER}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n'
+
+
 def head(title, desc, url, image, root, graph, size=True, alternates=""):
     data = f'<script type="application/ld+json">{graph}</script>\n' if graph else ""
     dims = '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n' if size else ""
@@ -820,7 +825,7 @@ def head(title, desc, url, image, root, graph, size=True, alternates=""):
 <script>var t;try{{t=localStorage.theme}}catch(e){{}}if(t==="dark")document.documentElement.dataset.theme="dark";document.documentElement.classList.add("js")</script>
 <style>{inline_css(root)}</style>
 <link rel="stylesheet" href="{root}assets/board.min.css?v={v("assets/board.min.css")}">
-{alternates}</head>
+{alternates}{ANALYTICS_TAG}</head>
 '''
 
 
