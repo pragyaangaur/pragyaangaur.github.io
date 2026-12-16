@@ -5,10 +5,10 @@ December 2026. Section: Open source.
 ## Results
 
 - Merged #726: Name the coordinate system in the Boyer-Lindquist error and keep the tensor class
-- Merged #697: Earth's radius was 6731 km. It is 6371 km.
 - Merged #710: The angular part of the JNW metric divided by c squared
 - Merged #706: Bessel function arguments in gravitational waves
 - Merged #704: The Sun's constants and Λ taken from astropy
+- Merged #697: Earth's radius was 6731 km. It is 6371 km.
 
 ## Story
 

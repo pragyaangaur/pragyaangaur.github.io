@@ -1122,14 +1122,13 @@ December 2026
 #### Results
 
 - Merged #8890: Half-pixel shift in differential_rotate for sub-full-disk maps
-- Merged #8741: SUIT map dates drifting out of sync with the header
 - Merged #8720: How much orbital eccentricity moves synodic rotation
 - Merged #8706: HTML output for single-column time series
-- Issue #8750: Carrying uncertainty through a TimeSeries, starting with sunspot numbers
+- Merged #8741: SUIT map dates drifting out of sync with the header
 
 #### Story
 
-My fix for a half-pixel shift in SunPy's differential_rotate merged as #8890. A zero-time rotation should leave the map untouched, and the new tests check that for both even and odd sized maps. My TimeSeries subclass preservation change is still a draft in #8891.
+My fix for a half-pixel shift in SunPy's differential_rotate merged as #8890. A zero-time rotation should leave the map untouched, and the new tests check that for both even and odd sized maps.
 
 #### Links
 
@@ -1145,14 +1144,14 @@ My fix for a half-pixel shift in SunPy's differential_rotate merged as #8890. A 
 
 #### Results
 
-- Merged #2867: Broken append and var_names paths in SU2.io
+- Merged #3021: Remove ellipsoidal HEAT_SOURCE for PYTHON_CUSTOM_SOURCE
+- Merged #2940: Reject HEAT_SOURCE without radiation and fix its 3D ellipsoid test
 - Merged #2897: Hicks-Henne camber deformation under MPI
-- Open #2940: Reject HEAT_SOURCE without radiation and fix its 3D ellipsoid test
-- Open #3021: Remove ellipsoidal HEAT_SOURCE for PYTHON_CUSTOM_SOURCE
+- Merged #2867: Broken append and var_names paths in SU2.io
 
 #### Story
 
-Pull request #2940 came out of the SkyCatcher simulations, where the reactor needed a heat source inside the flow. It fixes a 3D ellipsoid source bug and rejects a heat source when the P1 radiation model is absent. Review led me to replace the general hard-coded source with PYTHON_CUSTOM_SOURCE in #3021, and I added a P1 radiation Python heat source tutorial in su2code/Tutorials #90. All three pull requests are still open.
+Pull request #2940 came out of the SkyCatcher simulations, where the reactor needed a heat source inside the flow. It fixes a 3D ellipsoid source bug and rejects a heat source when the P1 radiation model is absent. Review led me to replace the general hard-coded source with PYTHON_CUSTOM_SOURCE in #3021, and I added a P1 radiation Python heat source tutorial in su2code/Tutorials #90. All three pull requests have merged.
 
 #### Links
 
@@ -1170,10 +1169,10 @@ November 2026
 
 #### Results
 
-- Merged #33306: numpy/numpy: np.bincount overflowing its output length at the largest intp
+- Merged #236: su2code/su2code.github.io: the P1 radiation tutorial added to the SU2 website
+- Merged #90: su2code/Tutorials: a P1 radiation case with a Python heat source
 - Merged #12: hyperionaidev/smolmaxxing: the Kindle Paperwhite 3 as device #5, with an fp16 fix for 32-bit Arm
-- Open #90: su2code/Tutorials: a P1 radiation case with a Python heat source
-- Merged #236: su2code/su2code.github.io: SU2 website contribution
+- Merged #33306: numpy/numpy: np.bincount overflowing its output length at the largest intp
 
 #### Story
 
@@ -1182,10 +1181,10 @@ The WineGDK bug turned up while getting Minecraft Bedrock to run on the Mac. The
 #### Links
 
 - [Project](https://github.com/pragyaangaur)
-- [NumPy #33306](https://github.com/numpy/numpy/pull/33306)
-- [smolmaxxing #12](https://github.com/hyperionaidev/smolmaxxing/pull/12)
-- [SU2 Tutorials #90](https://github.com/su2code/Tutorials/pull/90)
 - [SU2 website #236](https://github.com/su2code/su2code.github.io/pull/236)
+- [SU2 Tutorials #90](https://github.com/su2code/Tutorials/pull/90)
+- [smolmaxxing #12](https://github.com/hyperionaidev/smolmaxxing/pull/12)
+- [NumPy #33306](https://github.com/numpy/numpy/pull/33306)
 
 #### See also
 
@@ -1200,10 +1199,10 @@ December 2026
 #### Results
 
 - Merged #726: Name the coordinate system in the Boyer-Lindquist error and keep the tensor class
-- Merged #697: Earth's radius was 6731 km. It is 6371 km.
 - Merged #710: The angular part of the JNW metric divided by c squared
 - Merged #706: Bessel function arguments in gravitational waves
 - Merged #704: The Sun's constants and Λ taken from astropy
+- Merged #697: Earth's radius was 6731 km. It is 6371 km.
 
 #### Story
 

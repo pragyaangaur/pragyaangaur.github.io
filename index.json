@@ -1293,18 +1293,13 @@
    "page": "https://pragyaangaur.dev/work/sunpy/",
    "markdown": "https://pragyaangaur.dev/work/sunpy/index.md",
    "url": "https://github.com/sunpy/sunpy/pulls?q=author%3Apragyaangaur",
-   "description": "Half-pixel shift in differential_rotate for sub-full-disk maps SUIT map dates drifting out of sync with the header How much orbital eccentricity moves synodic rotation HTML output for single-column time series Carrying uncertainty through a TimeSeries, starting with sunspot numbers",
+   "description": "Half-pixel shift in differential_rotate for sub-full-disk maps How much orbital eccentricity moves synodic rotation HTML output for single-column time series SUIT map dates drifting out of sync with the header",
    "when": "2026-12",
    "contributions": [
     {
      "state": "merged",
      "number": 8890,
      "text": "Half-pixel shift in differential_rotate for sub-full-disk maps"
-    },
-    {
-     "state": "merged",
-     "number": 8741,
-     "text": "SUIT map dates drifting out of sync with the header"
     },
     {
      "state": "merged",
@@ -1317,9 +1312,9 @@
      "text": "HTML output for single-column time series"
     },
     {
-     "state": "issue",
-     "number": 8750,
-     "text": "Carrying uncertainty through a TimeSeries, starting with sunspot numbers"
+     "state": "merged",
+     "number": 8741,
+     "text": "SUIT map dates drifting out of sync with the header"
     }
    ],
    "links": [
@@ -1328,7 +1323,7 @@
      "url": "https://github.com/sunpy/sunpy/pulls?q=author%3Apragyaangaur"
     }
    ],
-   "story": "My fix for a half-pixel shift in SunPy's differential_rotate merged as #8890. A zero-time rotation should leave the map untouched, and the new tests check that for both even and odd sized maps. My TimeSeries subclass preservation change is still a draft in #8891.",
+   "story": "My fix for a half-pixel shift in SunPy's differential_rotate merged as #8890. A zero-time rotation should leave the map untouched, and the new tests check that for both even and odd sized maps.",
    "related": [
     "mps",
     "einsteinpy",
@@ -1342,12 +1337,17 @@
    "page": "https://pragyaangaur.dev/work/su2/",
    "markdown": "https://pragyaangaur.dev/work/su2/index.md",
    "url": "https://github.com/su2code/SU2/pulls?q=author%3Apragyaangaur",
-   "description": "Broken append and var_names paths in SU2.io Hicks-Henne camber deformation under MPI Reject HEAT_SOURCE without radiation and fix its 3D ellipsoid test Remove ellipsoidal HEAT_SOURCE for PYTHON_CUSTOM_SOURCE",
+   "description": "Remove ellipsoidal HEAT_SOURCE for PYTHON_CUSTOM_SOURCE Reject HEAT_SOURCE without radiation and fix its 3D ellipsoid test Hicks-Henne camber deformation under MPI Broken append and var_names paths in SU2.io",
    "contributions": [
     {
      "state": "merged",
-     "number": 2867,
-     "text": "Broken append and var_names paths in SU2.io"
+     "number": 3021,
+     "text": "Remove ellipsoidal HEAT_SOURCE for PYTHON_CUSTOM_SOURCE"
+    },
+    {
+     "state": "merged",
+     "number": 2940,
+     "text": "Reject HEAT_SOURCE without radiation and fix its 3D ellipsoid test"
     },
     {
      "state": "merged",
@@ -1355,14 +1355,9 @@
      "text": "Hicks-Henne camber deformation under MPI"
     },
     {
-     "state": "open",
-     "number": 2940,
-     "text": "Reject HEAT_SOURCE without radiation and fix its 3D ellipsoid test"
-    },
-    {
-     "state": "open",
-     "number": 3021,
-     "text": "Remove ellipsoidal HEAT_SOURCE for PYTHON_CUSTOM_SOURCE"
+     "state": "merged",
+     "number": 2867,
+     "text": "Broken append and var_names paths in SU2.io"
     }
    ],
    "links": [
@@ -1371,7 +1366,7 @@
      "url": "https://github.com/su2code/SU2/pulls?q=author%3Apragyaangaur"
     }
    ],
-   "story": "Pull request #2940 came out of the SkyCatcher simulations, where the reactor needed a heat source inside the flow. It fixes a 3D ellipsoid source bug and rejects a heat source when the P1 radiation model is absent. Review led me to replace the general hard-coded source with PYTHON_CUSTOM_SOURCE in #3021, and I added a P1 radiation Python heat source tutorial in su2code/Tutorials #90. All three pull requests are still open.",
+   "story": "Pull request #2940 came out of the SkyCatcher simulations, where the reactor needed a heat source inside the flow. It fixes a 3D ellipsoid source bug and rejects a heat source when the P1 radiation model is absent. Review led me to replace the general hard-coded source with PYTHON_CUSTOM_SOURCE in #3021, and I added a P1 radiation Python heat source tutorial in su2code/Tutorials #90. All three pull requests have merged.",
    "related": [
     "sc-cad",
     "sunpy",
@@ -1385,13 +1380,18 @@
    "page": "https://pragyaangaur.dev/work/other-oss/",
    "markdown": "https://pragyaangaur.dev/work/other-oss/index.md",
    "url": "https://github.com/pragyaangaur",
-   "description": "numpy/numpy: np.bincount overflowing its output length at the largest intp hyperionaidev/smolmaxxing: the Kindle Paperwhite 3 as device #5, with an fp16 fix for 32-bit Arm su2code/Tutorials: a P1 radiation case with a Python heat source su2code/su2code.github.io: SU2 website contribution",
+   "description": "su2code/su2code.github.io: the P1 radiation tutorial added to the SU2 website su2code/Tutorials: a P1 radiation case with a Python heat source hyperionaidev/smolmaxxing: the Kindle Paperwhite 3 as device #5, with an fp16 fix for 32-bit Arm numpy/numpy: np.bincount overflowing its output length at the largest intp",
    "when": "2026-11",
    "contributions": [
     {
      "state": "merged",
-     "number": 33306,
-     "text": "numpy/numpy: np.bincount overflowing its output length at the largest intp"
+     "number": 236,
+     "text": "su2code/su2code.github.io: the P1 radiation tutorial added to the SU2 website"
+    },
+    {
+     "state": "merged",
+     "number": 90,
+     "text": "su2code/Tutorials: a P1 radiation case with a Python heat source"
     },
     {
      "state": "merged",
@@ -1399,14 +1399,9 @@
      "text": "hyperionaidev/smolmaxxing: the Kindle Paperwhite 3 as device #5, with an fp16 fix for 32-bit Arm"
     },
     {
-     "state": "open",
-     "number": 90,
-     "text": "su2code/Tutorials: a P1 radiation case with a Python heat source"
-    },
-    {
      "state": "merged",
-     "number": 236,
-     "text": "su2code/su2code.github.io: SU2 website contribution"
+     "number": 33306,
+     "text": "numpy/numpy: np.bincount overflowing its output length at the largest intp"
     }
    ],
    "links": [
@@ -1415,20 +1410,20 @@
      "url": "https://github.com/pragyaangaur"
     },
     {
-     "label": "NumPy #33306",
-     "url": "https://github.com/numpy/numpy/pull/33306"
-    },
-    {
-     "label": "smolmaxxing #12",
-     "url": "https://github.com/hyperionaidev/smolmaxxing/pull/12"
+     "label": "SU2 website #236",
+     "url": "https://github.com/su2code/su2code.github.io/pull/236"
     },
     {
      "label": "SU2 Tutorials #90",
      "url": "https://github.com/su2code/Tutorials/pull/90"
     },
     {
-     "label": "SU2 website #236",
-     "url": "https://github.com/su2code/su2code.github.io/pull/236"
+     "label": "smolmaxxing #12",
+     "url": "https://github.com/hyperionaidev/smolmaxxing/pull/12"
+    },
+    {
+     "label": "NumPy #33306",
+     "url": "https://github.com/numpy/numpy/pull/33306"
     }
    ],
    "story": "The WineGDK bug turned up while getting Minecraft Bedrock to run on the Mac. The runtime wrote 256 bytes into a 32 byte area, so I reported it upstream with a fix.",
@@ -1445,18 +1440,13 @@
    "page": "https://pragyaangaur.dev/work/einsteinpy/",
    "markdown": "https://pragyaangaur.dev/work/einsteinpy/index.md",
    "url": "https://github.com/einsteinpy/einsteinpy/pulls?q=author%3Apragyaangaur",
-   "description": "Name the coordinate system in the Boyer-Lindquist error and keep the tensor class Earth's radius was 6731 km. It is 6371 km. The angular part of the JNW metric divided by c squared Bessel function arguments in gravitational waves The Sun's constants and Λ taken from astropy",
+   "description": "Name the coordinate system in the Boyer-Lindquist error and keep the tensor class The angular part of the JNW metric divided by c squared Bessel function arguments in gravitational waves The Sun's constants and Λ taken from astropy Earth's radius was 6731 km. It is 6371 km.",
    "when": "2026-12",
    "contributions": [
     {
      "state": "merged",
      "number": 726,
      "text": "Name the coordinate system in the Boyer-Lindquist error and keep the tensor class"
-    },
-    {
-     "state": "merged",
-     "number": 697,
-     "text": "Earth's radius was 6731 km. It is 6371 km."
     },
     {
      "state": "merged",
@@ -1472,6 +1462,11 @@
      "state": "merged",
      "number": 704,
      "text": "The Sun's constants and Λ taken from astropy"
+    },
+    {
+     "state": "merged",
+     "number": 697,
+     "text": "Earth's radius was 6731 km. It is 6371 km."
     }
    ],
    "links": [

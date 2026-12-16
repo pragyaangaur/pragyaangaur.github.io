@@ -4,10 +4,10 @@ November 2026. Section: Open source.
 
 ## Results
 
-- Merged #33306: numpy/numpy: np.bincount overflowing its output length at the largest intp
+- Merged #236: su2code/su2code.github.io: the P1 radiation tutorial added to the SU2 website
+- Merged #90: su2code/Tutorials: a P1 radiation case with a Python heat source
 - Merged #12: hyperionaidev/smolmaxxing: the Kindle Paperwhite 3 as device #5, with an fp16 fix for 32-bit Arm
-- Open #90: su2code/Tutorials: a P1 radiation case with a Python heat source
-- Merged #236: su2code/su2code.github.io: SU2 website contribution
+- Merged #33306: numpy/numpy: np.bincount overflowing its output length at the largest intp
 
 ## Story
 
@@ -16,10 +16,10 @@ The WineGDK bug turned up while getting Minecraft Bedrock to run on the Mac. The
 ## Links
 
 - [Project](https://github.com/pragyaangaur)
-- [NumPy #33306](https://github.com/numpy/numpy/pull/33306)
-- [smolmaxxing #12](https://github.com/hyperionaidev/smolmaxxing/pull/12)
-- [SU2 Tutorials #90](https://github.com/su2code/Tutorials/pull/90)
 - [SU2 website #236](https://github.com/su2code/su2code.github.io/pull/236)
+- [SU2 Tutorials #90](https://github.com/su2code/Tutorials/pull/90)
+- [smolmaxxing #12](https://github.com/hyperionaidev/smolmaxxing/pull/12)
+- [NumPy #33306](https://github.com/numpy/numpy/pull/33306)
 
 ## See also
 
