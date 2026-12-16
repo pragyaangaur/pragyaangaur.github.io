@@ -6,12 +6,12 @@ Section: Open source.
 
 - Merged #2867: Broken append and var_names paths in SU2.io
 - Merged #2897: Hicks-Henne camber deformation under MPI
-- Merged #2940: The heat source fix SkyCatcher's reactor needed
-- Merged #3021: Retiring the ellipsoidal heat source for a Python custom source
+- Open #2940: Reject HEAT_SOURCE without radiation and fix its 3D ellipsoid test
+- Open #3021: Remove ellipsoidal HEAT_SOURCE for PYTHON_CUSTOM_SOURCE
 
 ## Story
 
-Pull request #2940 came out of the SkyCatcher simulations, where the reactor needed a heat source inside the flow. What I needed for my own runs went back upstream.
+Pull request #2940 came out of the SkyCatcher simulations, where the reactor needed a heat source inside the flow. It fixes a 3D ellipsoid source bug and rejects a heat source when the P1 radiation model is absent. Review led me to replace the general hard-coded source with PYTHON_CUSTOM_SOURCE in #3021, and I added a P1 radiation Python heat source tutorial in su2code/Tutorials #90. All three pull requests are still open.
 
 ## Links
 
