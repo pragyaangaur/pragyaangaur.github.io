@@ -675,6 +675,33 @@
    ]
   },
   {
+   "id": "discrete-geometry",
+   "title": "Discrete Geometry",
+   "section": "Maths",
+   "page": "https://pragyaangaur.dev/work/discrete-geometry/",
+   "markdown": "https://pragyaangaur.dev/work/discrete-geometry/index.md",
+   "url": "https://github.com/pragyaangaur/discrete-geometry",
+   "description": "How much space can a collection of tiles, cubes or line segments enclose? Starting from a monograph by Sascha Kurz, I explored extremal problems in discrete and convex geometry.",
+   "when": "2026-12",
+   "results": [
+    "137 papers · 794 pages",
+    "New bounds, constructions, counting formulas and counterexamples",
+    "7 principal results formalized in Lean 4, with supporting formalizations across 130 remaining papers"
+   ],
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://github.com/pragyaangaur/discrete-geometry"
+    }
+   ],
+   "story": "The project grew out of Sascha Kurz's monograph on convex hulls. The public collection contains 137 manuscripts spanning 794 pages, with results on squares, triangles, hexagons, cubes, segments and paths. Independent review is pending.",
+   "related": [
+    "polyhex",
+    "polyplets",
+    "cauchy"
+   ]
+  },
+  {
    "id": "uno",
    "title": "How long is a game of Uno?",
    "section": "Maths",

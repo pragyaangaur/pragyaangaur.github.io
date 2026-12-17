@@ -39,6 +39,8 @@ RESEARCH = [
      ["Derived exact turning invariants for a spinning projectile under quadratic drag and proved a non-existence result. arXiv:2609.30305, under review."]),
     ("Maximum Convex Hull of a Polyhex", "Combinatorics, Lean 4", "Sep 2026",
      ["Resolved a 2008 open question of Sascha Kurz with a Lean 4 proof and an exhaustive search. arXiv:2609.30310, OEIS A399934."]),
+    ("Discrete Geometry", "Combinatorics, Computational Geometry, Lean 4", "Dec 2026",
+     ["Developed 137 research manuscripts spanning 794 pages, using mathematical proofs, computational certificates and formal verification in Lean 4. github.com/pragyaangaur/discrete-geometry"]),
     ("Andrews-Curtis Census", "Group theory, Lean 4", "Nov 2026",
      ["Classified every balanced presentation up to total length 14 and searched 2.9 billion orbits to length 25, verified in 829 Lean 4 files."]),
     ("NumPy and EinsteinPy Lean Check", "Formal verification, differential testing", "Nov 2026",
