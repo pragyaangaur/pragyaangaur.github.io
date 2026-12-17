@@ -15,7 +15,7 @@ PDF version: https://pragyaangaur.dev/resume/
 - **[Maximum Convex Hull of a Polyhex](https://github.com/pragyaangaur/polyhex-hull)** — [arXiv:2609.30310](https://arxiv.org/abs/2609.30310) · [OEIS A399934](https://oeis.org/A399934)
   Resolved a **2008 open question of Sascha Kurz**, with a **Lean 4 proof** and an exhaustive search up to twelve cells.
 - **[Discrete Geometry](https://github.com/pragyaangaur/discrete-geometry)** — December 2026
-  Developed **137 research manuscripts (794 pages)** on extremal problems in discrete and convex geometry with Astra 6.3, with **7 principal results formalized in Lean 4** and supporting formalizations across 130 additional manuscripts.
+  Developed **154 research manuscripts (918 pages)** on extremal problems in discrete and convex geometry with Astra 6.3, with **7 principal results formalized in Lean 4** and supporting formalizations across 147 additional manuscripts.
 - **[Andrews-Curtis Census](https://github.com/pragyaangaur/andrews-curtis-conjecture)** — [Zenodo](https://doi.org/10.5281/zenodo.24035724)
   Classified every balanced presentation up to total length 14 and searched **2.9 billion orbits** to length 25, verified by **829 Lean 4 files**. Submitted two Proof Track entries to the SAIR Andrews-Curtis Challenge.
 - **[Cauchy-Schwarz Inequality for Real Powers](https://github.com/pragyaangaur/real-power-cauchy-schwarz)** — [Zenodo](https://doi.org/10.5281/zenodo.23237507)
