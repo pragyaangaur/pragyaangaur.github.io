@@ -244,8 +244,8 @@ SPREADS = [
         (3, [
             card("discrete-geometry", "Discrete Geometry", GH + "discrete-geometry", "discrete-geometry", "mid",
                  "How much space can a collection of tiles, cubes or line segments enclose? Starting from a monograph by Sascha Kurz, I explored extremal problems in discrete and convex geometry with Astra 6.3.",
-                 bullets=["==137 papers · 794 pages==", "New bounds, constructions, counting formulas and counterexamples",
-                          "7 principal results formalized in Lean 4, with supporting formalizations across 130 remaining papers"],
+                 bullets=["==154 papers · 918 pages==", "New bounds, constructions, counting formulas and counterexamples",
+                          "7 principal results formalized in Lean 4, with supporting formalizations across 147 remaining papers"],
                  tilt=-0.8, drop=10, width=96, align="right"),
             card("uno", "How long is a game of Uno?", "https://arxiv.org/abs/2610.14076", "uno-law", "small",
                  "I couldn't find out, so I proved it. With *N* players holding *M* cards each, a round lasts __(27/19)*NM*__ turns.",

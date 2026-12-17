@@ -6,13 +6,13 @@ December 2026. Section: Maths.
 
 ## Results
 
-- 137 papers · 794 pages
+- 154 papers · 918 pages
 - New bounds, constructions, counting formulas and counterexamples
-- 7 principal results formalized in Lean 4, with supporting formalizations across 130 remaining papers
+- 7 principal results formalized in Lean 4, with supporting formalizations across 147 remaining papers
 
 ## Story
 
-The project grew out of Sascha Kurz's monograph on convex hulls. I used Astra 6.3 to help develop arguments, write code and formalize proofs in Lean 4. The public collection contains 137 manuscripts spanning 794 pages, with results on squares, triangles, hexagons, cubes, segments and paths. Independent review is pending.
+The project grew out of Sascha Kurz's monograph on convex hulls. I used Astra 6.3 to help develop arguments, write code and formalize proofs in Lean 4. The public collection contains 154 manuscripts spanning 918 pages, with results on squares, triangles, hexagons, cubes, segments and paths. Independent review is pending.
 
 ## Links
 
