@@ -1,6 +1,6 @@
 # Discrete Geometry
 
-> How much space can a collection of tiles, cubes or line segments enclose? Starting from a monograph by Sascha Kurz, I explored extremal problems in discrete and convex geometry.
+> How much space can a collection of tiles, cubes or line segments enclose? Starting from a monograph by Sascha Kurz, I explored extremal problems in discrete and convex geometry with Astra 6.3.
 
 December 2026. Section: Maths.
 
@@ -12,7 +12,7 @@ December 2026. Section: Maths.
 
 ## Story
 
-The project grew out of Sascha Kurz's monograph on convex hulls. The public collection contains 137 manuscripts spanning 794 pages, with results on squares, triangles, hexagons, cubes, segments and paths. Independent review is pending.
+The project grew out of Sascha Kurz's monograph on convex hulls. I used Astra 6.3 to help develop arguments, write code and formalize proofs in Lean 4. The public collection contains 137 manuscripts spanning 794 pages, with results on squares, triangles, hexagons, cubes, segments and paths. Independent review is pending.
 
 ## Links
 
