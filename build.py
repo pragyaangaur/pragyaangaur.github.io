@@ -489,8 +489,8 @@ SPREADS = [
             card("bns-lean", "Checking India's criminal code in Lean", GH + "bns-lean-check", "bns-lean", "small",
                  "I turned the Bharatiya Nyaya Sanhita, India's 2023 criminal code, into Lean 4 and let the proof checker read it. Section 111 defines organised crime using itself.",
                  bullets=["==9 drafting defects==, with every quotation machine-checked against the Gazette",
-                          "The report is [[sent to the Government of India]] and on Zenodo"],
-                 links=[("Code", GH + "bns-lean-check"), ("Report on Zenodo", "https://doi.org/10.5281/zenodo.24983275")],
+                          "The report is [[sent to the Government of India]] and available on Zenodo and SSRN"],
+                 links=[("Code", GH + "bns-lean-check"), ("Report on Zenodo", "https://doi.org/10.5281/zenodo.24983275"), ("Paper on SSRN", "https://doi.org/10.2139/ssrn.7800904")],
                  tilt=0.9, drop=30, width=92, align="right"),
         ]),
         (4, [

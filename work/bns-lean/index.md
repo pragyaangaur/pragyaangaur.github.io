@@ -7,16 +7,17 @@ December 2026. Section: Random things.
 ## Results
 
 - 9 drafting defects, with every quotation machine-checked against the Gazette
-- The report is sent to the Government of India and on Zenodo
+- The report is sent to the Government of India and available on Zenodo and SSRN
 
 ## Story
 
-After NumPy and einsteinpy I wanted a text where a bug matters more than in a library. I rewrote the Act in Lean 4 and checked it against the Gazette, and on 10 December I emailed the report to the Legislative Department and the Ministry of Home Affairs, among others. Nothing has been fixed yet.
+After NumPy and einsteinpy I wanted a text where a bug matters more than in a library. I rewrote the Act in Lean 4 and checked it against the Gazette, and on 10 December I emailed the report to the Legislative Department and the Ministry of Home Affairs, among others. The paper is also available on SSRN. Nothing has been fixed yet.
 
 ## Links
 
 - [Project](https://github.com/pragyaangaur/bns-lean-check)
 - [Report on Zenodo](https://doi.org/10.5281/zenodo.24983275)
+- [Paper on SSRN](https://doi.org/10.2139/ssrn.7800904)
 
 ## See also
 
