@@ -73,7 +73,6 @@ STILLS = [
     ("sunion", "assets/plates/site-Sunion.png", 700),
     ("viscous", P + "Viscosity ML/paper/fig_dichotomy.png", 800),
     ("rdgeneric-pdf", P + "Miniaturised Minecraft/docs/pdf-chromium.png", 800),
-    ("acc-title", "tools/sources/acc-title.png", 900),
     ("theseus", "tools/sources/theseus-voyage.png", 900),
     ("nita-library", P + "Minecraft NITA Map/docs/images/iso_library.png", 900),
     ("nita-map", P + "Minecraft NITA Map/docs/images/map_day.jpg", 500, (0.15, 0.25, 0.85, 0.8)),

@@ -454,41 +454,6 @@
    ]
   },
   {
-   "id": "acc",
-   "title": "A measured neighbourhood of the Andrews-Curtis conjecture",
-   "section": "Maths",
-   "page": "https://pragyaangaur.dev/work/acc/",
-   "markdown": "https://pragyaangaur.dev/work/acc/index.md",
-   "url": "https://doi.org/10.5281/zenodo.24035724",
-   "description": "The Andrews-Curtis conjecture has been open since 1965. This census maps the ground around it, and every claim comes with a certificate you can replay or a search that ran to the end.",
-   "when": "2026-11",
-   "results": [
-    "Every presentation up to total length 14 classified. At most 20 AC-classes are left at that length",
-    "Everything reachable from AK(3) up to total length 25 searched, 2.9 billion orbits, and the standard presentation is not there",
-    "829 Lean 4 files, and two entries in the SAIR and Caltech Andrews-Curtis Challenge"
-   ],
-   "paper": {
-    "title": "A measured neighbourhood of the Andrews-Curtis conjecture",
-    "identifier": "https://doi.org/10.5281/zenodo.24035724"
-   },
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://doi.org/10.5281/zenodo.24035724"
-    },
-    {
-     "label": "Code and Lean",
-     "url": "https://github.com/pragyaangaur/andrews-curtis-conjecture"
-    }
-   ],
-   "story": "The SAIR Foundation and Caltech ran a challenge on the conjecture, and I entered both of my Proof Track results. Next to the entry I ran a research campaign of my own, and it ended in a 22 page census paper with fifteen small corrections to published statements.",
-   "related": [
-    "exhaustion",
-    "polyhex",
-    "cauchy"
-   ]
-  },
-  {
    "id": "polyplets",
    "title": "Hyperbolic polyplets",
    "section": "Maths",
@@ -515,6 +480,28 @@
     "polyhex",
     "a189077",
     "triking"
+   ]
+  },
+  {
+   "id": "a189077",
+   "title": "A189077",
+   "section": "Maths",
+   "page": "https://pragyaangaur.dev/work/a189077/",
+   "markdown": "https://pragyaangaur.dev/work/a189077/index.md",
+   "url": "https://oeis.org/A189077",
+   "description": "Compositions avoiding the pattern 13-2, a sequence Neil Sloane created. It had 16 terms. Now it has 70.",
+   "when": "2026-09",
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://oeis.org/A189077"
+    }
+   ],
+   "story": "The sequence had sat at 16 terms for 15 years. I computed it up to 70 in three independent ways, and OEIS approved the extension on 24 September 2026 once all three agreed.",
+   "related": [
+    "polyplets",
+    "polyhex",
+    "uno"
    ]
   },
   {
@@ -733,28 +720,6 @@
     "polyplets",
     "magnus",
     "a189077"
-   ]
-  },
-  {
-   "id": "a189077",
-   "title": "A189077",
-   "section": "Maths",
-   "page": "https://pragyaangaur.dev/work/a189077/",
-   "markdown": "https://pragyaangaur.dev/work/a189077/index.md",
-   "url": "https://oeis.org/A189077",
-   "description": "Compositions avoiding the pattern 13-2, a sequence Neil Sloane created. It had 16 terms. Now it has 70.",
-   "when": "2026-09",
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://oeis.org/A189077"
-    }
-   ],
-   "story": "The sequence had sat at 16 terms for 15 years. I computed it up to 70 in three independent ways, and OEIS approved the extension on 24 September 2026 once all three agreed.",
-   "related": [
-    "polyplets",
-    "polyhex",
-    "uno"
    ]
   },
   {
