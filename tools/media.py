@@ -56,6 +56,7 @@ STILLS = [
     ("quill", PDF + "img-009.png", 600, (0, 0, 1, 0.885)),  # drops the video player's 4x badge
     ("inkwell-apps", P + "Kindle Jailbreak/inkwell-screens.png", 800),
     ("bedrock", PDF + "img-015.png", 900),
+    ("san-leandreas", P + "GTA in Lean/docs/strip.jpg", 900),
     ("cellblock", "assets/plates/site-LLM-Stanford-Prison-Experiment.png", 800),
     ("zap-chart", P + "AI Boredom Pain Experiment/crossfire/results/main/fig_hostility_rounds.png", 800),
     ("just-think", P + "AI Boredom Pain Experiment/just-think/results/qwen7b-fp16/figures/fig1_press_rate.png", 700),
