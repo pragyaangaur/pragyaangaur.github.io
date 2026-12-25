@@ -68,7 +68,7 @@ STILLS = [
     ("knight", PDF + "img-020.jpg", 400),
     ("bardly", PDF + "img-058.jpg", 600),
     ("coffee", PDF + "img-067.png", 700),
-    ("paperlane", P + "Paperlane/docs/home.png", 800),
+    ("paperlane", "tools/sources/paperlane-home.png", 800),
     ("skywatch", "assets/plates/site-Skywatch.png", 700),
     ("sunion", "assets/plates/site-Sunion.png", 700),
     ("viscous", P + "Viscosity ML/paper/fig_dichotomy.png", 800),
