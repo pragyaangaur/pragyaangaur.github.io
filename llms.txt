@@ -933,25 +933,29 @@ I built it on 5 October 2026, and a test bot that only sees the LED colour clear
 - [rdgeneric](https://pragyaangaur.dev/work/rdgeneric/index.md)
 - [Inkwell](https://pragyaangaur.dev/work/inkwell/index.md)
 
-### [Knee-Deep in the Mines](https://pragyaangaur.dev/work/knee-deep/)
+### [rdgeneric](https://pragyaangaur.dev/work/rdgeneric/)
 
-> Doom's own game files, merged straight into Minecraft as a mod.
+> Everyone runs Doom on everything, so I did it with Minecraft. Its very first version, rewritten as one C file with no libraries at all.
 
 October 2026
 
+#### Results
+
+- Plays in a terminal, over telnet, from a 20 KB web page, inside a PDF, and on a bare 486
+
 #### Story
 
-Doom's levels are read straight from its game files and rebuilt as a world that Steve walks into. One block is 32 Doom units, which makes Steve exactly as tall as the Doom marine.
+I built it in one session on 5 October 2026 to ask whether Minecraft can run anywhere the way Doom does. The core has no includes at all and even carries its own sine and square root.
 
 #### Links
 
-- [Project](https://github.com/pragyaangaur/knee-deep-in-the-mines)
+- [Project](https://pragyaangaur.dev/can-it-run-minecraft/)
 
 #### See also
 
+- [Inkwell](https://pragyaangaur.dev/work/inkwell/index.md)
 - [LED Doom](https://pragyaangaur.dev/work/led-doom/index.md)
-- [rdgeneric](https://pragyaangaur.dev/work/rdgeneric/index.md)
-- [Java Edition](https://pragyaangaur.dev/work/coffee/index.md)
+- [Minecraft Bedrock on macOS](https://pragyaangaur.dev/work/bedrock/index.md)
 
 ### [San Leandreas](https://pragyaangaur.dev/work/san-leandreas/)
 
@@ -972,20 +976,6 @@ The streets, cars, people and music are all computed when the page loads or whil
 - [Knee-Deep in the Mines](https://pragyaangaur.dev/work/knee-deep/index.md)
 - [rdgeneric](https://pragyaangaur.dev/work/rdgeneric/index.md)
 - [Rome in a Day](https://pragyaangaur.dev/work/rome/index.md)
-
-### [Java Edition](https://pragyaangaur.dev/work/coffee/)
-
-> Minecraft has Java. Now it has Java. The coffee restores hunger and grants Speed and Haste, with a 20% chance of Nausea.
-
-#### Links
-
-- [Project](https://github.com/pragyaangaur/java-edition)
-
-#### See also
-
-- [Knee-Deep in the Mines](https://pragyaangaur.dev/work/knee-deep/index.md)
-- [Minecraft Bedrock on macOS](https://pragyaangaur.dev/work/bedrock/index.md)
-- [rdgeneric](https://pragyaangaur.dev/work/rdgeneric/index.md)
 
 ### [NIT Agartala in Minecraft](https://pragyaangaur.dev/work/nita-mc/)
 
@@ -1037,29 +1027,25 @@ On 6 October 2026 I asked whether a Mac version of Bedrock could be made from th
 - [Knee-Deep in the Mines](https://pragyaangaur.dev/work/knee-deep/index.md)
 - [Inkwell](https://pragyaangaur.dev/work/inkwell/index.md)
 
-### [rdgeneric](https://pragyaangaur.dev/work/rdgeneric/)
+### [Knee-Deep in the Mines](https://pragyaangaur.dev/work/knee-deep/)
 
-> Everyone runs Doom on everything, so I did it with Minecraft. Its very first version, rewritten as one C file with no libraries at all.
+> Doom's own game files, merged straight into Minecraft as a mod.
 
 October 2026
 
-#### Results
-
-- Plays in a terminal, over telnet, from a 20 KB web page, inside a PDF, and on a bare 486
-
 #### Story
 
-I built it in one session on 5 October 2026 to ask whether Minecraft can run anywhere the way Doom does. The core has no includes at all and even carries its own sine and square root.
+Doom's levels are read straight from its game files and rebuilt as a world that Steve walks into. One block is 32 Doom units, which makes Steve exactly as tall as the Doom marine.
 
 #### Links
 
-- [Project](https://pragyaangaur.dev/can-it-run-minecraft/)
+- [Project](https://github.com/pragyaangaur/knee-deep-in-the-mines)
 
 #### See also
 
-- [Inkwell](https://pragyaangaur.dev/work/inkwell/index.md)
 - [LED Doom](https://pragyaangaur.dev/work/led-doom/index.md)
-- [Minecraft Bedrock on macOS](https://pragyaangaur.dev/work/bedrock/index.md)
+- [rdgeneric](https://pragyaangaur.dev/work/rdgeneric/index.md)
+- [Java Edition](https://pragyaangaur.dev/work/coffee/index.md)
 
 ### [VIctory for macOS](https://pragyaangaur.dev/work/victory/)
 
@@ -1086,6 +1072,20 @@ I started it on 24 November 2026, on top of Marvisak's VIctory, which runs the X
 - [Minecraft Bedrock on macOS](https://pragyaangaur.dev/work/bedrock/index.md)
 - [rdgeneric](https://pragyaangaur.dev/work/rdgeneric/index.md)
 - [Inkwell](https://pragyaangaur.dev/work/inkwell/index.md)
+
+### [Java Edition](https://pragyaangaur.dev/work/coffee/)
+
+> Minecraft has Java. Now it has Java. The coffee restores hunger and grants Speed and Haste, with a 20% chance of Nausea.
+
+#### Links
+
+- [Project](https://github.com/pragyaangaur/java-edition)
+
+#### See also
+
+- [Knee-Deep in the Mines](https://pragyaangaur.dev/work/knee-deep/index.md)
+- [Minecraft Bedrock on macOS](https://pragyaangaur.dev/work/bedrock/index.md)
+- [rdgeneric](https://pragyaangaur.dev/work/rdgeneric/index.md)
 
 ## Automation
 
