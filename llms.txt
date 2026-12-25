@@ -496,7 +496,7 @@ November 2026
 
 #### Story
 
-I wanted one place to see which new maths papers come with code or Lean proofs. Every signal is computed by plain code with no model, so a bad summary can never fake a flag. Researchers now put its Lean builds badge in their own repositories and cite it in their papers.
+It began as a daily feed of new arXiv maths papers that flagged the ones with code or Lean proofs. In December 2026 I turned it into a checker. It now searches arXiv and Hexagon for Lean code every day, and each report records the exact commit, the Lean version, any unfinished proofs and the axioms used. A passing build shows that the code compiles, and comparing it with the paper still takes a mathematician. Researchers now put its Lean builds badge in their own repositories and cite it in their papers.
 
 #### Links
 
