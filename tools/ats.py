@@ -6,10 +6,14 @@ Run from the repository root: python3 tools/ats.py
 """
 
 import os
+import re
 from html import escape
 
 from docx import Document
 from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.opc.constants import RELATIONSHIP_TYPE
+from docx.oxml import OxmlElement
+from docx.oxml.ns import qn
 from docx.shared import Pt
 
 OUT = "resume-for-machines/"
@@ -40,7 +44,7 @@ RESEARCH = [
     ("Maximum Convex Hull of a Polyhex", "Combinatorics, Lean 4", "Sep 2026",
      ["Resolved a 2008 open question of Sascha Kurz with a Lean 4 proof and an exhaustive search. arXiv:2609.30310, OEIS A399934."]),
     ("NumPy and EinsteinPy Lean Check", "Formal verification, differential testing", "Nov 2026",
-     ["Modelled NumPy and EinsteinPy in Lean 4 and tested the models against the real libraries: 294 properties proved and 88 bug records, 50 of them new upstream. Also checked India’s 2023 criminal code (BNS) in Lean 4, found 9 drafting defects and sent the report to the national government. SSRN: https://doi.org/10.2139/ssrn.7800904."]),
+     ["Modelled NumPy and EinsteinPy in Lean 4 and tested the models against the real libraries: 294 properties proved and 88 bug records, 50 of them new upstream. Also checked India’s 2023 criminal code ([BNS](https://doi.org/10.2139/ssrn.7800904)) in Lean 4, found 9 drafting defects and sent the report to the national government."]),
     ("The Melting Temperature of a Next-Token Distribution", "LLMs, statistical mechanics", "Oct 2026",
      ["Derived a closed-form melting temperature for softmax sampling and confirmed it on 12 models across a 976x range of vocabulary sizes. Published 8 negative results on hallucination detection."]),
     ("Ship of Theseus", "LLM interpretability, model merging", "Nov 2026",
@@ -126,6 +130,28 @@ def sections():
     yield "Awards", [(None, None, AWARDS)]
 
 
+LINK = re.compile(r"\[([^\]]+)\]\((https?://[^)]+)\)")
+
+
+def linked(text):
+    """Bullet text as HTML, with [label](url) turned into a link."""
+    return LINK.sub(r'<a href="\2">\1</a>', escape(text))
+
+
+def add_linked(p, text):
+    """Add bullet text to a Word paragraph, with [label](url) turned into a link."""
+    parts = LINK.split(text)
+    for i in range(0, len(parts), 3):
+        p.add_run(parts[i])
+        if i + 1 < len(parts):
+            r = p.add_run(parts[i + 1])
+            r.underline = True
+            h = OxmlElement("w:hyperlink")
+            h.set(qn("r:id"), p.part.relate_to(parts[i + 2], RELATIONSHIP_TYPE.HYPERLINK, is_external=True))
+            r._r.addprevious(h)
+            h.append(r._r)
+
+
 def html():
     body = [f"<h1>{NAME}</h1>", "<p>" + " | ".join(escape(c) for c in CONTACT) + "</p>"]
     for heading, items in sections():
@@ -133,7 +159,7 @@ def html():
         for title, sub, bullets in items:
             if title:
                 body.append(f"<h3>{escape(title)}</h3><p>{escape(sub)}</p>")
-            body.append("<ul>" + "".join(f"<li>{escape(b)}</li>" for b in bullets) + "</ul>")
+            body.append("<ul>" + "".join(f"<li>{linked(b)}</li>" for b in bullets) + "</ul>")
     return ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
             f'<title>{NAME} Resume</title>\n<link rel="icon" href="/favicon.png">\n'
@@ -167,7 +193,8 @@ def docx():
                 p.add_run(title).bold = True
                 p.add_run("\n" + sub).italic = True
             for b in bullets:
-                p = d.add_paragraph(b, style="List Bullet")
+                p = d.add_paragraph(style="List Bullet")
+                add_linked(p, b)
                 p.paragraph_format.space_after = Pt(0)
     d.core_properties.title, d.core_properties.author = f"{NAME} Resume", NAME
     d.save(OUT + f"{NAME} Resume.docx")
