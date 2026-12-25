@@ -18,7 +18,7 @@ CONTACT = ["Email: pragyaangaur12@gmail.com", "Website: pragyaangaur.dev", "Link
            "GitHub: github.com/pragyaangaur", "ORCID: orcid.org/0009-0009-4037-2478", "Location: Agartala, India"]
 
 EDUCATION = [("National Institute of Technology Agartala", "Bachelor of Technology in Engineering Physics", "Agartala, India", "2025 - 2029",
-              ["CGPA: 9.23/10, Department Rank 1"])]
+              ["CGPA: 9.05/10, Department Rank 1"])]
 
 # (organisation, title, place, dates, bullets)
 EXPERIENCE = [
