@@ -1,13 +1,14 @@
 # Paperlane
 
-> Every morning's new arXiv maths papers. When a paper links a Lean project, Paperlane builds it on a clean machine and publishes the result.
+> Does the proof run? Paperlane finds the Lean code behind maths papers on arXiv and Hexagon, builds it on a clean machine and publishes the result.
 
 November 2026. Section: Maths.
 
 ## Results
 
 - Reached nearly 4,000 mathematicians in 8 countries, at MIT, Carnegie Mellon and the University of Chicago, all by cold email
-- 140 Lean projects checked, and 112 of them build
+- Paste a paper link and it runs a fresh check, with no account needed
+- More than 350 Lean projects checked, and over 280 of them build
 - Prove2Me at Columbia imports its data every day, and Proofs and Prompts featured it
 
 ## Story

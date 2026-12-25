@@ -215,9 +215,10 @@ SPREADS = [
                  links=[("arXiv", "https://arxiv.org/abs/2609.30305"), ("Code", GH + "magnus-turning-invariants")],
                  tilt=0.4, drop=0, order=-1),
             card("paperlane", "Paperlane", SITE + "paperlane/", "paperlane", "hero",
-                 "Every morning's new arXiv maths papers. When a paper links a Lean project, Paperlane builds it on a clean machine and publishes the result.",
+                 "Does the proof run? Paperlane finds the Lean code behind maths papers on arXiv and Hexagon, builds it on a clean machine and publishes the result.",
                  bullets=["Reached ==nearly 4,000 mathematicians== in 8 countries, at MIT, Carnegie Mellon and the University of Chicago, all by cold email",
-                          "__140 Lean projects checked__, and 112 of them build",
+                          "Paste a paper link and it runs a fresh check, with no account needed",
+                          "__More than 350 Lean projects checked__, and over 280 of them build",
                           "[[Prove2Me at Columbia]] imports its data every day, and Proofs and Prompts featured it"],
                  links=[("Code", GH + "paperlane")],
                  tag="Open it",
@@ -511,7 +512,7 @@ LINKS = []
 # stories.py. A demo is the project's own page, loaded only when the visitor asks for it, so the
 # board costs nothing extra. Horcrux is left out because its model is a 400 MB download.
 DEMOS = {
-    "paperlane": (SITE + "paperlane/", "Read today's issue"),
+    "paperlane": (SITE + "paperlane/", "Check a paper"),
     "led-doom": (SITE + "led-doom/", "Play it"),
     "sunion": (SITE + "sunion/", "Peel the Sun"),
     "cauchy": (SITE + "real-power-cauchy-schwarz/", "Try it"),
