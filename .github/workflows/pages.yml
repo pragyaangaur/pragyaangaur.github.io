@@ -1,0 +1,69 @@
+name: Publish personal site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    outputs:
+      publish: ${{ steps.version.outputs.publish }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Check for changes to the site or the Paperlane alias
+        id: version
+        run: |
+          domain=https://pragyaangaur.dev
+          revision=$(curl -fsSL --retry 3 "$domain/paperlane/commit.txt")
+          [[ "$revision" =~ ^[0-9a-f]{40}$ ]]
+          echo "revision=$revision" >> "$GITHUB_OUTPUT"
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+            published=$(curl -fsSL "$domain/Paperlane/commit.txt" || true)
+            site=$(curl -fsSL "$domain/site-revision.txt" || true)
+            if [[ "$published" == "$revision" && "$site" == "$(git rev-parse HEAD)" ]]; then
+              exit 0
+            fi
+          fi
+          echo "publish=true" >> "$GITHUB_OUTPUT"
+      - name: Stage tracked site files and the uppercase Paperlane alias
+        if: steps.version.outputs.publish == 'true'
+        env:
+          REVISION: ${{ steps.version.outputs.revision }}
+        run: |
+          mkdir _site
+          git archive HEAD | tar -x -C _site
+          rm -rf _site/.github _site/.gitignore
+          git rev-parse HEAD > _site/site-revision.txt
+          curl -fsSL --retry 4 "https://pragyaangaur.dev/paperlane/legacy-$REVISION.zip" -o "$RUNNER_TEMP/legacy.zip"
+          python3 tools/paperlane_alias.py "$RUNNER_TEMP/legacy.zip" "$REVISION"
+      - uses: actions/upload-pages-artifact@v5
+        if: steps.version.outputs.publish == 'true'
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.publish == 'true'
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v5
+        id: pages
