@@ -418,7 +418,8 @@ SPREADS = [
         (4, [
             card("einsteinpy", "EinsteinPy", "https://github.com/einsteinpy/einsteinpy/pulls?q=author%3Apragyaangaur", None, "gh",
                  repo=("einsteinpy/einsteinpy", "709"),
-                 prs=[("merged", 726, "Name the coordinate system in the Boyer-Lindquist error and keep the tensor class"),
+                 prs=[("merged", 724, "Five edge cases in DualNumber and the metric Jacobian"),
+                      ("merged", 726, "Name the coordinate system in the Boyer-Lindquist error and keep the tensor class"),
                       ("merged", 710, "The angular part of the JNW metric divided by c squared"),
                       ("merged", 706, "Bessel function arguments in gravitational waves"),
                       ("merged", 704, "The Sun's constants and \u039b taken from astropy"),

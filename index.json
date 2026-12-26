@@ -1455,9 +1455,14 @@
    "page": "https://pragyaangaur.dev/work/einsteinpy/",
    "markdown": "https://pragyaangaur.dev/work/einsteinpy/index.md",
    "url": "https://github.com/einsteinpy/einsteinpy/pulls?q=author%3Apragyaangaur",
-   "description": "Name the coordinate system in the Boyer-Lindquist error and keep the tensor class The angular part of the JNW metric divided by c squared Bessel function arguments in gravitational waves The Sun's constants and Λ taken from astropy Earth's radius was 6731 km. It is 6371 km.",
+   "description": "Five edge cases in DualNumber and the metric Jacobian Name the coordinate system in the Boyer-Lindquist error and keep the tensor class The angular part of the JNW metric divided by c squared Bessel function arguments in gravitational waves The Sun's constants and Λ taken from astropy Earth's radius was 6731 km. It is 6371 km.",
    "when": "2026-12",
    "contributions": [
+    {
+     "state": "merged",
+     "number": 724,
+     "text": "Five edge cases in DualNumber and the metric Jacobian"
+    },
     {
      "state": "merged",
      "number": 726,
@@ -1490,7 +1495,7 @@
      "url": "https://github.com/einsteinpy/einsteinpy/pulls?q=author%3Apragyaangaur"
     }
    ],
-   "story": "EinsteinPy is a general relativity package that had gone quiet, with its last merge in May 2024. I started sending fixes on 12 October 2026, and a maintainer replied asking me to keep sending them. PR #726 merged on 14 December, fixing a Boyer-Lindquist error message and preserving the StressEnergyMomentumTensor class across coordinate changes.",
+   "story": "EinsteinPy is a general relativity package that had gone quiet, with its last merge in May 2024. I started sending fixes on 12 October 2026, and a maintainer replied asking me to keep sending them. PR #726 merged on 14 December, fixing a Boyer-Lindquist error message and preserving the StressEnergyMomentumTensor class across coordinate changes. PR #724 followed on 25 December with five fixes to dual numbers, which came out of checking the package in Lean.",
    "related": [
     "sunpy",
     "su2",
