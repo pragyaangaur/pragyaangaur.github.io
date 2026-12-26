@@ -238,7 +238,7 @@ SPREADS = [
             card("discrete-geometry", "Discrete Geometry", GH + "discrete-geometry", "discrete-geometry", "mid",
                  "How much space can a chain of cubes enclose? I started with Sascha Kurz’s questions on convex hulls and went on to study finite geometry and codes with Astra 6.3.",
                  bullets=["==194 manuscripts · 1,006 pages==", "Lean 4 proofs, computational certificates and a catalogue of questions. Independent review pending."],
-                 links=[("Questions", GH + "discrete-geometry/blob/main/QUESTIONS.md"), ("Archive", GH + "discrete-geometry/releases/tag/v2026.12.26"), ("Zenodo", "https://doi.org/10.5281/zenodo.25339314")],
+                 links=[("Questions", GH + "discrete-geometry/blob/main/AUDIT.md"), ("Archive", GH + "discrete-geometry/releases/tag/v2026.12.26"), ("Zenodo", "https://doi.org/10.5281/zenodo.25658397")],
                  tilt=-0.8, drop=10, width=96, align="right"),
             card("uno", "How long is a game of Uno?", "https://arxiv.org/abs/2610.14076", "uno-law", "small",
                  "I couldn't find out, so I proved it. With *N* players holding *M* cards each, a round lasts __(27/19)*NM*__ turns.",
