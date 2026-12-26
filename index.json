@@ -689,8 +689,12 @@
      "url": "https://github.com/pragyaangaur/discrete-geometry/blob/main/QUESTIONS.md"
     },
     {
+     "label": "Archive",
+     "url": "https://github.com/pragyaangaur/discrete-geometry/releases/tag/v2026.12.26"
+    },
+    {
      "label": "Zenodo",
-     "url": "https://doi.org/10.5281/zenodo.25658397"
+     "url": "https://doi.org/10.5281/zenodo.25339314"
     }
    ],
    "story": "I started with Sascha Kurz's questions about how much space connected tiles, cubes and segments can enclose. The project grew to include finite geometry and codes. In the affine plane of order 13, for example, I found exact minima of seven and six special directions for 26 and 39 points outside unions of parallel lines. I used Astra 6.3 to develop arguments, write code and formalize proofs. The archive contains 194 manuscripts in 1,006 pages. Of 154 convex-hull papers, seven have principal statements checked in Lean 4 and 147 have supporting formalizations. The 40 finite-geometry papers index 145 principal declarations. The libraries request 2,532 axiom reports. Several papers contribute to one argument. Independent review is pending.",

@@ -575,7 +575,8 @@ I started with Sascha Kurz's questions about how much space connected tiles, cub
 
 - [Project](https://github.com/pragyaangaur/discrete-geometry)
 - [Questions](https://github.com/pragyaangaur/discrete-geometry/blob/main/QUESTIONS.md)
-- [Zenodo](https://doi.org/10.5281/zenodo.25658397)
+- [Archive](https://github.com/pragyaangaur/discrete-geometry/releases/tag/v2026.12.26)
+- [Zenodo](https://doi.org/10.5281/zenodo.25339314)
 
 #### See also
 
