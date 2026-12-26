@@ -535,37 +535,41 @@
    ]
   },
   {
-   "id": "magnus",
-   "title": "Magnus turning invariants",
+   "id": "cauchy",
+   "title": "Cauchy-Schwarz for real powers",
    "section": "Maths",
-   "page": "https://pragyaangaur.dev/work/magnus/",
-   "markdown": "https://pragyaangaur.dev/work/magnus/index.md",
-   "url": "https://arxiv.org/abs/2609.30305",
-   "description": "Throw two balls spinning opposite ways at each other. Without air they can meet. With air resistance they never do, at any speed or angle.",
-   "when": "2026-09",
-   "results": [
-    "An exact solution for a spinning ball under quadratic drag and a vertical-axis Magnus force",
-    "On arXiv as 2609.30305"
-   ],
+   "page": "https://pragyaangaur.dev/work/cauchy/",
+   "markdown": "https://pragyaangaur.dev/work/cauchy/index.md",
+   "url": "https://pragyaangaur.dev/real-power-cauchy-schwarz/",
+   "description": "A 2025 conjecture, proved for every real power from two up, with every case of equality, and checked line by line in Lean 4.",
+   "when": "2026-10",
    "paper": {
-    "title": "Exact turning invariants for projectile motion under quadratic drag and a vertical-axis Magnus force",
-    "identifier": "https://arxiv.org/abs/2609.30305"
+    "title": "A Cauchy-Schwarz inequality for real powers",
+    "identifier": "https://doi.org/10.5281/zenodo.23237507"
    },
    "links": [
     {
      "label": "Project",
-     "url": "https://arxiv.org/abs/2609.30305"
+     "url": "https://pragyaangaur.dev/real-power-cauchy-schwarz/"
     },
     {
-     "label": "Code",
-     "url": "https://github.com/pragyaangaur/magnus-turning-invariants"
+     "label": "Paper",
+     "url": "https://doi.org/10.5281/zenodo.23237507"
+    },
+    {
+     "label": "Lean proof",
+     "url": "https://github.com/pragyaangaur/real-power-cauchy-schwarz"
+    },
+    {
+     "label": "Palomar registry",
+     "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-10-27-000021&version=1"
     }
    ],
-   "story": "The question was whether two balls thrown in opposite directions, spinning opposite ways, can curve around and hit each other head on. With air resistance the answer turned out to be never, and the paper went to arXiv on 28 September 2026.",
+   "story": "This was my entry to Principia's Fall competition, which asks for a solution, a Lean proof, a paper, an exposition and applications. The paper went on Zenodo on 8 October 2026, along with a narrated seven minute video.",
    "related": [
-    "viscous",
     "polyhex",
-    "uno"
+    "viscous",
+    "paperlane"
    ]
   },
   {
@@ -669,20 +673,27 @@
    "page": "https://pragyaangaur.dev/work/discrete-geometry/",
    "markdown": "https://pragyaangaur.dev/work/discrete-geometry/index.md",
    "url": "https://github.com/pragyaangaur/discrete-geometry",
-   "description": "How much space can a collection of tiles, cubes or line segments enclose? Starting from a monograph by Sascha Kurz, I explored extremal problems in discrete and convex geometry with Astra 6.3.",
+   "description": "How much space can a chain of cubes enclose? I started with Sascha Kurz’s questions on convex hulls and went on to study finite geometry and codes with Astra 6.3.",
    "when": "2026-12",
    "results": [
-    "154 papers · 918 pages",
-    "New bounds, constructions, counting formulas and counterexamples",
-    "7 principal results formalized in Lean 4, with supporting formalizations across 147 remaining papers"
+    "194 manuscripts · 1,006 pages",
+    "Lean 4 proofs, computational certificates and a catalogue of questions. Independent review pending."
    ],
    "links": [
     {
      "label": "Project",
      "url": "https://github.com/pragyaangaur/discrete-geometry"
+    },
+    {
+     "label": "Questions",
+     "url": "https://github.com/pragyaangaur/discrete-geometry/blob/main/QUESTIONS.md"
+    },
+    {
+     "label": "Zenodo",
+     "url": "https://doi.org/10.5281/zenodo.25658397"
     }
    ],
-   "story": "The project grew out of Sascha Kurz's monograph on convex hulls. I used Astra 6.3 to help develop arguments, write code and formalize proofs in Lean 4. The public collection contains 154 manuscripts spanning 918 pages, with results on squares, triangles, hexagons, cubes, segments and paths. Independent review is pending.",
+   "story": "I started with Sascha Kurz's questions about how much space connected tiles, cubes and segments can enclose. The project grew to include finite geometry and codes. In the affine plane of order 13, for example, I found exact minima of seven and six special directions for 26 and 39 points outside unions of parallel lines. I used Astra 6.3 to develop arguments, write code and formalize proofs. The archive contains 194 manuscripts in 1,006 pages. Of 154 convex-hull papers, seven have principal statements checked in Lean 4 and 147 have supporting formalizations. The 40 finite-geometry papers index 145 principal declarations. The libraries request 2,532 axiom reports. Several papers contribute to one argument. Independent review is pending.",
    "related": [
     "polyhex",
     "polyplets",
@@ -724,41 +735,37 @@
    ]
   },
   {
-   "id": "cauchy",
-   "title": "Cauchy-Schwarz for real powers",
+   "id": "magnus",
+   "title": "Magnus turning invariants",
    "section": "Maths",
-   "page": "https://pragyaangaur.dev/work/cauchy/",
-   "markdown": "https://pragyaangaur.dev/work/cauchy/index.md",
-   "url": "https://pragyaangaur.dev/real-power-cauchy-schwarz/",
-   "description": "A 2025 conjecture, proved for every real power from two up, with every case of equality, and checked line by line in Lean 4.",
-   "when": "2026-10",
+   "page": "https://pragyaangaur.dev/work/magnus/",
+   "markdown": "https://pragyaangaur.dev/work/magnus/index.md",
+   "url": "https://arxiv.org/abs/2609.30305",
+   "description": "Throw two balls spinning opposite ways at each other. Without air they can meet. With air resistance they never do, at any speed or angle.",
+   "when": "2026-09",
+   "results": [
+    "An exact solution for a spinning ball under quadratic drag and a vertical-axis Magnus force",
+    "On arXiv as 2609.30305"
+   ],
    "paper": {
-    "title": "A Cauchy-Schwarz inequality for real powers",
-    "identifier": "https://doi.org/10.5281/zenodo.23237507"
+    "title": "Exact turning invariants for projectile motion under quadratic drag and a vertical-axis Magnus force",
+    "identifier": "https://arxiv.org/abs/2609.30305"
    },
    "links": [
     {
      "label": "Project",
-     "url": "https://pragyaangaur.dev/real-power-cauchy-schwarz/"
+     "url": "https://arxiv.org/abs/2609.30305"
     },
     {
-     "label": "Paper",
-     "url": "https://doi.org/10.5281/zenodo.23237507"
-    },
-    {
-     "label": "Lean proof",
-     "url": "https://github.com/pragyaangaur/real-power-cauchy-schwarz"
-    },
-    {
-     "label": "Palomar registry",
-     "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-10-27-000021&version=1"
+     "label": "Code",
+     "url": "https://github.com/pragyaangaur/magnus-turning-invariants"
     }
    ],
-   "story": "This was my entry to Principia's Fall competition, which asks for a solution, a Lean proof, a paper, an exposition and applications. The paper went on Zenodo on 8 October 2026, along with a narrated seven minute video.",
+   "story": "The question was whether two balls thrown in opposite directions, spinning opposite ways, can curve around and hit each other head on. With air resistance the answer turned out to be never, and the paper went to arXiv on 28 September 2026.",
    "related": [
-    "polyhex",
     "viscous",
-    "paperlane"
+    "polyhex",
+    "uno"
    ]
   },
   {

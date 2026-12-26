@@ -31,9 +31,9 @@ This file is generated from the cards on the home page, so it lists every projec
 
 - [Rate-independent limits on a sulphating, self-renewing oxide catalyst](https://doi.org/10.26434/chemrxiv.15009719/v1): Sulphur slowly poisons copper. The maths says copper only works in patches of three or more connected atoms, whatever the rate constants are.
 - [The maximum area of the convex hull of a polyhex](https://arxiv.org/abs/2609.30310): In 2008 Sascha Kurz asked how large the convex hull of n hexagons glued edge to edge can be. It is at most ⌈n² + 14n/3⌉ / 6.
-- [Exact turning invariants for projectile motion under quadratic drag and a vertical-axis Magnus force](https://arxiv.org/abs/2609.30305): Throw two balls spinning opposite ways at each other. Without air they can meet. With air resistance they never do, at any speed or angle.
-- [How long is a game of Uno? A counting law for large hands and the Wild Draw Four hoard](https://arxiv.org/abs/2610.14076): I couldn't find out, so I proved it. With N players holding M cards each, a round lasts (27/19)NM turns.
 - [A Cauchy-Schwarz inequality for real powers](https://doi.org/10.5281/zenodo.23237507): A 2025 conjecture, proved for every real power from two up, with every case of equality, and checked line by line in Lean 4.
+- [How long is a game of Uno? A counting law for large hands and the Wild Draw Four hoard](https://arxiv.org/abs/2610.14076): I couldn't find out, so I proved it. With N players holding M cards each, a round lasts (27/19)NM turns.
+- [Exact turning invariants for projectile motion under quadratic drag and a vertical-axis Magnus force](https://arxiv.org/abs/2609.30305): Throw two balls spinning opposite ways at each other. Without air they can meet. With air resistance they never do, at any speed or angle.
 - [Proof by exhaustion](https://doi.org/10.5281/zenodo.23805053): A proof in Lean 4 that 1 + 1 = 2. It is 616,873 lines long.
 - [Cellblock](https://doi.org/10.5281/zenodo.23510660): I ran the Stanford Prison Experiment 192 times, with one language model playing every guard and every prisoner.
 - [Zap or Deal](https://doi.org/10.5281/zenodo.23510613): Two Qwen models negotiate over shared compute, and each can zap the other with a steered pain direction. Nobody told them to.
@@ -453,33 +453,30 @@ After NumPy I wanted to try the same method on a physics library, with Physlib a
 - [EinsteinPy](https://pragyaangaur.dev/work/einsteinpy/index.md)
 - [Magnus turning invariants](https://pragyaangaur.dev/work/magnus/index.md)
 
-### [Magnus turning invariants](https://pragyaangaur.dev/work/magnus/)
+### [Cauchy-Schwarz for real powers](https://pragyaangaur.dev/work/cauchy/)
 
-> Throw two balls spinning opposite ways at each other. Without air they can meet. With air resistance they never do, at any speed or angle.
+> A 2025 conjecture, proved for every real power from two up, with every case of equality, and checked line by line in Lean 4.
 
-September 2026
+October 2026
 
-Paper: [Exact turning invariants for projectile motion under quadratic drag and a vertical-axis Magnus force](https://arxiv.org/abs/2609.30305)
-
-#### Results
-
-- An exact solution for a spinning ball under quadratic drag and a vertical-axis Magnus force
-- On arXiv as 2609.30305
+Paper: [A Cauchy-Schwarz inequality for real powers](https://doi.org/10.5281/zenodo.23237507)
 
 #### Story
 
-The question was whether two balls thrown in opposite directions, spinning opposite ways, can curve around and hit each other head on. With air resistance the answer turned out to be never, and the paper went to arXiv on 28 September 2026.
+This was my entry to Principia's Fall competition, which asks for a solution, a Lean proof, a paper, an exposition and applications. The paper went on Zenodo on 8 October 2026, along with a narrated seven minute video.
 
 #### Links
 
-- [Project](https://arxiv.org/abs/2609.30305)
-- [Code](https://github.com/pragyaangaur/magnus-turning-invariants)
+- [Project](https://pragyaangaur.dev/real-power-cauchy-schwarz/)
+- [Paper](https://doi.org/10.5281/zenodo.23237507)
+- [Lean proof](https://github.com/pragyaangaur/real-power-cauchy-schwarz)
+- [Palomar registry](https://palomar-registry.org/entry?id=PALOMAR-2026-10-27-000021&version=1)
 
 #### See also
 
-- [Viscous conservation laws](https://pragyaangaur.dev/work/viscous/index.md)
 - [The maximum area of the convex hull of a polyhex](https://pragyaangaur.dev/work/polyhex/index.md)
-- [How long is a game of Uno?](https://pragyaangaur.dev/work/uno/index.md)
+- [Viscous conservation laws](https://pragyaangaur.dev/work/viscous/index.md)
+- [Paperlane](https://pragyaangaur.dev/work/paperlane/index.md)
 
 ### [Paperlane](https://pragyaangaur.dev/work/paperlane/)
 
@@ -561,23 +558,24 @@ Python and Julia had already been checked against Lean models, and nobody had do
 
 ### [Discrete Geometry](https://pragyaangaur.dev/work/discrete-geometry/)
 
-> How much space can a collection of tiles, cubes or line segments enclose? Starting from a monograph by Sascha Kurz, I explored extremal problems in discrete and convex geometry with Astra 6.3.
+> How much space can a chain of cubes enclose? I started with Sascha Kurz’s questions on convex hulls and went on to study finite geometry and codes with Astra 6.3.
 
 December 2026
 
 #### Results
 
-- 154 papers · 918 pages
-- New bounds, constructions, counting formulas and counterexamples
-- 7 principal results formalized in Lean 4, with supporting formalizations across 147 remaining papers
+- 194 manuscripts · 1,006 pages
+- Lean 4 proofs, computational certificates and a catalogue of questions. Independent review pending.
 
 #### Story
 
-The project grew out of Sascha Kurz's monograph on convex hulls. I used Astra 6.3 to help develop arguments, write code and formalize proofs in Lean 4. The public collection contains 154 manuscripts spanning 918 pages, with results on squares, triangles, hexagons, cubes, segments and paths. Independent review is pending.
+I started with Sascha Kurz's questions about how much space connected tiles, cubes and segments can enclose. The project grew to include finite geometry and codes. In the affine plane of order 13, for example, I found exact minima of seven and six special directions for 26 and 39 points outside unions of parallel lines. I used Astra 6.3 to develop arguments, write code and formalize proofs. The archive contains 194 manuscripts in 1,006 pages. Of 154 convex-hull papers, seven have principal statements checked in Lean 4 and 147 have supporting formalizations. The 40 finite-geometry papers index 145 principal declarations. The libraries request 2,532 axiom reports. Several papers contribute to one argument. Independent review is pending.
 
 #### Links
 
 - [Project](https://github.com/pragyaangaur/discrete-geometry)
+- [Questions](https://github.com/pragyaangaur/discrete-geometry/blob/main/QUESTIONS.md)
+- [Zenodo](https://doi.org/10.5281/zenodo.25658397)
 
 #### See also
 
@@ -613,30 +611,33 @@ On 7 October 2026 I wondered whether anyone knew how long a game of Uno lasts, a
 - [Magnus turning invariants](https://pragyaangaur.dev/work/magnus/index.md)
 - [A189077](https://pragyaangaur.dev/work/a189077/index.md)
 
-### [Cauchy-Schwarz for real powers](https://pragyaangaur.dev/work/cauchy/)
+### [Magnus turning invariants](https://pragyaangaur.dev/work/magnus/)
 
-> A 2025 conjecture, proved for every real power from two up, with every case of equality, and checked line by line in Lean 4.
+> Throw two balls spinning opposite ways at each other. Without air they can meet. With air resistance they never do, at any speed or angle.
 
-October 2026
+September 2026
 
-Paper: [A Cauchy-Schwarz inequality for real powers](https://doi.org/10.5281/zenodo.23237507)
+Paper: [Exact turning invariants for projectile motion under quadratic drag and a vertical-axis Magnus force](https://arxiv.org/abs/2609.30305)
+
+#### Results
+
+- An exact solution for a spinning ball under quadratic drag and a vertical-axis Magnus force
+- On arXiv as 2609.30305
 
 #### Story
 
-This was my entry to Principia's Fall competition, which asks for a solution, a Lean proof, a paper, an exposition and applications. The paper went on Zenodo on 8 October 2026, along with a narrated seven minute video.
+The question was whether two balls thrown in opposite directions, spinning opposite ways, can curve around and hit each other head on. With air resistance the answer turned out to be never, and the paper went to arXiv on 28 September 2026.
 
 #### Links
 
-- [Project](https://pragyaangaur.dev/real-power-cauchy-schwarz/)
-- [Paper](https://doi.org/10.5281/zenodo.23237507)
-- [Lean proof](https://github.com/pragyaangaur/real-power-cauchy-schwarz)
-- [Palomar registry](https://palomar-registry.org/entry?id=PALOMAR-2026-10-27-000021&version=1)
+- [Project](https://arxiv.org/abs/2609.30305)
+- [Code](https://github.com/pragyaangaur/magnus-turning-invariants)
 
 #### See also
 
-- [The maximum area of the convex hull of a polyhex](https://pragyaangaur.dev/work/polyhex/index.md)
 - [Viscous conservation laws](https://pragyaangaur.dev/work/viscous/index.md)
-- [Paperlane](https://pragyaangaur.dev/work/paperlane/index.md)
+- [The maximum area of the convex hull of a polyhex](https://pragyaangaur.dev/work/polyhex/index.md)
+- [How long is a game of Uno?](https://pragyaangaur.dev/work/uno/index.md)
 
 ### [Proof by exhaustion](https://pragyaangaur.dev/work/exhaustion/)
 
