@@ -75,9 +75,10 @@ PDF version: https://pragyaangaur.dev/resume/
 
 ## Open Source
 
-- [**SunPy**](https://github.com/sunpy/sunpy) — Merged PRs [#8741](https://github.com/sunpy/sunpy/pull/8741), [#8720](https://github.com/sunpy/sunpy/pull/8720) and [#8706](https://github.com/sunpy/sunpy/pull/8706).
-- [**SU2**](https://github.com/su2code/SU2) — Merged PRs [#3021](https://github.com/su2code/SU2/pull/3021), [#2940](https://github.com/su2code/SU2/pull/2940), [#2897](https://github.com/su2code/SU2/pull/2897) and [#2867](https://github.com/su2code/SU2/pull/2867), and the P1 radiation tutorial ([Tutorials #90](https://github.com/su2code/Tutorials/pull/90)).
-- [**EinsteinPy**](https://github.com/einsteinpy/einsteinpy) — Merged PRs [#710](https://github.com/einsteinpy/einsteinpy/pull/710), [#706](https://github.com/einsteinpy/einsteinpy/pull/706), [#704](https://github.com/einsteinpy/einsteinpy/pull/704) and [#697](https://github.com/einsteinpy/einsteinpy/pull/697).
+- [**SunPy**](https://github.com/sunpy/sunpy) — Merged PRs [#8890](https://github.com/sunpy/sunpy/pull/8890), [#8720](https://github.com/sunpy/sunpy/pull/8720), [#8706](https://github.com/sunpy/sunpy/pull/8706) and [#8741](https://github.com/sunpy/sunpy/pull/8741).
+- [**SU2**](https://github.com/su2code/SU2) — Merged PRs [#3021](https://github.com/su2code/SU2/pull/3021), [#2940](https://github.com/su2code/SU2/pull/2940), [#2897](https://github.com/su2code/SU2/pull/2897) and [#2867](https://github.com/su2code/SU2/pull/2867), and the P1 radiation tutorial ([Tutorials #90](https://github.com/su2code/Tutorials/pull/90), [website #236](https://github.com/su2code/su2code.github.io/pull/236)).
+- [**EinsteinPy**](https://github.com/einsteinpy/einsteinpy) — Merged PRs [#724](https://github.com/einsteinpy/einsteinpy/pull/724), [#726](https://github.com/einsteinpy/einsteinpy/pull/726), [#710](https://github.com/einsteinpy/einsteinpy/pull/710), [#706](https://github.com/einsteinpy/einsteinpy/pull/706), [#704](https://github.com/einsteinpy/einsteinpy/pull/704) and [#697](https://github.com/einsteinpy/einsteinpy/pull/697).
+- [**NumPy**](https://github.com/numpy/numpy) — Merged PR [#33306](https://github.com/numpy/numpy/pull/33306).
 
 ## Honors and Awards
 
