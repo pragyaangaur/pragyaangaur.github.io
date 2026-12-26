@@ -14,14 +14,14 @@
  },
  "sections": [
   {
-   "id": "reactor",
-   "title": "The Reactor",
-   "url": "https://pragyaangaur.dev/#reactor"
-  },
-  {
    "id": "sun",
    "title": "The Sun",
    "url": "https://pragyaangaur.dev/#sun"
+  },
+  {
+   "id": "reactor",
+   "title": "The Reactor",
+   "url": "https://pragyaangaur.dev/#reactor"
   },
   {
    "id": "maths",
@@ -60,162 +60,6 @@
   }
  ],
  "projects": [
-  {
-   "id": "sc-inside",
-   "title": "Inside the chimney",
-   "section": "The Reactor",
-   "page": "https://pragyaangaur.dev/work/sc-inside/",
-   "markdown": "https://pragyaangaur.dev/work/sc-inside/index.md",
-   "url": "https://bevisioneers.world/profile/pragyaan-gaur",
-   "description": "Flue gas rises through a copper catalyst bed and leaves as clean air. The sulphur comes out the side as acid.",
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://bevisioneers.world/profile/pragyaan-gaur"
-    }
-   ],
-   "story": "Most sulphur cleanup means building a new scrubber tower next to the plant. SkyCatcher drops into the chimney or duct that is already there, so the factory keeps its skyline.",
-   "related": [
-    "skycatcher",
-    "kmc",
-    "sc-cad"
-   ]
-  },
-  {
-   "id": "kmc",
-   "title": "Keeping a copper catalyst alive",
-   "section": "The Reactor",
-   "page": "https://pragyaangaur.dev/work/kmc/",
-   "markdown": "https://pragyaangaur.dev/work/kmc/index.md",
-   "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009719/v1",
-   "description": "Sulphur slowly poisons copper. The maths says copper only works in patches of three or more connected atoms, whatever the rate constants are.",
-   "when": "2026-10",
-   "results": [
-    "Preprint on ChemRxiv"
-   ],
-   "paper": {
-    "title": "Rate-independent limits on a sulphating, self-renewing oxide catalyst",
-    "identifier": "https://doi.org/10.26434/chemrxiv.15009719/v1"
-   },
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009719/v1"
-    },
-    {
-     "label": "ChemRxiv",
-     "url": "https://doi.org/10.26434/chemrxiv.15009719/v1"
-    },
-    {
-     "label": "Code",
-     "url": "https://github.com/pragyaangaur/renewing-catalyst-kinetics"
-    }
-   ],
-   "story": "I wanted to know whether the copper catalyst inside SkyCatcher could survive its own sulphur. I only kept claims that hold for every positive choice of rate constants, which is a strict diet for a kinetics paper.",
-   "related": [
-    "skycatcher",
-    "sc-inside",
-    "polyhex"
-   ]
-  },
-  {
-   "id": "skycatcher",
-   "title": "SkyCatcher",
-   "section": "The Reactor",
-   "page": "https://pragyaangaur.dev/work/skycatcher/",
-   "markdown": "https://pragyaangaur.dev/work/skycatcher/index.md",
-   "url": "https://bevisioneers.world/profile/pragyaan-gaur",
-   "description": "Factory chimneys in India pour out sulphur dioxide. SkyCatcher sits inside the chimney and turns it into sulphuric acid that can be sold, on a copper catalyst that keeps renewing itself.",
-   "role": "Founder, since July 2024",
-   "when": "2026-09",
-   "results": [
-    "Patent pending in India, complete specification filed September 2026",
-    "TRL 4 validated, and backed by $30,000+ in grants",
-    "Pitched twice at the beVisioneers Global Summit in Stuttgart"
-   ],
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://bevisioneers.world/profile/pragyaan-gaur"
-    },
-    {
-     "label": "Code",
-     "url": "https://github.com/pragyaangaur/skycatcher"
-    }
-   ],
-   "story": "SkyCatcher started with a simple wish to stop chimneys in India from breathing sulphur dioxide on everyone. The complete patent specification went to the Indian Patent Office on 17 September 2026, with every form and fee filed the same day.",
-   "related": [
-    "kmc",
-    "sc-cad",
-    "letter"
-   ]
-  },
-  {
-   "id": "young-voices",
-   "title": "Young Voices Award",
-   "section": "The Reactor",
-   "page": "https://pragyaangaur.dev/#young-voices",
-   "url": "https://bevisioneers.world/profile/pragyaan-gaur",
-   "description": "Global Top 10 for SkyCatcher, 2024",
-   "results": [
-    "Global Top 10 for SkyCatcher, 2024"
-   ],
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://bevisioneers.world/profile/pragyaan-gaur"
-    }
-   ],
-   "related": [
-    "skycatcher",
-    "stanford"
-   ]
-  },
-  {
-   "id": "sc-cad",
-   "title": "CAD and CFD",
-   "section": "The Reactor",
-   "page": "https://pragyaangaur.dev/work/sc-cad/",
-   "markdown": "https://pragyaangaur.dev/work/sc-cad/index.md",
-   "url": "https://github.com/pragyaangaur/skycatcher",
-   "description": "The full reactor in CAD, and then in SU2 CFD.",
-   "results": [
-    "The reactor's heater runs on SU2's heat source feature, so I fixed it and sent the fix upstream as pull request #2940"
-   ],
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://github.com/pragyaangaur/skycatcher"
-    }
-   ],
-   "related": [
-    "su2",
-    "skycatcher",
-    "kerf"
-   ]
-  },
-  {
-   "id": "stanford",
-   "title": "Stanford Global Sustainability Challenge",
-   "section": "The Reactor",
-   "page": "https://pragyaangaur.dev/#stanford",
-   "url": "https://sustainability.stanford.edu/",
-   "description": "South Asia Winner and Honourable Mention, 2026 Finals at IIT Bombay, then at TUM in Munich",
-   "results": [
-    "South Asia Winner and Honourable Mention, 2026",
-    "Finals at IIT Bombay, then at TUM in Munich"
-   ],
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://sustainability.stanford.edu/"
-    }
-   ],
-   "related": [
-    "skycatcher",
-    "young-voices"
-   ]
-  },
   {
    "id": "setu",
    "title": "SETU",
@@ -410,6 +254,162 @@
     "mps",
     "token",
     "setu"
+   ]
+  },
+  {
+   "id": "sc-inside",
+   "title": "Inside the chimney",
+   "section": "The Reactor",
+   "page": "https://pragyaangaur.dev/work/sc-inside/",
+   "markdown": "https://pragyaangaur.dev/work/sc-inside/index.md",
+   "url": "https://bevisioneers.world/profile/pragyaan-gaur",
+   "description": "Flue gas rises through a copper catalyst bed and leaves as clean air. The sulphur comes out the side as acid.",
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://bevisioneers.world/profile/pragyaan-gaur"
+    }
+   ],
+   "story": "Most sulphur cleanup means building a new scrubber tower next to the plant. SkyCatcher drops into the chimney or duct that is already there, so the factory keeps its skyline.",
+   "related": [
+    "skycatcher",
+    "kmc",
+    "sc-cad"
+   ]
+  },
+  {
+   "id": "kmc",
+   "title": "Keeping a copper catalyst alive",
+   "section": "The Reactor",
+   "page": "https://pragyaangaur.dev/work/kmc/",
+   "markdown": "https://pragyaangaur.dev/work/kmc/index.md",
+   "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009719/v1",
+   "description": "Sulphur slowly poisons copper. The maths says copper only works in patches of three or more connected atoms, whatever the rate constants are.",
+   "when": "2026-10",
+   "results": [
+    "Preprint on ChemRxiv"
+   ],
+   "paper": {
+    "title": "Rate-independent limits on a sulphating, self-renewing oxide catalyst",
+    "identifier": "https://doi.org/10.26434/chemrxiv.15009719/v1"
+   },
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009719/v1"
+    },
+    {
+     "label": "ChemRxiv",
+     "url": "https://doi.org/10.26434/chemrxiv.15009719/v1"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/pragyaangaur/renewing-catalyst-kinetics"
+    }
+   ],
+   "story": "I wanted to know whether the copper catalyst inside SkyCatcher could survive its own sulphur. I only kept claims that hold for every positive choice of rate constants, which is a strict diet for a kinetics paper.",
+   "related": [
+    "skycatcher",
+    "sc-inside",
+    "polyhex"
+   ]
+  },
+  {
+   "id": "skycatcher",
+   "title": "SkyCatcher",
+   "section": "The Reactor",
+   "page": "https://pragyaangaur.dev/work/skycatcher/",
+   "markdown": "https://pragyaangaur.dev/work/skycatcher/index.md",
+   "url": "https://bevisioneers.world/profile/pragyaan-gaur",
+   "description": "Factory chimneys in India pour out sulphur dioxide. SkyCatcher sits inside the chimney and turns it into sulphuric acid that can be sold, on a copper catalyst that keeps renewing itself.",
+   "role": "Founder, since July 2024",
+   "when": "2026-09",
+   "results": [
+    "Patent pending in India, complete specification filed September 2026",
+    "TRL 4 validated, and backed by $30,000+ in grants",
+    "Pitched twice at the beVisioneers Global Summit in Stuttgart"
+   ],
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://bevisioneers.world/profile/pragyaan-gaur"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/pragyaangaur/skycatcher"
+    }
+   ],
+   "story": "SkyCatcher started with a simple wish to stop chimneys in India from breathing sulphur dioxide on everyone. The complete patent specification went to the Indian Patent Office on 17 September 2026, with every form and fee filed the same day.",
+   "related": [
+    "kmc",
+    "sc-cad",
+    "letter"
+   ]
+  },
+  {
+   "id": "young-voices",
+   "title": "Young Voices Award",
+   "section": "The Reactor",
+   "page": "https://pragyaangaur.dev/#young-voices",
+   "url": "https://bevisioneers.world/profile/pragyaan-gaur",
+   "description": "Global Top 10 for SkyCatcher, 2024",
+   "results": [
+    "Global Top 10 for SkyCatcher, 2024"
+   ],
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://bevisioneers.world/profile/pragyaan-gaur"
+    }
+   ],
+   "related": [
+    "skycatcher",
+    "stanford"
+   ]
+  },
+  {
+   "id": "sc-cad",
+   "title": "CAD and CFD",
+   "section": "The Reactor",
+   "page": "https://pragyaangaur.dev/work/sc-cad/",
+   "markdown": "https://pragyaangaur.dev/work/sc-cad/index.md",
+   "url": "https://github.com/pragyaangaur/skycatcher",
+   "description": "The full reactor in CAD, and then in SU2 CFD.",
+   "results": [
+    "The reactor's heater runs on SU2's heat source feature, so I fixed it and sent the fix upstream as pull request #2940"
+   ],
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://github.com/pragyaangaur/skycatcher"
+    }
+   ],
+   "related": [
+    "su2",
+    "skycatcher",
+    "kerf"
+   ]
+  },
+  {
+   "id": "stanford",
+   "title": "Stanford Global Sustainability Challenge",
+   "section": "The Reactor",
+   "page": "https://pragyaangaur.dev/#stanford",
+   "url": "https://sustainability.stanford.edu/",
+   "description": "South Asia Winner and Honourable Mention, 2026 Finals at IIT Bombay, then at TUM in Munich",
+   "results": [
+    "South Asia Winner and Honourable Mention, 2026",
+    "Finals at IIT Bombay, then at TUM in Munich"
+   ],
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://sustainability.stanford.edu/"
+    }
+   ],
+   "related": [
+    "skycatcher",
+    "young-voices"
    ]
   },
   {
