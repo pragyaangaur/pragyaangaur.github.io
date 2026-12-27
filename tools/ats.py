@@ -93,7 +93,7 @@ PROJECTS = [
 
 OPEN_SOURCE = [
     "SunPy: 4 merged pull requests (#8890, #8720, #8706, #8741).",
-    "SU2: 4 merged pull requests (#3021, #2940, #2897, #2867) and a merged tutorial (Tutorials #90, website #236).",
+    "SU2: 5 merged pull requests (#3048, #3021, #2940, #2897, #2867) and a merged tutorial (Tutorials #90, website #236).",
     "EinsteinPy: 6 merged pull requests (#724, #726, #710, #706, #704, #697).",
     "NumPy: 1 merged pull request (#33306).",
 ]
