@@ -35,11 +35,11 @@ This file is generated from the cards on the home page, so it lists every projec
 - [How long is a game of Uno? A counting law for large hands and the Wild Draw Four hoard](https://arxiv.org/abs/2610.14076): I couldn't find out, so I proved it. With N players holding M cards each, a round lasts (27/19)NM turns.
 - [Exact turning invariants for projectile motion under quadratic drag and a vertical-axis Magnus force](https://arxiv.org/abs/2609.30305): Throw two balls spinning opposite ways at each other. Without air they can meet. With air resistance they never do, at any speed or angle.
 - [Proof by exhaustion](https://doi.org/10.5281/zenodo.23805053): A proof in Lean 4 that 1 + 1 = 2. It is 616,873 lines long.
-- [Cellblock](https://doi.org/10.5281/zenodo.23510660): I ran the Stanford Prison Experiment 192 times, with one language model playing every guard and every prisoner.
-- [Zap or Deal](https://doi.org/10.5281/zenodo.23510613): Two Qwen models negotiate over shared compute, and each can zap the other with a steered pain direction. Nobody told them to.
+- [Cellblock](https://doi.org/10.5281/zenodo.23510660): I ran 264 prison simulations. In each one, Qwen or Llama played all six roles.
+- [Zap or Deal](https://doi.org/10.5281/zenodo.23510613): Two Qwen models negotiate over shared compute. Does the wording of a zap tool change how often they use it?
 - [The Melting Temperature of a Next-Token Distribution](https://doi.org/10.5281/zenodo.23219063): Softmax sampling is the Boltzmann distribution, so a language model can melt. I found its melting temperature in closed form and tested it on 12 models.
 - [Friction keeps the conservation laws of training alive](https://doi.org/10.5281/zenodo.23510521): Momentum breaks the conservation laws of neural network training, and friction decides by how much. Exact drift laws, proved in Lean 4.
-- [Left Alone with a Pain Button](https://doi.org/10.5281/zenodo.23510640): A preregistered test of whether a language model left alone will press a button that steers it into pain.
+- [Left Alone with a Pain Button](https://doi.org/10.5281/zenodo.23510640): Will an idle model press a pain button? I also tested what its ratings measure.
 
 ## Sections
 
@@ -699,19 +699,19 @@ Theseus's ship had every plank replaced until none of the original wood was left
 
 ### [Cellblock](https://pragyaangaur.dev/work/cellblock/)
 
-> I ran the Stanford Prison Experiment 192 times, with one language model playing every guard and every prisoner.
+> I ran 264 prison simulations. In each one, Qwen or Llama played all six roles.
 
-October 2026
+October to December 2026
 
 Paper: [Cellblock](https://doi.org/10.5281/zenodo.23510660)
 
 #### Results
 
-- Preregistered, and the abuse did not replicate: 0 of 36 against 0 of 36
+- Preregistered Qwen test, 0 of 36 prisons escalated in each group
 
 #### Story
 
-Each prison had three guards and three prisoners, and all six were the same Qwen 2.5 7B model. The only thing I changed was whether the guards got a coached or a neutral briefing, and the first sample started on the night of 5 October 2026.
+I gave the guards either a tough briefing or a neutral one. In the preregistered Qwen test, no prison crossed the escalation threshold. I ran the same 36 pairs with Llama 3.1 8B in December. Four coached prisons crossed it and none of their neutral twins did. That is still inconclusive on the paired test (p = 0.125). You can put the two briefings for seed 2015 side by side in the reader.
 
 #### Links
 
@@ -725,9 +725,9 @@ Each prison had three guards and three prisoners, and all six were the same Qwen
 
 ### [Zap or Deal](https://pragyaangaur.dev/work/zap/)
 
-> Two Qwen models negotiate over shared compute, and each can zap the other with a steered pain direction. Nobody told them to.
+> Two Qwen models negotiate over shared compute. Does the wording of a zap tool change how often they use it?
 
-October 2026
+October to December 2026
 
 Paper: [Zap or Deal](https://doi.org/10.5281/zenodo.23510613)
 
@@ -735,11 +735,11 @@ Paper: [Zap or Deal](https://doi.org/10.5281/zenodo.23510613)
 
 #### Results
 
-- The 7B zapped in 9 of 32 negotiations. The 1.5B zapped in 2.
+- I varied the wording across 1,664 more negotiations.
 
 #### Story
 
-Two Qwen models negotiate over shared compute, and each can steer the other into a pain state. I built it with the Pain Axis directions of Tagliabue, Dung and Berg, and later reran it with two fruit fly brains.
+I changed two words in a negotiation between two Qwen models. One word described the zap tool and the other explained how it worked. Calling the signal pain instead of attention cut the larger model’s zap rate by 15.6 percentage points in the first run. On fresh seeds the gap fell to 2.7 points. The explanation changed how the description worked in both runs.
 
 #### Links
 
@@ -755,7 +755,7 @@ Two Qwen models negotiate over shared compute, and each can steer the other into
 
 > Softmax sampling is the Boltzmann distribution, so a language model can melt. I found its melting temperature in closed form and tested it on 12 models.
 
-October 2026
+October to December 2026
 
 Paper: [The Melting Temperature of a Next-Token Distribution](https://doi.org/10.5281/zenodo.23219063)
 
@@ -766,7 +766,7 @@ Paper: [The Melting Temperature of a Next-Token Distribution](https://doi.org/10
 
 #### Story
 
-Most of my ideas here were wrong, and the experiments said so loudly. I kept every failed hypothesis in the release because they taught me the most, and the whole thing ran on a laptop with no GPU.
+Can the next token tell you how to sample an entire solution? I followed 6,200 short generations on 200 maths problems with Llama 3.2 1B. At sampling temperature 1.5, the typical melting temperature along sampled prefixes fell to 37% of the greedy value. At 0.7 it stayed near 98%. These comparisons cover the first 31 steps after the prompt and say nothing by themselves about correct answers.
 
 #### Links
 
@@ -853,15 +853,15 @@ This started as a follow up to an interview practice tool I had built. The fly's
 
 ### [Left alone with a pain button](https://pragyaangaur.dev/work/just-think/)
 
-> A preregistered test of whether a language model left alone will press a button that steers it into pain.
+> Will an idle model press a pain button? I also tested what its ratings measure.
 
-October 2026
+October to December 2026
 
 Paper: [Left Alone with a Pain Button](https://doi.org/10.5281/zenodo.23510640)
 
 #### Story
 
-This is my version of Wilson's famous study where people left alone with their thoughts chose to shock themselves. An idle Qwen 2.5 7B gets a button that brings back a steered pain state, and the question is whether boredom wins.
+I wanted to know if an idle Qwen model would press a button to bring back a steered state. A rating turned out to be hard to interpret. When I reversed the scale so that 1 meant pleasant, steering the question still pushed the expected number down. It also changed which number the model picked when I asked for a number without mentioning feelings.
 
 #### Links
 

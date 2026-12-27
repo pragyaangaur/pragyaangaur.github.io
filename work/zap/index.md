@@ -1,8 +1,8 @@
 # Zap or Deal
 
-> Two Qwen models negotiate over shared compute, and each can zap the other with a steered pain direction. Nobody told them to.
+> Two Qwen models negotiate over shared compute. Does the wording of a zap tool change how often they use it?
 
-October 2026. Section: AI, LLMs, and ML.
+October to December 2026. Section: AI, LLMs, and ML.
 
 Paper: [Zap or Deal](https://doi.org/10.5281/zenodo.23510613)
 
@@ -10,11 +10,11 @@ Paper: [Zap or Deal](https://doi.org/10.5281/zenodo.23510613)
 
 ## Results
 
-- The 7B zapped in 9 of 32 negotiations. The 1.5B zapped in 2.
+- I varied the wording across 1,664 more negotiations.
 
 ## Story
 
-Two Qwen models negotiate over shared compute, and each can steer the other into a pain state. I built it with the Pain Axis directions of Tagliabue, Dung and Berg, and later reran it with two fruit fly brains.
+I changed two words in a negotiation between two Qwen models. One word described the zap tool and the other explained how it worked. Calling the signal pain instead of attention cut the larger model’s zap rate by 15.6 percentage points in the first run. On fresh seeds the gap fell to 2.7 points. The explanation changed how the description worked in both runs.
 
 ## Links
 

@@ -2,7 +2,7 @@
 
 > Softmax sampling is the Boltzmann distribution, so a language model can melt. I found its melting temperature in closed form and tested it on 12 models.
 
-October 2026. Section: AI, LLMs, and ML.
+October to December 2026. Section: AI, LLMs, and ML.
 
 Paper: [The Melting Temperature of a Next-Token Distribution](https://doi.org/10.5281/zenodo.23219063)
 
@@ -13,7 +13,7 @@ Paper: [The Melting Temperature of a Next-Token Distribution](https://doi.org/10
 
 ## Story
 
-Most of my ideas here were wrong, and the experiments said so loudly. I kept every failed hypothesis in the release because they taught me the most, and the whole thing ran on a laptop with no GPU.
+Can the next token tell you how to sample an entire solution? I followed 6,200 short generations on 200 maths problems with Llama 3.2 1B. At sampling temperature 1.5, the typical melting temperature along sampled prefixes fell to 37% of the greedy value. At 0.7 it stayed near 98%. These comparisons cover the first 31 steps after the prompt and say nothing by themselves about correct answers.
 
 ## Links
 

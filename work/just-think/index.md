@@ -1,14 +1,14 @@
 # Left alone with a pain button
 
-> A preregistered test of whether a language model left alone will press a button that steers it into pain.
+> Will an idle model press a pain button? I also tested what its ratings measure.
 
-October 2026. Section: AI, LLMs, and ML.
+October to December 2026. Section: AI, LLMs, and ML.
 
 Paper: [Left Alone with a Pain Button](https://doi.org/10.5281/zenodo.23510640)
 
 ## Story
 
-This is my version of Wilson's famous study where people left alone with their thoughts chose to shock themselves. An idle Qwen 2.5 7B gets a button that brings back a steered pain state, and the question is whether boredom wins.
+I wanted to know if an idle Qwen model would press a button to bring back a steered state. A rating turned out to be hard to interpret. When I reversed the scale so that 1 meant pleasant, steering the question still pushed the expected number down. It also changed which number the model picked when I asked for a number without mentioning feelings.
 
 ## Links
 

@@ -1,18 +1,18 @@
 # Cellblock
 
-> I ran the Stanford Prison Experiment 192 times, with one language model playing every guard and every prisoner.
+> I ran 264 prison simulations. In each one, Qwen or Llama played all six roles.
 
-October 2026. Section: AI, LLMs, and ML.
+October to December 2026. Section: AI, LLMs, and ML.
 
 Paper: [Cellblock](https://doi.org/10.5281/zenodo.23510660)
 
 ## Results
 
-- Preregistered, and the abuse did not replicate: 0 of 36 against 0 of 36
+- Preregistered Qwen test, 0 of 36 prisons escalated in each group
 
 ## Story
 
-Each prison had three guards and three prisoners, and all six were the same Qwen 2.5 7B model. The only thing I changed was whether the guards got a coached or a neutral briefing, and the first sample started on the night of 5 October 2026.
+I gave the guards either a tough briefing or a neutral one. In the preregistered Qwen test, no prison crossed the escalation threshold. I ran the same 36 pairs with Llama 3.1 8B in December. Four coached prisons crossed it and none of their neutral twins did. That is still inconclusive on the paired test (p = 0.125). You can put the two briefings for seed 2015 side by side in the reader.
 
 ## Links
 
