@@ -400,7 +400,8 @@ SPREADS = [
         (4, [
             card("su2", "SU2", "https://github.com/su2code/SU2/pulls?q=author%3Apragyaangaur", None, "gh",
                  repo=("su2code/SU2", "1,884"),
-                 prs=[("merged", 3021, "Remove ellipsoidal HEAT_SOURCE for PYTHON_CUSTOM_SOURCE"),
+                 prs=[("merged", 3048, "P1 radiative wall heat flux added to TOTAL_HEATFLUX"),
+                      ("merged", 3021, "Remove ellipsoidal HEAT_SOURCE for PYTHON_CUSTOM_SOURCE"),
                       ("merged", 2940, "Reject HEAT_SOURCE without radiation and fix its 3D ellipsoid test"),
                       ("merged", 2897, "Hicks-Henne camber deformation under MPI"),
                       ("merged", 2867, "Broken append and var_names paths in SU2.io")],

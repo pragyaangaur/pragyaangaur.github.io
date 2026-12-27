@@ -1163,6 +1163,7 @@ My fix for a half-pixel shift in SunPy's differential_rotate merged as #8890. A 
 
 #### Results
 
+- Merged #3048: P1 radiative wall heat flux added to TOTAL_HEATFLUX
 - Merged #3021: Remove ellipsoidal HEAT_SOURCE for PYTHON_CUSTOM_SOURCE
 - Merged #2940: Reject HEAT_SOURCE without radiation and fix its 3D ellipsoid test
 - Merged #2897: Hicks-Henne camber deformation under MPI
@@ -1170,7 +1171,7 @@ My fix for a half-pixel shift in SunPy's differential_rotate merged as #8890. A 
 
 #### Story
 
-Pull request #2940 came out of the SkyCatcher simulations, where the reactor needed a heat source inside the flow. It fixes a 3D ellipsoid source bug and rejects a heat source when the P1 radiation model is absent. Review led me to replace the general hard-coded source with PYTHON_CUSTOM_SOURCE in #3021, and I added a P1 radiation Python heat source tutorial in su2code/Tutorials #90. All three pull requests have merged.
+Pull request #2940 came out of the SkyCatcher simulations, where the reactor needed a heat source inside the flow. It fixes a 3D ellipsoid source bug and rejects a heat source when the P1 radiation model is absent. Review led me to replace the general hard-coded source with PYTHON_CUSTOM_SOURCE in #3021, and I added a P1 radiation Python heat source tutorial in su2code/Tutorials #90. All three pull requests have merged. #3048 followed on 27 December and adds the P1 radiative wall heat flux to TOTAL_HEATFLUX.
 
 #### Links
 
