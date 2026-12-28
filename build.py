@@ -1038,7 +1038,7 @@ def build():
         "sections": [{"id": sid, "title": heading, "url": f"{ORIGIN}/#{sid}"} for sid, heading, _, _ in SPREADS],
         "projects": [record(c, sid, heading) for c, sid, heading, _ in CARDS]}, ensure_ascii=False, indent=1) + "\n")
     write("llms.txt", llms())
-    write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {ORIGIN}/sitemap.xml\n")
+    write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {ORIGIN}/sitemap.xml\nSitemap: {ORIGIN}/paperlane/sitemap.xml\n")
     today = __import__("datetime").date.today().isoformat()
     urls = "".join(f"  <url><loc>{ORIGIN}/{p}</loc><lastmod>{today}</lastmod></url>\n" for p in [""] + [f"{WORK}{p}/" for p in PAGES])
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')

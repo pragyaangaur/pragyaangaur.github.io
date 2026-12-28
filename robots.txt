@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://pragyaangaur.dev/sitemap.xml
+Sitemap: https://pragyaangaur.dev/paperlane/sitemap.xml
