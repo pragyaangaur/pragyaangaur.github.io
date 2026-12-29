@@ -14,6 +14,11 @@
  },
  "sections": [
   {
+   "id": "maths",
+   "title": "Maths",
+   "url": "https://pragyaangaur.dev/#maths"
+  },
+  {
    "id": "sun",
    "title": "The Sun",
    "url": "https://pragyaangaur.dev/#sun"
@@ -22,11 +27,6 @@
    "id": "reactor",
    "title": "The Reactor",
    "url": "https://pragyaangaur.dev/#reactor"
-  },
-  {
-   "id": "maths",
-   "title": "Maths",
-   "url": "https://pragyaangaur.dev/#maths"
   },
   {
    "id": "ai",
@@ -60,358 +60,6 @@
   }
  ],
  "projects": [
-  {
-   "id": "setu",
-   "title": "SETU",
-   "section": "The Sun",
-   "page": "https://pragyaangaur.dev/work/setu/",
-   "markdown": "https://pragyaangaur.dev/work/setu/index.md",
-   "url": "https://pragyaangaur.dev/setu/",
-   "description": "SETU reads the solar wind at a spacecraft 1.5 million km away and forecasts the next hour of magnetic shaking for the North East Indian grid.",
-   "when": "2026-09",
-   "results": [
-    "Runner-up, IET India Scholarship Award, East and North East final",
-    "114 live forecasts, 0 false alarms, from a 19,000-parameter network written from scratch in NumPy"
-   ],
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://pragyaangaur.dev/setu/"
-    }
-   ],
-   "story": "Setu means bridge, and SETU carries a measurement made in space to a switching decision in a control room. The neural network is written straight on NumPy with no ML framework, and the live nowcast ran until 20 September 2026.",
-   "related": [
-    "mps",
-    "limb-audit",
-    "sunpy"
-   ]
-  },
-  {
-   "id": "filament",
-   "title": "Solar Filament Segmentation Challenge",
-   "section": "The Sun",
-   "page": "https://pragyaangaur.dev/work/filament/",
-   "markdown": "https://pragyaangaur.dev/work/filament/index.md",
-   "url": "https://github.com/pragyaangaur/nso-solar-filament-challenge",
-   "description": "Outline every dark filament on the Sun in ground-based H-alpha images, one mask per filament, on a disk where even the three human annotators disagree.",
-   "when": "2026-10",
-   "results": [
-    "National Solar Observatory challenge on Kaggle, with the paper and code out for 15 November",
-    "Whole-disk U-Nets, five models fused into one answer",
-    "Finished 67th on the final leaderboard"
-   ],
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://github.com/pragyaangaur/nso-solar-filament-challenge"
-    }
-   ],
-   "related": [
-    "setu",
-    "mps",
-    "sunpy"
-   ]
-  },
-  {
-   "id": "mps",
-   "title": "Max Planck Institute for Solar System Research",
-   "section": "The Sun",
-   "page": "https://pragyaangaur.dev/work/mps/",
-   "markdown": "https://pragyaangaur.dev/work/mps/index.md",
-   "url": "https://github.com/pragyaangaur/mps-internship",
-   "description": "I worked on rebuilding how bright the Sun was across two solar cycles in the late 1800s, from observations at the Rome Observatory recounted by citizen scientists.",
-   "role": "Research intern, April to July 2026, Göttingen",
-   "results": [
-    "Supervised by Dr. Natalie Krivova",
-    "900,000 classifications from 12,000 volunteers, calibrated and cleaned"
-   ],
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://github.com/pragyaangaur/mps-internship"
-    }
-   ],
-   "related": [
-    "sunpy",
-    "setu",
-    "sun-equations"
-   ]
-  },
-  {
-   "id": "iitd-waves",
-   "title": "Indian Institute of Technology Delhi",
-   "section": "The Sun",
-   "page": "https://pragyaangaur.dev/work/iitd-waves/",
-   "markdown": "https://pragyaangaur.dev/work/iitd-waves/index.md",
-   "url": "https://home.iitd.ac.in/",
-   "description": "Measuring how fast waves travel along the Sun's magnetic field out into the corona, from Doppler maps taken by the Coronal Multi-channel Polarimeter.",
-   "role": "Research intern, December 2026, New Delhi",
-   "when": "2026-12",
-   "results": [
-    "Supervised by Dr. Nitin Yadav",
-    "Rebuilding the time-distance seismology of Tomczyk and McIntosh (2009)",
-    "Attended the ASI symposium on coronal observations"
-   ],
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://home.iitd.ac.in/"
-    }
-   ],
-   "story": "The Coronal Multi-channel Polarimeter found in 2007 that Alfvénic waves are everywhere in the corona. Its data are public, so I am measuring the speed and damping of those waves off the solar limb and asking how they change from one kind of region to another.",
-   "related": [
-    "mps",
-    "setu",
-    "sunpy"
-   ]
-  },
-  {
-   "id": "sun-equations",
-   "title": "The Sun, drawn with equations",
-   "section": "The Sun",
-   "page": "https://pragyaangaur.dev/work/sun-equations/",
-   "markdown": "https://pragyaangaur.dev/work/sun-equations/index.md",
-   "url": "https://github.com/pragyaangaur",
-   "description": "Every pixel of a 2000 by 2000 Sun comes from one page of formulas. After Hamid Naderi Yeganeh.",
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://github.com/pragyaangaur"
-    }
-   ],
-   "story": "I drew the Sun the way Hamid Naderi Yeganeh draws his pictures, with a closed formula for every pixel. There is no random number generator and no image filter, and the whole picture is secretly a temperature map.",
-   "related": [
-    "sunion",
-    "mps",
-    "cauchy"
-   ]
-  },
-  {
-   "id": "sunion",
-   "title": "Sunion",
-   "section": "The Sun",
-   "page": "https://pragyaangaur.dev/work/sunion/",
-   "markdown": "https://pragyaangaur.dev/work/sunion/index.md",
-   "url": "https://pragyaangaur.dev/sunion/",
-   "description": "The Sun's seven layers, as an explainer you can poke.",
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://pragyaangaur.dev/sunion/"
-    }
-   ],
-   "related": [
-    "sun-equations",
-    "setu",
-    "mps"
-   ]
-  },
-  {
-   "id": "heliox",
-   "title": "Heliox",
-   "section": "The Sun",
-   "page": "https://pragyaangaur.dev/work/heliox/",
-   "markdown": "https://pragyaangaur.dev/work/heliox/index.md",
-   "url": "https://github.com/pragyaangaur/heliox",
-   "description": "I rebuilt the core of SunPy from scratch, then moved it into Rust. Where the Sun runs slow, Rust takes over.",
-   "when": "2026-11",
-   "results": [
-    "Kernels for other sunpy packages, up to 390x faster and bit-identical to the original"
-   ],
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://github.com/pragyaangaur/heliox"
-    }
-   ],
-   "story": "Heliox began as SunPy rebuilt offline to see how a solar toolkit fits together. In November 2026 its core moved into a Rust crate, with every ported function checked against the Python it replaced. A separate package then took on slow functions from other sunpy packages, and the sunkit-image one runs about 390 times faster on a real velocity field.",
-   "related": [
-    "sunpy",
-    "limb-audit",
-    "sunion"
-   ]
-  },
-  {
-   "id": "limb-audit",
-   "title": "Magnetic limb-darkening audit",
-   "section": "The Sun",
-   "page": "https://pragyaangaur.dev/work/limb-audit/",
-   "markdown": "https://pragyaangaur.dev/work/limb-audit/index.md",
-   "url": "https://github.com/pragyaangaur/magnetic-limb-darkening-audit",
-   "description": "A 2024 Nature Astronomy paper said magnetic fields explain why stars look darker at their edges. I audited it.",
-   "when": "2026-09",
-   "results": [
-    "Half the evidence, h2, is the size of a systematic its own data source warns about, so the result rests on h1 alone"
-   ],
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://github.com/pragyaangaur/magnetic-limb-darkening-audit"
-    }
-   ],
-   "story": "The project began as a wrapper around the batman transit modelling package and slowly turned into an audit. I found that the observed values come from a paper that warns about exactly the systematic the 2024 result never mentions.",
-   "related": [
-    "mps",
-    "token",
-    "setu"
-   ]
-  },
-  {
-   "id": "sc-inside",
-   "title": "Inside the chimney",
-   "section": "The Reactor",
-   "page": "https://pragyaangaur.dev/work/sc-inside/",
-   "markdown": "https://pragyaangaur.dev/work/sc-inside/index.md",
-   "url": "https://bevisioneers.world/profile/pragyaan-gaur",
-   "description": "Flue gas rises through a copper catalyst bed and leaves as clean air. The sulphur comes out the side as acid.",
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://bevisioneers.world/profile/pragyaan-gaur"
-    }
-   ],
-   "story": "Most sulphur cleanup means building a new scrubber tower next to the plant. SkyCatcher drops into the chimney or duct that is already there, so the factory keeps its skyline.",
-   "related": [
-    "skycatcher",
-    "kmc",
-    "sc-cad"
-   ]
-  },
-  {
-   "id": "kmc",
-   "title": "Keeping a copper catalyst alive",
-   "section": "The Reactor",
-   "page": "https://pragyaangaur.dev/work/kmc/",
-   "markdown": "https://pragyaangaur.dev/work/kmc/index.md",
-   "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009719/v1",
-   "description": "Sulphur slowly poisons copper. The maths says copper only works in patches of three or more connected atoms, whatever the rate constants are.",
-   "when": "2026-10",
-   "results": [
-    "Preprint on ChemRxiv"
-   ],
-   "paper": {
-    "title": "Rate-independent limits on a sulphating, self-renewing oxide catalyst",
-    "identifier": "https://doi.org/10.26434/chemrxiv.15009719/v1"
-   },
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009719/v1"
-    },
-    {
-     "label": "ChemRxiv",
-     "url": "https://doi.org/10.26434/chemrxiv.15009719/v1"
-    },
-    {
-     "label": "Code",
-     "url": "https://github.com/pragyaangaur/renewing-catalyst-kinetics"
-    }
-   ],
-   "story": "I wanted to know whether the copper catalyst inside SkyCatcher could survive its own sulphur. I only kept claims that hold for every positive choice of rate constants, which is a strict diet for a kinetics paper.",
-   "related": [
-    "skycatcher",
-    "sc-inside",
-    "polyhex"
-   ]
-  },
-  {
-   "id": "skycatcher",
-   "title": "SkyCatcher",
-   "section": "The Reactor",
-   "page": "https://pragyaangaur.dev/work/skycatcher/",
-   "markdown": "https://pragyaangaur.dev/work/skycatcher/index.md",
-   "url": "https://bevisioneers.world/profile/pragyaan-gaur",
-   "description": "Factory chimneys in India pour out sulphur dioxide. SkyCatcher sits inside the chimney and turns it into sulphuric acid that can be sold, on a copper catalyst that keeps renewing itself.",
-   "role": "Founder, since July 2024",
-   "when": "2026-09",
-   "results": [
-    "Patent pending in India, complete specification filed September 2026",
-    "TRL 4 validated, and backed by $30,000+ in grants",
-    "Pitched twice at the beVisioneers Global Summit in Stuttgart"
-   ],
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://bevisioneers.world/profile/pragyaan-gaur"
-    },
-    {
-     "label": "Code",
-     "url": "https://github.com/pragyaangaur/skycatcher"
-    }
-   ],
-   "story": "SkyCatcher started with a simple wish to stop chimneys in India from breathing sulphur dioxide on everyone. The complete patent specification went to the Indian Patent Office on 17 September 2026, with every form and fee filed the same day.",
-   "related": [
-    "kmc",
-    "sc-cad",
-    "letter"
-   ]
-  },
-  {
-   "id": "young-voices",
-   "title": "Young Voices Award",
-   "section": "The Reactor",
-   "page": "https://pragyaangaur.dev/#young-voices",
-   "url": "https://bevisioneers.world/profile/pragyaan-gaur",
-   "description": "Global Top 10 for SkyCatcher, 2024",
-   "results": [
-    "Global Top 10 for SkyCatcher, 2024"
-   ],
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://bevisioneers.world/profile/pragyaan-gaur"
-    }
-   ],
-   "related": [
-    "skycatcher",
-    "stanford"
-   ]
-  },
-  {
-   "id": "sc-cad",
-   "title": "CAD and CFD",
-   "section": "The Reactor",
-   "page": "https://pragyaangaur.dev/work/sc-cad/",
-   "markdown": "https://pragyaangaur.dev/work/sc-cad/index.md",
-   "url": "https://github.com/pragyaangaur/skycatcher",
-   "description": "The full reactor in CAD, and then in SU2 CFD.",
-   "results": [
-    "The reactor's heater runs on SU2's heat source feature, so I fixed it and sent the fix upstream as pull request #2940"
-   ],
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://github.com/pragyaangaur/skycatcher"
-    }
-   ],
-   "related": [
-    "su2",
-    "skycatcher",
-    "kerf"
-   ]
-  },
-  {
-   "id": "stanford",
-   "title": "Stanford Global Sustainability Challenge",
-   "section": "The Reactor",
-   "page": "https://pragyaangaur.dev/#stanford",
-   "url": "https://sustainability.stanford.edu/",
-   "description": "South Asia Winner and Honourable Mention, 2026 Finals at IIT Bombay, then at TUM in Munich",
-   "results": [
-    "South Asia Winner and Honourable Mention, 2026",
-    "Finals at IIT Bombay, then at TUM in Munich"
-   ],
-   "links": [
-    {
-     "label": "Project",
-     "url": "https://sustainability.stanford.edu/"
-    }
-   ],
-   "related": [
-    "skycatcher",
-    "young-voices"
-   ]
-  },
   {
    "id": "polyhex",
    "title": "The maximum area of the convex hull of a polyhex",
@@ -804,6 +452,358 @@
     "polyplets",
     "polyhex",
     "viscous"
+   ]
+  },
+  {
+   "id": "setu",
+   "title": "SETU",
+   "section": "The Sun",
+   "page": "https://pragyaangaur.dev/work/setu/",
+   "markdown": "https://pragyaangaur.dev/work/setu/index.md",
+   "url": "https://pragyaangaur.dev/setu/",
+   "description": "SETU reads the solar wind at a spacecraft 1.5 million km away and forecasts the next hour of magnetic shaking for the North East Indian grid.",
+   "when": "2026-09",
+   "results": [
+    "Runner-up, IET India Scholarship Award, East and North East final",
+    "114 live forecasts, 0 false alarms, from a 19,000-parameter network written from scratch in NumPy"
+   ],
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://pragyaangaur.dev/setu/"
+    }
+   ],
+   "story": "Setu means bridge, and SETU carries a measurement made in space to a switching decision in a control room. The neural network is written straight on NumPy with no ML framework, and the live nowcast ran until 20 September 2026.",
+   "related": [
+    "mps",
+    "limb-audit",
+    "sunpy"
+   ]
+  },
+  {
+   "id": "filament",
+   "title": "Solar Filament Segmentation Challenge",
+   "section": "The Sun",
+   "page": "https://pragyaangaur.dev/work/filament/",
+   "markdown": "https://pragyaangaur.dev/work/filament/index.md",
+   "url": "https://github.com/pragyaangaur/nso-solar-filament-challenge",
+   "description": "Outline every dark filament on the Sun in ground-based H-alpha images, one mask per filament, on a disk where even the three human annotators disagree.",
+   "when": "2026-10",
+   "results": [
+    "National Solar Observatory challenge on Kaggle, with the paper and code out for 15 November",
+    "Whole-disk U-Nets, five models fused into one answer",
+    "Finished 67th on the final leaderboard"
+   ],
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://github.com/pragyaangaur/nso-solar-filament-challenge"
+    }
+   ],
+   "related": [
+    "setu",
+    "mps",
+    "sunpy"
+   ]
+  },
+  {
+   "id": "mps",
+   "title": "Max Planck Institute for Solar System Research",
+   "section": "The Sun",
+   "page": "https://pragyaangaur.dev/work/mps/",
+   "markdown": "https://pragyaangaur.dev/work/mps/index.md",
+   "url": "https://github.com/pragyaangaur/mps-internship",
+   "description": "I worked on rebuilding how bright the Sun was across two solar cycles in the late 1800s, from observations at the Rome Observatory recounted by citizen scientists.",
+   "role": "Research intern, April to July 2026, Göttingen",
+   "results": [
+    "Supervised by Dr. Natalie Krivova",
+    "900,000 classifications from 12,000 volunteers, calibrated and cleaned"
+   ],
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://github.com/pragyaangaur/mps-internship"
+    }
+   ],
+   "related": [
+    "sunpy",
+    "setu",
+    "sun-equations"
+   ]
+  },
+  {
+   "id": "iitd-waves",
+   "title": "Indian Institute of Technology Delhi",
+   "section": "The Sun",
+   "page": "https://pragyaangaur.dev/work/iitd-waves/",
+   "markdown": "https://pragyaangaur.dev/work/iitd-waves/index.md",
+   "url": "https://home.iitd.ac.in/",
+   "description": "Measuring how fast waves travel along the Sun's magnetic field out into the corona, from Doppler maps taken by the Coronal Multi-channel Polarimeter.",
+   "role": "Research intern, December 2026, New Delhi",
+   "when": "2026-12",
+   "results": [
+    "Supervised by Dr. Nitin Yadav",
+    "Rebuilding the time-distance seismology of Tomczyk and McIntosh (2009)",
+    "Attended the ASI symposium on coronal observations"
+   ],
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://home.iitd.ac.in/"
+    }
+   ],
+   "story": "The Coronal Multi-channel Polarimeter found in 2007 that Alfvénic waves are everywhere in the corona. Its data are public, so I am measuring the speed and damping of those waves off the solar limb and asking how they change from one kind of region to another.",
+   "related": [
+    "mps",
+    "setu",
+    "sunpy"
+   ]
+  },
+  {
+   "id": "sun-equations",
+   "title": "The Sun, drawn with equations",
+   "section": "The Sun",
+   "page": "https://pragyaangaur.dev/work/sun-equations/",
+   "markdown": "https://pragyaangaur.dev/work/sun-equations/index.md",
+   "url": "https://github.com/pragyaangaur",
+   "description": "Every pixel of a 2000 by 2000 Sun comes from one page of formulas. After Hamid Naderi Yeganeh.",
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://github.com/pragyaangaur"
+    }
+   ],
+   "story": "I drew the Sun the way Hamid Naderi Yeganeh draws his pictures, with a closed formula for every pixel. There is no random number generator and no image filter, and the whole picture is secretly a temperature map.",
+   "related": [
+    "sunion",
+    "mps",
+    "cauchy"
+   ]
+  },
+  {
+   "id": "sunion",
+   "title": "Sunion",
+   "section": "The Sun",
+   "page": "https://pragyaangaur.dev/work/sunion/",
+   "markdown": "https://pragyaangaur.dev/work/sunion/index.md",
+   "url": "https://pragyaangaur.dev/sunion/",
+   "description": "The Sun's seven layers, as an explainer you can poke.",
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://pragyaangaur.dev/sunion/"
+    }
+   ],
+   "related": [
+    "sun-equations",
+    "setu",
+    "mps"
+   ]
+  },
+  {
+   "id": "heliox",
+   "title": "Heliox",
+   "section": "The Sun",
+   "page": "https://pragyaangaur.dev/work/heliox/",
+   "markdown": "https://pragyaangaur.dev/work/heliox/index.md",
+   "url": "https://github.com/pragyaangaur/heliox",
+   "description": "I rebuilt the core of SunPy from scratch, then moved it into Rust. Where the Sun runs slow, Rust takes over.",
+   "when": "2026-11",
+   "results": [
+    "Kernels for other sunpy packages, up to 390x faster and bit-identical to the original"
+   ],
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://github.com/pragyaangaur/heliox"
+    }
+   ],
+   "story": "Heliox began as SunPy rebuilt offline to see how a solar toolkit fits together. In November 2026 its core moved into a Rust crate, with every ported function checked against the Python it replaced. A separate package then took on slow functions from other sunpy packages, and the sunkit-image one runs about 390 times faster on a real velocity field.",
+   "related": [
+    "sunpy",
+    "limb-audit",
+    "sunion"
+   ]
+  },
+  {
+   "id": "limb-audit",
+   "title": "Magnetic limb-darkening audit",
+   "section": "The Sun",
+   "page": "https://pragyaangaur.dev/work/limb-audit/",
+   "markdown": "https://pragyaangaur.dev/work/limb-audit/index.md",
+   "url": "https://github.com/pragyaangaur/magnetic-limb-darkening-audit",
+   "description": "A 2024 Nature Astronomy paper said magnetic fields explain why stars look darker at their edges. I audited it.",
+   "when": "2026-09",
+   "results": [
+    "Half the evidence, h2, is the size of a systematic its own data source warns about, so the result rests on h1 alone"
+   ],
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://github.com/pragyaangaur/magnetic-limb-darkening-audit"
+    }
+   ],
+   "story": "The project began as a wrapper around the batman transit modelling package and slowly turned into an audit. I found that the observed values come from a paper that warns about exactly the systematic the 2024 result never mentions.",
+   "related": [
+    "mps",
+    "token",
+    "setu"
+   ]
+  },
+  {
+   "id": "sc-inside",
+   "title": "Inside the chimney",
+   "section": "The Reactor",
+   "page": "https://pragyaangaur.dev/work/sc-inside/",
+   "markdown": "https://pragyaangaur.dev/work/sc-inside/index.md",
+   "url": "https://bevisioneers.world/profile/pragyaan-gaur",
+   "description": "Flue gas rises through a copper catalyst bed and leaves as clean air. The sulphur comes out the side as acid.",
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://bevisioneers.world/profile/pragyaan-gaur"
+    }
+   ],
+   "story": "Most sulphur cleanup means building a new scrubber tower next to the plant. SkyCatcher drops into the chimney or duct that is already there, so the factory keeps its skyline.",
+   "related": [
+    "skycatcher",
+    "kmc",
+    "sc-cad"
+   ]
+  },
+  {
+   "id": "kmc",
+   "title": "Keeping a copper catalyst alive",
+   "section": "The Reactor",
+   "page": "https://pragyaangaur.dev/work/kmc/",
+   "markdown": "https://pragyaangaur.dev/work/kmc/index.md",
+   "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009719/v1",
+   "description": "Sulphur slowly poisons copper. The maths says copper only works in patches of three or more connected atoms, whatever the rate constants are.",
+   "when": "2026-10",
+   "results": [
+    "Preprint on ChemRxiv"
+   ],
+   "paper": {
+    "title": "Rate-independent limits on a sulphating, self-renewing oxide catalyst",
+    "identifier": "https://doi.org/10.26434/chemrxiv.15009719/v1"
+   },
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009719/v1"
+    },
+    {
+     "label": "ChemRxiv",
+     "url": "https://doi.org/10.26434/chemrxiv.15009719/v1"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/pragyaangaur/renewing-catalyst-kinetics"
+    }
+   ],
+   "story": "I wanted to know whether the copper catalyst inside SkyCatcher could survive its own sulphur. I only kept claims that hold for every positive choice of rate constants, which is a strict diet for a kinetics paper.",
+   "related": [
+    "skycatcher",
+    "sc-inside",
+    "polyhex"
+   ]
+  },
+  {
+   "id": "skycatcher",
+   "title": "SkyCatcher",
+   "section": "The Reactor",
+   "page": "https://pragyaangaur.dev/work/skycatcher/",
+   "markdown": "https://pragyaangaur.dev/work/skycatcher/index.md",
+   "url": "https://bevisioneers.world/profile/pragyaan-gaur",
+   "description": "Factory chimneys in India pour out sulphur dioxide. SkyCatcher sits inside the chimney and turns it into sulphuric acid that can be sold, on a copper catalyst that keeps renewing itself.",
+   "role": "Founder, since July 2024",
+   "when": "2026-09",
+   "results": [
+    "Patent pending in India, complete specification filed September 2026",
+    "TRL 4 validated, and backed by $30,000+ in grants",
+    "Pitched twice at the beVisioneers Global Summit in Stuttgart"
+   ],
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://bevisioneers.world/profile/pragyaan-gaur"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/pragyaangaur/skycatcher"
+    }
+   ],
+   "story": "SkyCatcher started with a simple wish to stop chimneys in India from breathing sulphur dioxide on everyone. The complete patent specification went to the Indian Patent Office on 17 September 2026, with every form and fee filed the same day.",
+   "related": [
+    "kmc",
+    "sc-cad",
+    "letter"
+   ]
+  },
+  {
+   "id": "young-voices",
+   "title": "Young Voices Award",
+   "section": "The Reactor",
+   "page": "https://pragyaangaur.dev/#young-voices",
+   "url": "https://bevisioneers.world/profile/pragyaan-gaur",
+   "description": "Global Top 10 for SkyCatcher, 2024",
+   "results": [
+    "Global Top 10 for SkyCatcher, 2024"
+   ],
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://bevisioneers.world/profile/pragyaan-gaur"
+    }
+   ],
+   "related": [
+    "skycatcher",
+    "stanford"
+   ]
+  },
+  {
+   "id": "sc-cad",
+   "title": "CAD and CFD",
+   "section": "The Reactor",
+   "page": "https://pragyaangaur.dev/work/sc-cad/",
+   "markdown": "https://pragyaangaur.dev/work/sc-cad/index.md",
+   "url": "https://github.com/pragyaangaur/skycatcher",
+   "description": "The full reactor in CAD, and then in SU2 CFD.",
+   "results": [
+    "The reactor's heater runs on SU2's heat source feature, so I fixed it and sent the fix upstream as pull request #2940"
+   ],
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://github.com/pragyaangaur/skycatcher"
+    }
+   ],
+   "related": [
+    "su2",
+    "skycatcher",
+    "kerf"
+   ]
+  },
+  {
+   "id": "stanford",
+   "title": "Stanford Global Sustainability Challenge",
+   "section": "The Reactor",
+   "page": "https://pragyaangaur.dev/#stanford",
+   "url": "https://sustainability.stanford.edu/",
+   "description": "South Asia Winner and Honourable Mention, 2026 Finals at IIT Bombay, then at TUM in Munich",
+   "results": [
+    "South Asia Winner and Honourable Mention, 2026",
+    "Finals at IIT Bombay, then at TUM in Munich"
+   ],
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://sustainability.stanford.edu/"
+    }
+   ],
+   "related": [
+    "skycatcher",
+    "young-voices"
    ]
   },
   {
