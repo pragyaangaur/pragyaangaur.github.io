@@ -6,12 +6,12 @@ December 2026. Section: Maths.
 
 ## Results
 
-- 194 manuscripts · 1,006 pages
+- 195 manuscripts · 1,008 pages
 - Lean 4 proofs, computational certificates and a catalogue of questions. Independent review pending.
 
 ## Story
 
-I started with Sascha Kurz's questions about how much space connected tiles, cubes and segments can enclose. The project grew to include finite geometry and codes. In the affine plane of order 13, for example, I found exact minima of seven and six special directions for 26 and 39 points outside unions of parallel lines. I used Astra 6.3 to develop arguments, write code and formalize proofs. The archive contains 194 manuscripts in 1,006 pages. Of 154 convex-hull papers, seven have principal statements checked in Lean 4 and 147 have supporting formalizations. The 40 finite-geometry papers index 145 principal declarations. The libraries request 2,532 axiom reports. Several papers contribute to one argument. Independent review is pending.
+I started with Sascha Kurz's questions about how much space connected tiles, cubes and segments can enclose. The project grew to include finite geometry and codes. In the affine plane of order 13, for example, I found exact minima of seven and six special directions for 26 and 39 points outside unions of parallel lines. I used Astra 6.3 to develop arguments, write code and formalize proofs. The original archive contains 194 manuscripts in 1,006 pages. With Codex, I added a Lean proof that a matrix conjectured to be invertible is singular at the prime 3. This brings the repository to 195 manuscripts and 1,008 pages. Of 154 convex-hull papers, seven have principal statements checked in Lean 4 and 147 have supporting formalizations. The 40 finite-geometry papers index 145 principal declarations. The libraries request 2,533 axiom reports. Several papers contribute to one argument. Independent review is pending.
 
 ## Links
 
