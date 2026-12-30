@@ -46,7 +46,7 @@ RESEARCH = [
     ("Maximum Convex Hull of a Polyhex", "Combinatorics, Lean 4", "Sep 2026",
      ["Resolved a 2008 open question of Sascha Kurz with a Lean 4 proof and an exhaustive search. arXiv:2609.30310, OEIS A399934."]),
     ("NumPy and EinsteinPy Lean Check", "Formal verification, differential testing", "Nov 2026",
-     ["Modelled NumPy and EinsteinPy in Lean 4 and tested the models against the real libraries: 294 properties proved and 88 bug records, 50 of them new upstream. Also checked India’s 2023 criminal code ([BNS](https://doi.org/10.2139/ssrn.7800904)) in Lean 4, found 9 drafting defects and sent the report to the national government."]),
+     ["Modelled NumPy and EinsteinPy in Lean 4 and tested the models against the real libraries: 294 properties proved and 88 bug records, 50 of them new upstream. [BNS](https://doi.org/10.2139/ssrn.7800904): India’s 2023 criminal code in Lean 4, with 9 drafting defects found. Approved by the Ministry of Law and Justice."]),
     ("The Melting Temperature of a Next-Token Distribution", "LLMs, statistical mechanics", "Oct 2026",
      ["Derived a closed-form melting temperature for softmax sampling and confirmed it on 12 models across a 976x range of vocabulary sizes. Published 8 negative results on hallucination detection."]),
     ("Ship of Theseus", "LLM interpretability, model merging", "Nov 2026",
