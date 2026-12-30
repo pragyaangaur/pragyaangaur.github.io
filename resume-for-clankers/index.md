@@ -23,7 +23,7 @@ PDF version: https://pragyaangaur.dev/resume/
 - **[How Long Is a Game of Uno?](https://github.com/pragyaangaur/uno-reverse-engineered)** — [arXiv:2610.14076](https://arxiv.org/abs/2610.14076)
   Derived a **(27/19)NM law** for game length from **58 million simulated games**.
 - **[Paperlane](https://github.com/pragyaangaur/paperlane)** — [Live site](https://pragyaangaur.dev/paperlane/)
-  Built a service that finds the Lean code behind maths papers on arXiv and Hexagon and checks daily that it compiles, with **over 280 of 350+ projects** building. Anyone can paste a paper link for a fresh check. Reached **4,000 mathematicians** (MIT, CMU, UChicago), and its data feeds Columbia's **Prove2Me**.
+  Built a service that finds the Lean code behind maths papers on arXiv and Hexagon and checks daily that it compiles, with **over 2,000 of 2,500 projects** building. Anyone can paste a paper link for a fresh check. Reached **over 4,200 mathematicians** (MIT, CMU, UChicago), and its data feeds Columbia's **Prove2Me**.
 - **[NumPy](https://github.com/pragyaangaur/numpy-lean-check) and [EinsteinPy Lean Check](https://github.com/pragyaangaur/einsteinpy-lean-check)**
   Modelled each library in Lean 4 and tested the model against the real code.
   - NumPy 2.5.4: **121 properties proved**, 87 refuted and **55 bug records**, of which 26 are new upstream.

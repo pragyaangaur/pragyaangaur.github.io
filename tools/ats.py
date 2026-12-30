@@ -73,8 +73,8 @@ PUBLICATIONS = [
 
 PROJECTS = [
     ("Paperlane", "Python, Lean 4, GitHub Actions", "Nov 2026",
-     ["Built a service that finds the Lean code behind mathematics papers on arXiv and Hexagon and checks daily that it compiles; over 280 of 350+ projects build. Anyone can paste a paper link for a fresh check.",
-      "Reached 4,000 mathematicians at MIT, CMU and UChicago; Columbia's Prove2Me imports its data daily."]),
+     ["Built a service that finds the Lean code behind mathematics papers on arXiv and Hexagon and checks daily that it compiles; over 2,000 of 2,500 projects build. Anyone can paste a paper link for a fresh check.",
+      "Reached over 4,200 mathematicians at MIT, CMU and UChicago; Columbia's Prove2Me imports its data daily."]),
     ("SETU", "Python, NumPy, space weather", "Sep 2026",
      ["Forecast geomagnetically induced currents for the North East Indian grid with a 19,000-parameter network written in NumPy; 114 live forecasts, 0 false alarms.",
       "Regional Runner-up, IET India Scholarship Award."]),
