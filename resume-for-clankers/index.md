@@ -10,20 +10,20 @@ PDF version: https://pragyaangaur.dev/resume/
 
 ## Mathematics Research and Formal Verification
 
+- **[Paperlane](https://github.com/pragyaangaur/paperlane)** — [Live site](https://pragyaangaur.dev/paperlane/)
+  Built a service that finds the Lean code behind maths papers on arXiv and Hexagon and checks daily that it compiles, with **over 2,000 of 2,500 projects** building. Anyone can paste a paper link for a fresh check. Reached **over 4,200 mathematicians** (MIT, CMU, UChicago), and its data feeds Columbia's **Prove2Me**.
 - **[Discrete Geometry](https://github.com/pragyaangaur/discrete-geometry)** — [Zenodo](https://doi.org/10.5281/zenodo.25658397) · [Questions](https://github.com/pragyaangaur/discrete-geometry/blob/main/QUESTIONS.md)
   Developed 195 manuscripts (1,008 pages) with Astra 6.3 and Codex. Lean 4 covers 7 principal hull results, 147 supporting papers, and 145 principal declarations in 40 papers.
-- **[Magnus Turning Invariants](https://github.com/pragyaangaur/magnus-turning-invariants)** — [arXiv:2609.30305](https://arxiv.org/abs/2609.30305)
-  Derived **exact turning invariants** for a spinning projectile under drag and proved a **non-existence result**. Under review.
 - **[Maximum Convex Hull of a Polyhex](https://github.com/pragyaangaur/polyhex-hull)** — [arXiv:2609.30310](https://arxiv.org/abs/2609.30310) · [OEIS A399934](https://oeis.org/A399934)
   Resolved a **2008 open question of Sascha Kurz**, with a **Lean 4 proof** and an exhaustive search up to twelve cells.
 - **[Cauchy-Schwarz Inequality for Real Powers](https://github.com/pragyaangaur/real-power-cauchy-schwarz)** — [Zenodo](https://doi.org/10.5281/zenodo.23237507)
   Proved an extension of the Cauchy-Schwarz inequality to real powers.
-- **[Hyperbolic Polyplets](https://github.com/pragyaangaur/hyperbolic-polyplet-enumerator)** — [OEIS A390200](https://oeis.org/A390200) · [OEIS A189077](https://oeis.org/A189077)
-  Computed the eighth term of A390200 (**1,261,889**) with two independent programs, and extended A189077 from **16 to 70 terms** ([code](https://github.com/pragyaangaur/compositions-avoiding-13-2)).
+- **[Magnus Turning Invariants](https://github.com/pragyaangaur/magnus-turning-invariants)** — [arXiv:2609.30305](https://arxiv.org/abs/2609.30305)
+  Derived **exact turning invariants** for a spinning projectile under drag and proved a **non-existence result**. Under review.
 - **[How Long Is a Game of Uno?](https://github.com/pragyaangaur/uno-reverse-engineered)** — [arXiv:2610.14076](https://arxiv.org/abs/2610.14076)
   Derived a **(27/19)NM law** for game length from **58 million simulated games**.
-- **[Paperlane](https://github.com/pragyaangaur/paperlane)** — [Live site](https://pragyaangaur.dev/paperlane/)
-  Built a service that finds the Lean code behind maths papers on arXiv and Hexagon and checks daily that it compiles, with **over 2,000 of 2,500 projects** building. Anyone can paste a paper link for a fresh check. Reached **over 4,200 mathematicians** (MIT, CMU, UChicago), and its data feeds Columbia's **Prove2Me**.
+- **[Hyperbolic Polyplets](https://github.com/pragyaangaur/hyperbolic-polyplet-enumerator)** — [OEIS A390200](https://oeis.org/A390200) · [OEIS A189077](https://oeis.org/A189077)
+  Computed the eighth term of A390200 (**1,261,889**) with two independent programs, and extended A189077 from **16 to 70 terms** ([code](https://github.com/pragyaangaur/compositions-avoiding-13-2)).
 - **[NumPy](https://github.com/pragyaangaur/numpy-lean-check) and [EinsteinPy Lean Check](https://github.com/pragyaangaur/einsteinpy-lean-check)**
   Modelled each library in Lean 4 and tested the model against the real code.
   - NumPy 2.5.4: **121 properties proved**, 87 refuted and **55 bug records**, of which 26 are new upstream.
