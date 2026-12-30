@@ -6,9 +6,9 @@ November 2026. Section: Maths.
 
 ## Results
 
-- Reached nearly 4,000 mathematicians in 8 countries, at MIT, Carnegie Mellon and the University of Chicago, all by cold email
+- Reached over 4,200 mathematicians in 8 countries, at MIT, Carnegie Mellon and the University of Chicago, all by cold email
 - Paste a paper link and it runs a fresh check, with no account needed
-- More than 350 Lean projects checked, and over 280 of them build
+- 2,500 Lean projects checked, and over 2,000 of them build
 - Prove2Me at Columbia imports its data every day, and Proofs and Prompts featured it
 
 ## Story
