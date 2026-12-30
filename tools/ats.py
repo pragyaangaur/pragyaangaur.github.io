@@ -40,7 +40,7 @@ EXPERIENCE = [
 # (title, area, date, bullets)
 RESEARCH = [
     ("Discrete Geometry", "Combinatorics, Lean 4", "Dec 2026",
-     ["Developed 195 manuscripts (1,008 pages) with Astra 6.3 and Codex. Lean 4 covers 7 principal hull results, 147 supporting papers, 145 principal declarations in 40 papers and a Kendall matrix counterexample. Independent review pending. [Zenodo](https://doi.org/10.5281/zenodo.25658397)"]),
+     ["Developed 195 manuscripts (1,008 pages) with Astra 6.3 and Codex. Lean 4 covers 7 principal hull results, 147 supporting papers, and 145 principal declarations in 40 papers. [Zenodo](https://doi.org/10.5281/zenodo.25658397)"]),
     ("Magnus Turning Invariants", "Classical mechanics", "Sep 2026",
      ["Derived exact turning invariants for a spinning projectile under quadratic drag and proved a non-existence result. arXiv:2609.30305, under review."]),
     ("Maximum Convex Hull of a Polyhex", "Combinatorics, Lean 4", "Sep 2026",

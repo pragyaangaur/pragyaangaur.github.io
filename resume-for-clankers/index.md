@@ -11,7 +11,7 @@ PDF version: https://pragyaangaur.dev/resume/
 ## Mathematics Research and Formal Verification
 
 - **[Discrete Geometry](https://github.com/pragyaangaur/discrete-geometry)** — [Zenodo](https://doi.org/10.5281/zenodo.25658397) · [Questions](https://github.com/pragyaangaur/discrete-geometry/blob/main/QUESTIONS.md)
-  Developed 195 manuscripts (1,008 pages) with Astra 6.3 and Codex. Lean 4 covers 7 principal hull results, 147 supporting papers, 145 principal declarations in 40 papers and a Kendall matrix counterexample. Independent review pending.
+  Developed 195 manuscripts (1,008 pages) with Astra 6.3 and Codex. Lean 4 covers 7 principal hull results, 147 supporting papers, and 145 principal declarations in 40 papers.
 - **[Magnus Turning Invariants](https://github.com/pragyaangaur/magnus-turning-invariants)** — [arXiv:2609.30305](https://arxiv.org/abs/2609.30305)
   Derived **exact turning invariants** for a spinning projectile under drag and proved a **non-existence result**. Under review.
 - **[Maximum Convex Hull of a Polyhex](https://github.com/pragyaangaur/polyhex-hull)** — [arXiv:2609.30310](https://arxiv.org/abs/2609.30310) · [OEIS A399934](https://oeis.org/A399934)
