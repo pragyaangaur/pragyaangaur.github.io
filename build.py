@@ -184,7 +184,7 @@ SPREADS = [
                  "Outline every dark filament on the Sun in ground-based H-alpha images, one mask per filament, on a disk where even the three human annotators disagree.",
                  bullets=["National Solar Observatory challenge on Kaggle, with the paper and code out for 15 November",
                           "Whole-disk U-Nets, five models fused into one answer",
-                          "Finished 67th on the final leaderboard"],
+                          "Finished 62nd on the final leaderboard"],
                  tilt=-1.0, drop=40, tape="t"),
         ]),
         (5, [
