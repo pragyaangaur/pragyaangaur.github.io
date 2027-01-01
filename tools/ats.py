@@ -26,7 +26,7 @@ EDUCATION = [("National Institute of Technology Agartala", "Bachelor of Technolo
 
 # (organisation, title, place, dates, bullets)
 EXPERIENCE = [
-    ("Indian Institute of Technology Delhi", "Research Intern, Solar Physics", "New Delhi, India", "Dec 2026 - Jan 2027",
+    ("Indian Institute of Technology Delhi", "Research Intern, Solar Physics", "New Delhi, India", "Dec 2026",
      ["Measuring the speed and damping of propagating MHD waves in the solar corona from CoMP Doppler data, using time-distance seismology. Supervisor: Dr. Nitin Yadav.",
       "Attended the ASI symposium on coronal observations."]),
     ("Max Planck Institute for Solar System Research", "Research Intern, Solar Physics", "Gottingen, Germany", "Apr 2026 - Jul 2026",
@@ -86,7 +86,7 @@ PROJECTS = [
     ("Heliox", "Python, Rust", "Nov 2026",
      ["Rebuilt the core of SunPy from scratch with Rust kernels up to 390x faster."]),
     ("Solar Filament Segmentation Challenge", "PyTorch, U-Net, computer vision", "Oct 2026",
-     ["Fused five U-Nets for panoptic segmentation of solar filaments; finished 67th in the NSO Kaggle competition."]),
+     ["Fused five U-Nets for panoptic segmentation of solar filaments; finished 62nd in the NSO Kaggle competition."]),
     ("rdgeneric", "C, portability", "Oct 2026",
      ["Rewrote early Minecraft as one freestanding C file running on five platforms down to a 486."]),
 ]
