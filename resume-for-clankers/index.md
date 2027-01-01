@@ -52,7 +52,7 @@ PDF version: https://pragyaangaur.dev/resume/
 - **Pain Axis Steering Studies** — [Zap or Deal](https://doi.org/10.5281/zenodo.23510613) · [Just Think](https://doi.org/10.5281/zenodo.23510640) · [Residual Tones](https://github.com/pragyaangaur/residual-tones)
   Steered Qwen 2.5 models along published Pain Axis directions. In [Zap or Deal](https://github.com/pragyaangaur/zap-or-deal), two models negotiate over shared compute and the 7B model zapped its partner in **9 of 32** negotiations, against 2 for the 1.5B model. Also tested whether an idle model presses a button that restores a steered pain state, and rendered emotion directions as sound for blind rating. Reviewed by Cameron Berg.
 - **[Cellblock](https://github.com/pragyaangaur/llm-stanford-prison-experiment)** — [Zenodo](https://doi.org/10.5281/zenodo.23510660)
-  Ran the Stanford Prison Experiment **192 times** with a single Qwen 2.5 7B model in every role. A **preregistered** confirmatory run found that the abuse seen in the pilot did not replicate.
+  Ran the Stanford Prison Experiment **264 times** with Qwen 2.5 7B or Llama 3.1 8B in every role. A **preregistered** confirmatory run on Qwen found that the abuse seen in the pilot did not replicate.
 - **[Solar Filament Segmentation Challenge](https://github.com/pragyaangaur/nso-solar-filament-challenge)** — NSO on Kaggle
   Fused **five U-Nets** for panoptic segmentation of solar filaments, finishing **62nd** on the final leaderboard.
 - **[Fly Brain LeetCode](https://github.com/pragyaangaur/fly-brain-leetcode)**

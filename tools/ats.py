@@ -53,7 +53,7 @@ RESEARCH = [
      ["Replaced Qwen with DeepSeek layer by layer; in 1,745 of 1,920 answers the hybrid named neither model."]),
     ("Pain Axis Steering Studies and Cellblock", "Activation steering, multi-agent LLMs", "Oct 2026",
      ["Steered Qwen 2.5 models along published Pain Axis directions in negotiation and idle-choice experiments. Reviewed by Cameron Berg.",
-      "Ran the Stanford Prison Experiment 192 times with LLM agents, with a preregistered confirmatory run."]),
+      "Ran the Stanford Prison Experiment 264 times with Qwen and Llama agents, with a preregistered confirmatory run on Qwen."]),
     ("Magnetic Limb-Darkening Audit", "Stellar atmospheres", "Sep 2026",
      ["Showed that a 2024 Nature Astronomy result rests on a single coefficient."]),
     ("Hyperbolic Polyplets and A189077", "Enumerative combinatorics, C", "Sep 2026",
